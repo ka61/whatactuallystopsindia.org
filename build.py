@@ -37,6 +37,13 @@ def _load_local_hygiene_regex() -> Optional[re.Pattern]:
 
 LOCAL_HYGIENE_RE = _load_local_hygiene_regex()
 
+HOME_SVG = (
+    '<svg class="ico-home" width="13" height="13" viewBox="0 0 24 24" fill="none" '
+    'stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" '
+    'aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/>'
+    '<path d="M9.5 20v-6h5v6"/></svg>'
+)
+
 SERIES1_SEASON_ORDER = [
     "S00", "S01", "S02", "S03", "S04", "S05", "S06",
     "S07", "S08", "S09", "S10", "S11", "S12", "CF",
@@ -418,11 +425,12 @@ def format_ist_label(iso_str: str) -> str:
 
 def render_series_nav_pills(rel_root: str, active_series: str, counts: Dict[str, int]) -> str:
     items = [
-        ("portal", "All Series", f"{rel_root}index.html", ""),
         ("main", f"What Actually Stops India ({counts['main']})", f"{rel_root}series/index.html", ""),
         ("population", f"Population ({counts['population']})", f"{rel_root}population/index.html", "is-pop"),
         ("emigration", f"Emigration ({counts['emigration']})", f"{rel_root}emigration/index.html", "is-emig"),
     ]
+    if active_series != "portal":
+        items.insert(0, ("portal", "All Series", f"{rel_root}index.html", ""))
     out = []
     for key, label, href, cls in items:
         cur = " is-current" if active_series == key else ""
@@ -524,7 +532,7 @@ def render_left_rail(
         <div class="rail-card-head">Series Hierarchy</div>
         <div class="rail-card-body">
           <ul class="facet-list">
-            <li><a class="facet-link" href="{esc(portal_href)}"><span>← All 3 Series (Home)</span></a></li>
+            <li><a class="facet-link" href="{esc(portal_href)}"><span class="ico-inline">{HOME_SVG} All 3 Series (Home)</span></a></li>
             <li><a class="facet-link {'is-active' if series_cfg['key']=='main' else ''}" href="{esc(rel_root)}series/index.html"><span>1. What Actually Stops India</span></a></li>
             <li><a class="facet-link {'is-active' if series_cfg['key']=='population' else ''}" href="{esc(rel_root)}population/index.html"><span>2. Population Story</span></a></li>
             <li><a class="facet-link {'is-active' if series_cfg['key']=='emigration' else ''}" href="{esc(rel_root)}emigration/index.html"><span>3. India Beyond Borders</span></a></li>
@@ -680,16 +688,19 @@ def render_shell(
 
   <header class="gs-topbar" id="top">
     <div class="gs-topbar-inner{' is-portal' if not with_rail else ''}">
-      <a class="gs-brand" href="{esc(portal_href)}">
-        <span class="gs-brand-name">What Actually Stops <span>India</span></span>
-        <span class="gs-brand-sub">{esc(site['domain'])}</span>
-      </a>
+      <div class="gs-brand-group">
+        <a class="gs-home-btn{' is-active' if active_key == 'portal' else ''}" href="{esc(portal_href)}" title="Homepage (All 3 Series)" aria-label="Homepage">{HOME_SVG}<span>Home</span></a>
+        <a class="gs-brand" href="{esc(portal_href)}" title="Go to Homepage">
+          <span class="gs-brand-name">What Actually Stops <span>India</span></span>
+          <span class="gs-brand-sub">{esc(site['domain'])}</span>
+        </a>
+      </div>
 
 {search_block}
 
       <nav class="gs-top-utils" aria-label="Secondary">
-        <a class="gs-util-link" href="{esc(sources_href)}">Portals</a>
-        <a class="gs-util-link" href="{esc(standards_href)}">Standards</a>
+        <a class="gs-util-link{' is-active' if active_key == 'sources' else ''}" href="{esc(sources_href)}">Portals</a>
+        <a class="gs-util-link{' is-active' if active_key == 'standards' else ''}" href="{esc(standards_href)}">Standards</a>
         {yt_link}
         <a class="gs-complaint-pill" href="{esc(standards_href)}#complaints">Corrections</a>
       </nav>
@@ -837,53 +848,9 @@ def render_portal_home(
 
     total_eps = len(series1_eps) + len(pop_eps) + len(emig_eps)
     tot_citations = sum(len(e.get("sources") or []) + len(e.get("references") or []) for e in series1_eps + pop_eps + emig_eps)
-    email = site["contact_email"]
 
-    # Partition Series I live vs scheduled episodes for the focused command table
     live_eps = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and not is_scheduled_future(str(e.get("publish_at") or ""))]
     sched_eps = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and is_scheduled_future(str(e.get("publish_at") or ""))]
-
-    def _dense_ep_li(ep: Dict[str, Any], ep_prefix: str, is_sched_row: bool = False) -> str:
-        code = str(ep.get("ep_code") or ep.get("label") or f"EP {ep['number']}")
-        href = f"{ep_prefix}/{ep['id']}.html"
-        refs = len(ep.get("sources") or []) + len(ep.get("references") or [])
-        yt_id = str(ep.get("youtube_id") or "").strip()
-        publish_at = str(ep.get("publish_at") or "").strip()
-        rt = str(ep.get("runtime") or "").strip()
-        if yt_id and not is_sched_row:
-            right_action = f'<a class="dense-watch-pill" href="https://www.youtube.com/watch?v={esc(yt_id)}" target="_blank" rel="noopener noreferrer">▶ Watch ↗</a>'
-        elif yt_id and is_sched_row:
-            ist_short = format_ist_label(publish_at).replace(" IST", "")
-            right_action = f'<span class="dense-sched-pill" data-yt-scheduled data-yt-id="{esc(yt_id)}" data-publish-at="{esc(publish_at)}">{esc(ist_short)}</span>'
-        else:
-            right_action = f'<span>{refs} refs</span>'
-        meta_txt = f'<span>{esc(rt)}</span>' if rt and yt_id else (f'<span>{refs} refs</span>' if yt_id else '')
-        return (
-            f'            <li class="dense-ep-row">'
-            f'<span class="dense-ep-code">{esc(code)}</span>'
-            f'<a class="dense-ep-title" href="{esc(href)}" title="{esc(ep["title"])}">{esc(ep["title"])}</a>'
-            f'<span class="dense-ep-right">{meta_txt}{right_action}</span>'
-            f'</li>'
-        )
-
-    live_rows_html = "\n".join(_dense_ep_li(e, "./episodes", is_sched_row=False) for e in live_eps)
-    sched_rows_html = "\n".join(_dense_ep_li(e, "./episodes", is_sched_row=True) for e in sched_eps)
-    pop_rows_html = "\n".join(_dense_ep_li(e, "./population/episodes") for e in pop_eps)
-    emig_rows_html = "\n".join(_dense_ep_li(e, "./emigration/episodes") for e in emig_eps)
-
-    # Compact topic chips for Series I collapsible domain filter
-    season_counts: Counter = Counter(e["season_id"] for e in series1_eps)
-    season_names: Dict[str, str] = {}
-    for e in series1_eps:
-        season_names.setdefault(e["season_id"], e.get("season_short") or e["season_id"])
-    topic_chips = "\n".join(
-        f'              <a class="topic-chip" href="./series/index.html?season={esc(sid)}">{esc(season_names[sid])} <b>({season_counts[sid]})</b></a>'
-        for sid in SERIES1_SEASON_ORDER
-        if sid in season_counts
-    )
-
-    # Compact agency preview inside Data Portals fold
-    top_agencies = ", ".join(esc(s["agency"]) for s in sources[:8])
 
     main_html = f"""      <section class="portal-mast">
         <div class="portal-mast-row">
@@ -998,91 +965,6 @@ def render_portal_home(
             </div>
           </details>
         </article>
-      </section>
-
-      <section class="portal-dense-grid" aria-label="Live episodes, series directories and reference desk">
-        <div class="dense-panel">
-          <div class="dense-panel-head">
-            <h2>Series I: Live Now ({len(live_eps)})</h2>
-            <div class="dense-panel-links">
-              <a href="{esc(series_playlist_url)}" target="_blank" rel="noopener noreferrer">YouTube Playlist ↗</a>
-              <a href="./series/index.html">All {len(series1_eps)} Dossiers →</a>
-            </div>
-          </div>
-          <ul class="dense-ep-list">
-{live_rows_html}
-          </ul>
-          <details class="compact-fold">
-            <summary><span class="cf-left">Upcoming scheduled releases</span><span class="cf-meta">{len(sched_eps)} queued (EP 05–EP 13)</span></summary>
-            <ul class="dense-ep-list dense-scroll-list">
-{sched_rows_html}
-            </ul>
-          </details>
-          <details class="compact-fold">
-            <summary><span class="cf-left">Browse all {len(series1_eps)} dossiers by domain</span><span class="cf-meta">{len(season_counts)} topics</span></summary>
-            <div class="compact-fold-body">
-              <div class="topic-chip-grid">
-{topic_chips}
-              </div>
-            </div>
-          </details>
-        </div>
-
-        <div class="portal-col-stack">
-          <div class="dense-panel">
-            <div class="dense-panel-head">
-              <h2>Companion Series Quick Index</h2>
-              <div class="dense-panel-links">
-                <a href="./population/index.html">Pop ({len(pop_eps)})</a>
-                <a href="./emigration/index.html">Emig ({len(emig_eps)})</a>
-              </div>
-            </div>
-            <details class="compact-fold" style="border-top:0;">
-              <summary><span class="cf-left">Series II: India: The 1.5 Billion Story</span><span class="cf-meta">{len(pop_eps)} parts</span></summary>
-              <ul class="dense-ep-list dense-scroll-list">
-{pop_rows_html}
-              </ul>
-            </details>
-            <details class="compact-fold">
-              <summary><span class="cf-left">Series III: India Beyond Borders</span><span class="cf-meta">{len(emig_eps)} parts</span></summary>
-              <ul class="dense-ep-list dense-scroll-list">
-{emig_rows_html}
-              </ul>
-            </details>
-          </div>
-
-          <div class="dense-panel">
-            <div class="dense-alert-bar">
-              <strong>Corrections &amp; Right of Reply</strong>
-              <span class="dense-alert-actions">
-                <a href="mailto:{esc(email)}" style="color:var(--alert-ink);font-weight:600;">{esc(email)}</a>
-                <button type="button" class="copy-chip" data-copy-email="{esc(email)}" style="padding:1px 6px;font-size:10.4px;">Copy</button>
-                <a href="./standards.html#complaints" style="color:var(--alert-ink);font-weight:600;">Log →</a>
-              </span>
-            </div>
-            <details class="compact-fold" style="border-top:0;">
-              <summary><span class="cf-left">Official Data Portals</span><span class="cf-meta">{len(sources)} repositories</span></summary>
-              <div class="compact-fold-body">
-                <p>Sovereign ministries, censuses, judicial registries, and statistical repositories cited across all three series, including {top_agencies}.</p>
-                <p><a href="./sources.html">Open full {len(sources)}-portal directory →</a></p>
-              </div>
-            </details>
-            <details class="compact-fold">
-              <summary><span class="cf-left">Editorial Method &amp; Media Licensing</span><span class="cf-meta">Standards</span></summary>
-              <div class="compact-fold-body">
-                <p>Primary-record verification from published ministries, censuses, courts, and statutory audits. Maps follow official Survey of India boundaries; third-party media uses Public Domain, Creative Commons, GODL-India, or Fair Dealing news commentary with 72-hour attribution review.</p>
-                <p><a href="./standards.html">Read full editorial standards →</a></p>
-              </div>
-            </details>
-            <details class="compact-fold">
-              <summary><span class="cf-left">Legal Notice &amp; Cookieless Privacy</span><span class="cf-meta">Zero trackers</span></summary>
-              <div class="compact-fold-body">
-                <p>{esc(site['disclaimer_p1'])}</p>
-                <p>Static cookieless site: zero analytics scripts, zero ad trackers, self-hosted fonts, and privacy-enhanced YouTube embeds. <a href="./standards.html#notice">Full notice →</a></p>
-              </div>
-            </details>
-          </div>
-        </div>
       </section>"""
 
     return render_shell(
@@ -1229,7 +1111,7 @@ def render_series_index(
 
     main_html = f"""      <div class="card-wrap is-series-{esc(series_cfg['key'])}">
         <div class="dossier-nav-bar">
-          <div class="gs-breadcrumb"><a href="{esc(rel_root)}index.html">Home (All 3 Series)</a> <span>/</span> <strong>{esc(series_cfg['name'])}</strong></div>
+          <div class="gs-breadcrumb"><a class="ico-inline" href="{esc(rel_root)}index.html">{HOME_SVG} Home</a> <span>/</span> <strong>{esc(series_cfg['name'])}</strong></div>
           <div>{render_series_nav_pills(rel_root, active_series=series_cfg['key'], counts=series_counts)}</div>
         </div>
         <div class="dossier-head-grid no-thumb">
@@ -1531,7 +1413,7 @@ def render_episode(
     main_html = f"""      <div class="card-wrap is-series-{esc(series_cfg['key'])}">
         <div class="dossier-nav-bar">
           <div class="gs-breadcrumb">
-            <a href="{esc(rel_root)}index.html">Home</a> <span>/</span>
+            <a class="ico-inline" href="{esc(rel_root)}index.html">{HOME_SVG} Home</a> <span>/</span>
             <a href="{esc(series_home_href)}">{esc(series_cfg['short_name'])}</a>
             {f'<span>·</span> {prev_a}' if prev_a else ''}
           </div>
