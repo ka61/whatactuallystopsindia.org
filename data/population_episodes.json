@@ -24,94 +24,94 @@
         "stat": "1.9 births/woman (SRS 2024)"
       },
       {
-        "time": "0:55",
+        "time": "0:52",
         "headline": "1966: How One Old Delhi Taxi Ride Sparked 'The Population Bomb'",
         "stat": "1966 · 5.9 births per woman"
       },
       {
-        "time": "1:42",
+        "time": "1:40",
         "headline": "How Greater India's Tectonic Drift Built Earth's Largest Alluvial Plain",
         "stat": "Gondwana Sprint -> Deccan Black Soil ->…"
       },
       {
-        "time": "2:36",
+        "time": "2:33",
         "headline": "India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
         "stat": "11% of Earth's Arable Land (154M ha) · 51.8%…"
       },
       {
-        "time": "3:41",
+        "time": "3:45",
         "headline": "The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
         "stat": "Subcontinent: ~32% (1 CE) · ~27% (1700) ·…"
       },
       {
-        "time": "4:39",
+        "time": "4:40",
         "headline": "Why Colonial Famines Kept India's Population Nearly Flat (1876–1900)",
         "stat": "~10.5M lost in 1876–78 & 1896–97"
       },
       {
-        "time": "5:29",
+        "time": "5:26",
         "headline": "The Only Census Decade India Shrank",
         "stat": "252.1M (1911) → 251.3M (1921)"
       },
       {
-        "time": "6:15",
+        "time": "6:09",
         "headline": "1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
         "stat": "2.1M to 3.0M excess deaths (1943)"
       },
       {
-        "time": "7:09",
+        "time": "6:58",
         "headline": "How Vaccines and Green Revolution Wheat Proved Ehrlich Wrong",
         "stat": "Zero post-1947 mass famines"
       },
       {
-        "time": "7:45",
+        "time": "7:33",
         "headline": "Why India's Population Grew: Death Rates Fell First, Birth Rates Followed Later",
         "stat": "1980: 37.1 births vs 13.8 deaths per 1,000"
       },
       {
-        "time": "8:34",
+        "time": "8:17",
         "headline": "Why India Still Peaks Near 1.7 Billion People Even at 1.9 Children Per Woman",
         "stat": "1.477B in 2026 · Peak ~1.70B (2060s)"
       },
       {
-        "time": "9:17",
+        "time": "9:03",
         "headline": "2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
         "stat": "UN: 1.50B vs Lancet: 1.09B by 2100"
       },
       {
-        "time": "10:04",
+        "time": "9:43",
         "headline": "Mumbai Suburban Trains: 16 Commuters Per Square Metre & 2,287 Deaths in 2025",
         "stat": "7.5M daily riders · 2,287 deaths (2025)"
       },
       {
-        "time": "10:49",
+        "time": "10:30",
         "headline": "Why Indian Cities Feel Packed Even When Delhi Averages 1.2 Children Per Woman",
         "stat": "~36% urban · Delhi: 1.2 children/woman"
       },
       {
-        "time": "11:37",
+        "time": "11:16",
         "headline": "Passing China Without a National Birth Ban",
         "stat": "China 2025: 1.405B (−3.39M in one year)"
       },
       {
-        "time": "12:18",
+        "time": "11:57",
         "headline": "India (1.9) vs China (1.0 Children/Woman): Why China's Birth Ban Backfired While India Slowed Smoothly",
         "stat": "India: 1.9 vs China: 1.0 children/woman"
       },
       {
-        "time": "13:09",
+        "time": "12:42",
         "headline": "India Tried Coercion Once: And Voters Destroyed the Government",
         "stat": "81.32 lakh (8.13M) sterilisations in 1976–77"
       },
       {
-        "time": "13:46",
+        "time": "13:20",
         "headline": "Not a Birth Crisis: A Capacity and Jobs Test",
         "stat": "12.7M added/year · 0.86% annual population…"
       },
       {
-        "time": "14:16",
+        "time": "13:50",
         "headline": "The Forgotten 1976 Sterilisation Drive: Opening the Shah Commission Files",
-        "stat": "Next: Part 2 · Eight Million Sterilisations"
+        "stat": "Next: Coercion vs Education"
       }
     ],
     "how_to_read": [
@@ -629,14 +629,6 @@
         "year": "",
         "note": "Cited in Section 18: Not a Birth Crisis: A Capacity and Jobs Test",
         "url": ""
-      },
-      {
-        "category": "Scholarship & Reports",
-        "title": "preview to Part 2.",
-        "author": "",
-        "year": "",
-        "note": "Cited in Section 19: The Forgotten 1976 Sterilisation Drive: Opening the Shah Commission Files",
-        "url": ""
       }
     ],
     "credits": [
@@ -655,11 +647,32 @@
         "source_url": "https://www.youtube.com/watch?v=v98vXp71AKM"
       },
       {
+        "title": "Paul Ehrlich (1974)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_1974.jpg"
+      },
+      {
         "title": "Jai Jawan Jai Kisan · Indian Wheat Harvest",
         "author": "Public Archive",
         "license": "CC BY 3.0",
         "license_url": "https://creativecommons.org/licenses/by/3.0/",
         "source_url": "https://www.youtube.com/watch?v=BcgpQzW7A4I"
+      },
+      {
+        "title": "Woman harvesting wheat, Raisen district, Madhya Pradesh, India ggia version",
+        "author": "Yann Forget",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Woman_harvesting_wheat,_Raisen_district,_Madhya_Pradesh,_India_ggia_version.jpg"
+      },
+      {
+        "title": "Wellcome 1877 India Famine Water Wheel Wood Engraving",
+        "author": "Historical Archive",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://iiif.wellcomecollection.org/image/V0020265/full/1800,/0/default.jpg"
       },
       {
         "title": "Bellary Zilla,Great Famine of 1876–78.",
@@ -669,6 +682,13 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Bellary_Zilla,Great_Famine_of_1876%E2%80%9378..jpg"
       },
       {
+        "title": "Madras famine 1877",
+        "author": "Wikimedia Commons",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Madras_famine_1877.jpg"
+      },
+      {
         "title": "Dead or dying children on a Calcutta street (the Statesman 22 August 1943)",
         "author": "The Statesman, Calcutta, India",
         "license": "Public Domain",
@@ -676,18 +696,11 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dead_or_dying_children_on_a_Calcutta_street_(the_Statesman_22_August_1943).jpg"
       },
       {
-        "title": "Norman Borlaug, 2004 (cropped)",
-        "author": "Ben Zinner, USAID",
+        "title": "A blind old man being carried towards a polling booth by his son, to help him to cast his vote, near a polling station in Jama Masjid area i",
+        "author": "Wikimedia Commons Contributor",
         "license": "Public Domain",
         "license_url": "",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Norman_Borlaug,_2004_(cropped).jpg"
-      },
-      {
-        "title": "M. S. Swaminathan Commemorative Stamp (2025)",
-        "author": "Wikimedia Commons Contributor",
-        "license": "GODL-India (Department of Posts, Govt of India)",
-        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "source_url": "https://commons.wikimedia.org/"
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_blind_old_man_being_carried_towards_a_polling_booth_by_his_son,_to_help_him_to_cast_his_vote,_near_a_polling_station_in_Jama_Masjid_area_in_Delhi_(1952).jpg"
       },
       {
         "title": "Indian Constituent Assembly",
@@ -732,11 +745,18 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_Train.JPG"
       },
       {
-        "title": "First Footage · Delhi Junction Crowd",
+        "title": "A foot-over-bridge at New Delhi railway station",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_foot-over-bridge_at_New_Delhi_railway_station.jpg"
+      },
+      {
+        "title": "Fly Capture · Delhi Metro Viaduct Aerial",
         "author": "Public Archive",
         "license": "CC BY 3.0",
         "license_url": "https://creativecommons.org/licenses/by/3.0/",
-        "source_url": "https://www.youtube.com/watch?v=ansQr0bwMTw"
+        "source_url": "https://www.youtube.com/watch?v=EF69vI4tdbI"
       },
       {
         "title": "20045-Shanghai-Pano (cropped)",
@@ -746,11 +766,11 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg"
       },
       {
-        "title": "PRC family planning don't abandon girls",
-        "author": "David Cowhig",
-        "license": "Public Domain",
-        "license_url": "",
-        "source_url": "https://commons.wikimedia.org/wiki/File:PRC_family_planning_don%27t_abandon_girls.jpg"
+        "title": "Oppositieleider Morarji Desai (Janata Partij), Bestanddeelnr 929-0810 (cropped)",
+        "author": "Anefo",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oppositieleider_Morarji_Desai_(Janata_Partij),_Bestanddeelnr_929-0810_(cropped).jpg"
       },
       {
         "title": "Arch 1978 Shah Commission Title Page",
@@ -788,77 +808,77 @@
         "stat": "1935 · Two visions of birth control"
       },
       {
-        "time": "0:50",
+        "time": "0:51",
         "headline": "1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
         "stat": "1952 · First national programme on Earth"
       },
       {
-        "time": "1:44",
+        "time": "1:45",
         "headline": "Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
         "stat": "1965–67 · Drought & grain leverage"
       },
       {
-        "time": "2:33",
+        "time": "2:38",
         "headline": "1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
         "stat": "1.3M vasectomies (1970–71) → 3M (1973)"
       },
       {
-        "time": "3:26",
+        "time": "3:34",
         "headline": "1975–1977 Emergency: When Forced Sterilisation Quotas Replaced Consent",
         "stat": "Salaries & ration cards tied to targets"
       },
       {
-        "time": "4:19",
+        "time": "4:30",
         "headline": "81.32 Lakh (8.13M) Sterilisations in a Single Year",
         "stat": "1,774 death complaints · 548 unmarried cases"
       },
       {
-        "time": "4:53",
+        "time": "5:06",
         "headline": "Turkman Gate to Uttawar: When Police Raids Sparked Resistance",
         "stat": "700 armed police at Uttawar (6 Nov 1976)"
       },
       {
-        "time": "5:41",
+        "time": "5:59",
         "headline": "March 1977 Election: Voters Wiped Out the Ruling Party Across Northern India",
         "stat": "Congress wiped out in UP, Bihar, Haryana &…"
       },
       {
-        "time": "6:29",
+        "time": "6:46",
         "headline": "Politicians Stopped Forcing Men: And Targets Pivoted to Women",
         "stat": "38% of married women sterilised vs <0.3% of men"
       },
       {
-        "time": "7:13",
+        "time": "7:31",
         "headline": "2014 Bilaspur Tragedy & The 2016 Supreme Court Ban on Mass Sterilisation Camps",
         "stat": "83 surgeries in hours · Camps ordered shut…"
       },
       {
-        "time": "7:54",
+        "time": "8:17",
         "headline": "Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
         "stat": "918 girls per 1,000 boys at birth (SRS 2024)"
       },
       {
-        "time": "8:45",
+        "time": "9:09",
         "headline": "Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coercion",
         "stat": "Births/woman: Illiterate 3.3 vs Literate 1.8…"
       },
       {
-        "time": "9:43",
+        "time": "10:07",
         "headline": "23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
         "stat": "Child marriage: 47.4% (2005–06) → 20.1% (2026)"
       },
       {
-        "time": "10:39",
+        "time": "11:04",
         "headline": "One Bihar Family, Three Generations: From Five and Six Children to Two by Choice",
         "stat": "5 sons → 6 children under pressure → 2 by choice"
       },
       {
-        "time": "11:23",
+        "time": "11:47",
         "headline": "The 1974 Principle India Ignored: Development Is the Best Contraceptive",
         "stat": "Education & agency outlasted every target"
       },
       {
-        "time": "11:45",
+        "time": "12:10",
         "headline": "When Doing Everything Right Threatens Your Voice in Parliament",
         "stat": "Next: Seats, Taxes, and Myths"
       }
@@ -1266,14 +1286,6 @@
         "url": ""
       },
       {
-        "category": "Scholarship & Reports",
-        "title": "Preview to Part 3",
-        "author": "",
-        "year": "",
-        "note": "Cited in Section 16: When Doing Everything Right Threatens Your Voice in Parliament",
-        "url": ""
-      },
-      {
         "category": "Statutory / Court Record",
         "title": "New Parliament House (Sansad Bhavan) aerial.",
         "author": "",
@@ -1284,32 +1296,32 @@
     ],
     "credits": [
       {
-        "title": "Mahatma-Gandhi, studio, 1931",
-        "author": "Elliott & Fry",
-        "license": "Public Domain",
-        "license_url": "",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
-      },
-      {
-        "title": "MargaretSanger-Underwood.LOC",
-        "author": "Underwood & Underwood",
-        "license": "Public Domain",
-        "license_url": "",
-        "source_url": "https://commons.wikimedia.org/wiki/File:MargaretSanger-Underwood.LOC.jpg"
-      },
-      {
-        "title": "Internet Archive · 1931 Newsreel",
-        "author": "Public Archive",
-        "license": "Public Domain",
-        "license_url": "",
-        "source_url": "https://archive.org/details/HindSwaraj-Newsreel-8"
-      },
-      {
         "title": "Indira Gandhi and LBJ meeting in the Oval Office (1)",
         "author": "Wikimedia Commons Contributor",
         "license": "Public Domain",
         "license_url": "",
         "source_url": "https://commons.wikimedia.org/wiki/File:Indira_Gandhi_and_LBJ_meeting_in_the_Oval_Office_(1).tif"
+      },
+      {
+        "title": "Wellcome India Bullock Irrigation Engraving",
+        "author": "Historical Archive",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://iiif.wellcomecollection.org/image/V0050654/full/1800,/0/default.jpg"
+      },
+      {
+        "title": "JFKennedy GeorgeMcGovern",
+        "author": "Abbie Rowe. White House Photographs",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:JFKennedy_GeorgeMcGovern.jpg"
+      },
+      {
+        "title": "Stamp of India - 1967 - Colnect 145595 - 1 - Family planning",
+        "author": "India Post (Government of India)",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1967_-_Colnect_145595_-_1_-_Family_planning.jpeg"
       },
       {
         "title": "Family planning project in India",
@@ -1354,32 +1366,25 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Morarji_Desai_During_his_visit_to_the_United_States_of_America_(cropped).jpg"
       },
       {
+        "title": "Jayaprakash Narayan 2001 stamp of India",
+        "author": "India Post, Government of India",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jayaprakash_Narayan_2001_stamp_of_India.jpg"
+      },
+      {
+        "title": "Changing lives Ante and post natal care for mums and babies in Orissa (6835364123)",
+        "author": "DFID - UK Department for International Development",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Changing_lives_Ante_and_post_natal_care_for_mums_and_babies_in_Orissa_(6835364123).jpg"
+      },
+      {
         "title": "National Population Policy 2000 (MoHFW)",
         "author": "Public Archive",
         "license": "Official Government of India Record (GODL-India)",
         "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
         "source_url": "https://main.mohfw.gov.in/"
-      },
-      {
-        "title": "Supreme Court of India - 200705 (cropped)",
-        "author": "Legaleagle86 at English Wikipedia.",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg"
-      },
-      {
-        "title": "Supreme Court of India: Devika Biswas v. UOI (2016) p. 29",
-        "author": "Public Archive",
-        "license": "Official Judicial Record (Indian Copyright Act s.52(1)(q)(iv))",
-        "license_url": "",
-        "source_url": "https://main.sci.gov.in/"
-      },
-      {
-        "title": "GovernmentHospitalChennai",
-        "author": "No machine-readable author provided. SwiftRakesh assumed (based on copyright claims).",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "source_url": "https://commons.wikimedia.org/wiki/File:GovernmentHospitalChennai.JPG"
       },
       {
         "title": "No Fetal Sex Determination Done Here - Sign in Shimla - Himachal Pradesh - India (26434150902)",
@@ -1417,6 +1422,20 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:A_delegation_of_ASHA_Workers_affiliated_with_ASHA_Workers_Union_Punjab_meeting_the_Minister_of_State_(Independent_Charge)_for_Information_%26_Broadcasting,_Shri_Manish_Tewari,_in_Ludhiana_on_July_28,_2013.jpg"
       },
       {
+        "title": "High caste women, Harkua, India, ca. 1915 (IMP-CSCNWW33-OS14-37)",
+        "author": "Unknown author Unknown author",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:High_caste_women,_Harkua,_India,_ca._1915_(IMP-CSCNWW33-OS14-37).jpg"
+      },
+      {
+        "title": "Bihari women celebrating Chaat puja",
+        "author": "Mysterious girl 26",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bihari_women_celebrating_Chaat_puja.jpg"
+      },
+      {
         "title": "Glimpses of the new Parliament Building, in New Delhi (2)",
         "author": "Ministry of Parliamentary Affairs",
         "license": "GODL-India",
@@ -1452,79 +1471,79 @@
         "stat": "South: 21% of people · 31%+ of GDP"
       },
       {
-        "time": "0:51",
+        "time": "0:52",
         "headline": "From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
         "stat": "Births/woman: Bihar 2.9 vs Kerala & TN 1.3 ·…"
       },
       {
-        "time": "2:03",
+        "time": "2:06",
         "headline": "Why India Locked Its Seat Map to the 1971 Census",
         "stat": "42nd Amendment (1976) · 84th Amendment (2001)"
       },
       {
-        "time": "2:49",
+        "time": "2:58",
         "headline": "2026 Parliament Delimitation: From April's Defeated Bill to the 850-Seat 2051 Freeze",
         "stat": "Ceiling: 550 → 850 · Elected seats: 543 →…"
       },
       {
-        "time": "3:48",
+        "time": "4:02",
         "headline": "Expanding Lok Sabha to 850 Seats: How a Bigger Lower House Dilutes the Rajya Sabha",
         "stat": "Lok Sabha-to-Rajya Sabha ratio: 2.2:1 → 3.3:1"
       },
       {
-        "time": "4:37",
+        "time": "4:55",
         "headline": "How Central Taxes Are Split Among States: Inside the 2026 Finance Commission Formula",
         "stat": "41% divisible pool · New 10% GDP weight"
       },
       {
-        "time": "5:29",
+        "time": "5:50",
         "headline": "Running the Largest Headcounts on Earth",
         "stat": "642M voters (2024) · 134 Cr (1.34B) live Aadhaar"
       },
       {
-        "time": "5:58",
+        "time": "6:24",
         "headline": "The Skipped Census & the First Caste Count Since 1931",
         "stat": "Houselisting nearly done · Self-enumeration…"
       },
       {
-        "time": "6:44",
+        "time": "7:17",
         "headline": "Why Headcounts Trigger Fierce Politics",
         "stat": "2025 Bihar draft: 65L (6.5M) dropped from…"
       },
       {
-        "time": "7:30",
+        "time": "8:03",
         "headline": "When Demography Turns Into an Identity Narrative",
         "stat": "May 2024 EAC-PM paper · May 2026 Navlekar…"
       },
       {
-        "time": "8:23",
+        "time": "9:03",
         "headline": "The Viral 4.4 Fertility Graphic Is From 1992: What Surveys Actually Show",
         "stat": "Muslim births/woman: 4.41 → 2.36 (−46.5%)"
       },
       {
-        "time": "9:14",
+        "time": "9:52",
         "headline": "Why Kerala's Muslims Have Fewer Children Than Bihar's Hindus",
         "stat": "Kerala Muslims < Bihar Hindus (births/woman)"
       },
       {
-        "time": "10:05",
+        "time": "10:42",
         "headline": "Why Neither North Nor South Can Go It Alone",
         "stat": "~6 Cr (60M+) interstate migrants connect…"
       },
       {
-        "time": "10:40",
+        "time": "11:16",
         "headline": "Parliamentary Seat Reapportionment: Delayed Until 2051, Not Resolved",
         "stat": "25 years to close the North–South gap"
       },
       {
-        "time": "11:08",
+        "time": "11:47",
         "headline": "Better Data Lowers the Temperature",
         "stat": "Census 2027 ends a 16-year blind spot"
       },
       {
-        "time": "11:30",
+        "time": "12:09",
         "headline": "Seats Can Freeze Until 2051. Human Movement Cannot.",
-        "stat": "Next: Part 4 · Inside India's Great Move"
+        "stat": "Next: Inside India's Great Move"
       }
     ],
     "how_to_read": [
@@ -1552,11 +1571,6 @@
         "agency": "RBI",
         "title": "Reserve Bank of India: Remittances & Balance of Payments Statistics",
         "url": "https://www.rbi.org.in/"
-      },
-      {
-        "agency": "MoSPI / PLFS",
-        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
-        "url": "https://www.mospi.gov.in/"
       },
       {
         "agency": "Finance Commission",
@@ -1890,14 +1904,6 @@
         "url": ""
       },
       {
-        "category": "Scholarship & Reports",
-        "title": "Preview to Part 4",
-        "author": "",
-        "year": "",
-        "note": "Cited in Section 16: Seats Can Freeze Until 2051. Human Movement Cannot.",
-        "url": ""
-      },
-      {
         "category": "Official Dataset",
         "title": "Census of India 2011 Migration Tables (456M lifetime movers, incl. marriage migration)",
         "author": "",
@@ -1924,11 +1930,39 @@
     ],
     "credits": [
       {
+        "title": "CM N. Chandrababu Naidu (PIB)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "GODL-India (Press Information Bureau)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_portrait_of_CM_Shri_Nara_Chandrababu_Naidu.jpg"
+      },
+      {
         "title": "Indian Constituent Assembly",
         "author": "Unknown author Unknown author",
         "license": "Public Domain",
         "license_url": "",
         "source_url": "https://commons.wikimedia.org/wiki/File:Indian_Constituent_Assembly.JPG"
+      },
+      {
+        "title": "Original Illuminated Preamble of the Constitution of India (1950)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Constitution_of_India.jpg"
+      },
+      {
+        "title": "Parliament House, British India (1926)",
+        "author": "British India",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_House,_British_India_(1926).png"
+      },
+      {
+        "title": "Inside the Old Parliament House Lok Sabha Chamber (Pre-2023, New Delhi)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Indian_Parliament.jpg"
       },
       {
         "title": "Architecture photography",
@@ -1945,11 +1979,32 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Lok_Sabha_chamber_in_the_New_Parliament_building,_New_Delhi.jpg"
       },
       {
+        "title": "New Rajya Sabha chamber in the New Parliament building",
+        "author": "Ministry of Parliamentary Affairs",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:New_Rajya_Sabha_chamber_in_the_New_Parliament_building.jpg"
+      },
+      {
+        "title": "Inside View of Kerala Legislative Assembly",
+        "author": "rmb",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Inside_View_of_Kerala_Legislative_Assembly.jpg"
+      },
+      {
         "title": "Aerial view, Patna (314731093)",
         "author": "Chandan Singh from India",
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view,_Patna_(314731093).jpg"
+      },
+      {
+        "title": "IT7A2918 copy",
+        "author": "Nsewebmaster",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IT7A2918_copy.jpg"
       },
       {
         "title": "A long queue of women voters waiting their turns to caste the vote at Kanapukur, Bhagwangola polling booth in district Murshidabad, West Ben",
@@ -1973,13 +2028,6 @@
         "source_url": "https://commons.wikimedia.org/"
       },
       {
-        "title": "PIB Census 2027 Backgrounder (April 2026)",
-        "author": "Public Archive",
-        "license": "Official Government of India Record (GODL-India)",
-        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "source_url": "https://pib.gov.in/"
-      },
-      {
         "title": "Shaheen Bagh Protesters (15 Jan 2020)",
         "author": "Wikimedia Commons Contributor",
         "license": "CC0 1.0 Public Domain",
@@ -1987,11 +2035,32 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Shaheen_Bagh_women_protesters_15_Jan_2020.jpg"
       },
       {
+        "title": "Chief Election Commissioner announced the 2024 General Elections schedule for Lok Sabha and State Legislative Assemblies during a press conf",
+        "author": "Election Commission of India",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chief_Election_Commissioner_announced_the_2024_General_Elections_schedule_for_Lok_Sabha_and_State_Legislative_Assemblies_during_a_press_conference.jpg"
+      },
+      {
         "title": "PMO India · 79th Independence Day Address, Red Fort",
         "author": "Public Archive",
         "license": "Official Government of India Record (GODL-India)",
         "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
         "source_url": "https://www.youtube.com/watch?v=rC5d4mS7hdI"
+      },
+      {
+        "title": "120660-KSD SPC PASSING OUT PARADE1",
+        "author": "Unknown author Unknown author",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:120660-KSD_SPC_PASSING_OUT_PARADE1.jpg"
+      },
+      {
+        "title": "Maciek Roszkowski · Jaipur North India Street",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=coPOkFgwheE"
       },
       {
         "title": "Administrative Block, Cusat",
@@ -2008,11 +2077,46 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:3259-_Schoolgirls_in_Varanasi_(57705220).jpg"
       },
       {
+        "title": "Golghar 01",
+        "author": "Shivamsetu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Golghar_01.jpg"
+      },
+      {
+        "title": "11019 Konark Express - Sleeper Class coach",
+        "author": "Superfast1111",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:11019_Konark_Express_-_Sleeper_Class_coach.jpg"
+      },
+      {
+        "title": "Video Jungle · Urban Construction Workers",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=ToF4c00sccE"
+      },
+      {
         "title": "A large number of voters in a queue to cast their vote at a polling booth Davesamaj College for Women, during the 5th and final Phase of Gen",
         "author": "Election Commission of India",
         "license": "GODL-India",
         "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
         "source_url": "https://commons.wikimedia.org/wiki/File:A_large_number_of_voters_in_a_queue_to_cast_their_vote_at_a_polling_booth_Davesamaj_College_for_Women,_during_the_5th_and_final_Phase_of_General_Election-2009,_in_Chandigarh_on_May_13,_2009_(1).jpg"
+      },
+      {
+        "title": "Side view of the New & Old Parliament Complex, New Delhi",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Side_view_of_the_New_%26_Old_Parliament.jpg"
+      },
+      {
+        "title": "Marine Lines & Mumbai Metropolitan Skyline (2021)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Marine_Lines_Mumbai_2021.jpg"
       }
     ],
     "corrections": [],
@@ -2043,79 +2147,79 @@
         "stat": "1.14 Cr (11.4M) Returned Home (2020)"
       },
       {
-        "time": "0:42",
+        "time": "0:41",
         "headline": "456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
         "stat": "456M lifetime movers (mostly local/marriage)…"
       },
       {
-        "time": "1:37",
+        "time": "1:33",
         "headline": "Why Interstate Migration Surged After 1991",
         "stat": "Diverging Economic & Birth Clocks"
       },
       {
-        "time": "2:18",
+        "time": "2:17",
         "headline": "Why Kerala Cannot Function Without 25–35 Lakh (2.5M–3.5M) Interstate Workers",
         "stat": "2.5M–3.5M Interstate Guest Workers in Kerala"
       },
       {
-        "time": "2:59",
+        "time": "2:56",
         "headline": "Surat, Tiruppur & Bengaluru: Three Boom Cities Powered by Interstate Migrants",
         "stat": "Textiles, Diamonds, Tech & Construction"
       },
       {
-        "time": "3:34",
+        "time": "3:31",
         "headline": "Crossing a State Border Used to Erase Rations, and Still Blocks Voting",
         "stat": "Rations, Clinics & Voting Locked to Home"
       },
       {
-        "time": "4:20",
+        "time": "4:15",
         "headline": "Shared Tin Sheds, Middlemen & Zero Rental Security",
         "stat": "Informal Work Without Contracts"
       },
       {
-        "time": "4:58",
+        "time": "4:51",
         "headline": "When Economic Anxiety Turns Into Violence or Viral Hoaxes",
         "stat": "2008 Mumbai Clashes · 2023 TN Hoax"
       },
       {
-        "time": "5:36",
+        "time": "5:34",
         "headline": "Why Residents in Bengaluru, Mumbai & Chennai Feel Squeezed",
         "stat": "City Budgets: ~1% of GDP (India) vs 6% South…"
       },
       {
-        "time": "6:16",
+        "time": "6:14",
         "headline": "When Rising Rents & Language Friction Reshape Host Neighbourhoods",
         "stat": "Language & Housing Friction"
       },
       {
-        "time": "6:52",
+        "time": "6:49",
         "headline": "Why States Tried to Reserve 75% of Private Jobs for Locals",
         "stat": "Andhra, Haryana, Jharkhand & Karnataka"
       },
       {
-        "time": "7:29",
+        "time": "7:28",
         "headline": "November 2023: High Court Strikes Down 'Artificial Walls' Inside India",
         "stat": "Article 19(1)(g): One Economic Union"
       },
       {
-        "time": "8:09",
+        "time": "8:06",
         "headline": "One Nation, One Ration Card: Proof Portable Welfare Works Across State Borders",
         "stat": "233+ Cr (2.33B) Portable Ration Transactions…"
       },
       {
-        "time": "8:52",
+        "time": "8:48",
         "headline": "Fund the Cities Doing the Heavy Lifting",
         "stat": "Municipal Tax Shares & Worker Hostels"
       },
       {
-        "time": "9:31",
+        "time": "9:29",
         "headline": "Dignity for Migrants, Respect for Local Culture",
         "stat": "Building Shared Belonging Inside India"
       },
       {
-        "time": "10:02",
+        "time": "10:00",
         "headline": "37.3 Million Strong: When India's Diaspora Went Global",
-        "stat": "Next: Part 5 · India Goes Global"
+        "stat": "Next: India Goes Global"
       }
     ],
     "how_to_read": [
@@ -2485,11 +2589,32 @@
     ],
     "credits": [
       {
+        "title": "Stranded migrant workers during fourth phase of the COVID-19 lockdown (May 23, 2020, New Delhi)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stranded_migrant_workers_during_fourth_phase_of_the_lockdown_IMG_20200523_125500.jpg"
+      },
+      {
+        "title": "A foot-over-bridge at New Delhi railway station",
+        "author": "Pulakit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_foot-over-bridge_at_New_Delhi_railway_station.jpg"
+      },
+      {
         "title": "Surat Diamond Bourse Aerial View",
         "author": "VaishP",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Surat_Diamond_Bourse_Aerial_View.jpg"
+      },
+      {
+        "title": "Oxlaey · Rural Indian Rice Farming",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=YYr4ET5IZ68"
       },
       {
         "title": "Marine Drive Kochi Ernakulam Kerala",
@@ -2499,11 +2624,60 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Marine_Drive_Kochi_Ernakulam_Kerala.jpg"
       },
       {
+        "title": "We Wander Why · Fort Kochi, Kerala",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=_ZhUPwMAWYI"
+      },
+      {
+        "title": "Smart360 · Kerala Backwaters & Town",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=elJC_Ts4kXg"
+      },
+      {
         "title": "Hazira Industrial Area,ONGC",
         "author": "Rahul R Bhadane",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Hazira_Industrial_Area,ONGC.jpg"
+      },
+      {
+        "title": "India textile fashion industry workers",
+        "author": "Fabrics for Freedom",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:India_textile_fashion_industry_workers.jpg"
+      },
+      {
+        "title": "A large number of voters in a queue to cast their vote at a polling booth Davesamaj College for Women, during the 5th and final Phase of Gen",
+        "author": "Election Commission of India",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_large_number_of_voters_in_a_queue_to_cast_their_vote_at_a_polling_booth_Davesamaj_College_for_Women,_during_the_5th_and_final_Phase_of_General_Election-2009,_in_Chandigarh_on_May_13,_2009.jpg"
+      },
+      {
+        "title": "Construction workers and a crane in Andhra Pradesh",
+        "author": "Narendra Modi",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Construction_workers_and_a_crane_in_Andhra_Pradesh.png"
+      },
+      {
+        "title": "Chennai-Skyline-from-Mount",
+        "author": "Karthikeyan321",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chennai-Skyline-from-Mount.jpg"
+      },
+      {
+        "title": "Footage Democracy · Bengaluru City Roads",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=Nm-SDlDTPc4"
       },
       {
         "title": "View of Lok Sabha chamber in the New Parliament building, New Delhi",
@@ -2527,11 +2701,39 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
       },
       {
+        "title": "6 lane Cloverleaf Interchange",
+        "author": "Jagritmaggu21",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:6_lane_Cloverleaf_Interchange.jpg"
+      },
+      {
+        "title": "Adhar process",
+        "author": "Sivahari",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adhar_process.JPG"
+      },
+      {
+        "title": "DelhiMetroYellowLine",
+        "author": "WillaMissionary",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DelhiMetroYellowLine.JPG"
+      },
+      {
         "title": "ALCOB Ashok Leyland Corporate Building in Guindy, Chennai",
         "author": "Ask27",
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:ALCOB_Ashok_Leyland_Corporate_Building_in_Guindy,_Chennai.jpg"
+      },
+      {
+        "title": "Aadhar PVC Front",
+        "author": "Nishu0246",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aadhar_PVC_Front.jpg"
       },
       {
         "title": "Bengaluru-airport",
@@ -2569,79 +2771,79 @@
         "stat": "37.3M (3.73 Cr) Diaspora · $151B Annual…"
       },
       {
-        "time": "1:06",
+        "time": "1:05",
         "headline": "After British Abolition, 1.2M–1.5M Indians Signed Five-Year Contracts",
         "stat": "1.2M–1.5M Indentured Workers Across 3 Oceans"
       },
       {
-        "time": "1:44",
+        "time": "1:47",
         "headline": "Rebuilding Britain's Hospitals & Entering America's Universities",
         "stat": "1948 UK NHS · 1965 U.S. Immigration Act"
       },
       {
-        "time": "2:26",
+        "time": "2:31",
         "headline": "How Gulf Oil Salaries Transformed Kerala and Rural India",
         "stat": "Millions Built the Modern Gulf Skylines"
       },
       {
-        "time": "3:08",
+        "time": "3:14",
         "headline": "Two Parallel Streams: Gulf Workers & Western Tech, Students & Care",
         "stat": "~50% of Citizens Abroad in Gulf · Rising…"
       },
       {
-        "time": "3:46",
+        "time": "3:52",
         "headline": "Persian Gulf Jobs: High Tax-Free Wages Under Employer-Tied (Kafala) Visas",
         "stat": "Employer-Tied Visas & Citizen-Hiring Quotas"
       },
       {
-        "time": "4:23",
+        "time": "4:30",
         "headline": "U.S. Green Card Backlog: Nearly 1 Million Indians Stuck Under a 7% Birthplace Cap",
         "stat": "7% Country Cap · Wage-Weighted H-1B (2026) ·…"
       },
       {
-        "time": "5:17",
+        "time": "5:29",
         "headline": "How Weakly Regulated Strip-Mall Colleges Sold a Debt-Fuelled Migration Dream",
         "stat": "High Tuition, Basement Rentals & Scarce Shifts"
       },
       {
-        "time": "5:52",
+        "time": "6:07",
         "headline": "Britain Recruited Indian Care Workers, Then Closed the Overseas Route",
         "stat": "UK 2024 Dependant Ban → 2025–26 Overseas…"
       },
       {
-        "time": "6:31",
+        "time": "6:48",
         "headline": "From Sydney Campuses to German Hospitals & Israeli Work Sites",
         "stat": "Ageing Nations Competing for Young Workers"
       },
       {
-        "time": "7:13",
+        "time": "7:32",
         "headline": "Why Qualified Doctors & Engineers End Up in Survival Jobs",
         "stat": "Foreign Credentials & Visa Anxiety"
       },
       {
-        "time": "7:52",
+        "time": "8:12",
         "headline": "Why Voters in Canada, UK & Australia Slammed the Brakes",
         "stat": "Inflows Outpaced Homebuilding & Clinics"
       },
       {
-        "time": "8:32",
+        "time": "8:55",
         "headline": "2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
         "stat": "Canada 408K (155K New) · Australia 295K · UK…"
       },
       {
-        "time": "9:09",
+        "time": "9:36",
         "headline": "Rich Countries Need Young Workers, Yet Voters Want Fewer Arrivals",
         "stat": "Shrinking Workforces vs Strained Infrastructure"
       },
       {
-        "time": "9:43",
+        "time": "10:10",
         "headline": "Regulate Recruiters, Match Housing & Fix Outdated Country Caps",
         "stat": "Quality Over Volume for Both Sides"
       },
       {
-        "time": "10:16",
+        "time": "10:46",
         "headline": "Housing & Visas Are Only Half the Story: What Else Triggered Backlash?",
-        "stat": "Next: Part 6 · The Civic Friction"
+        "stat": "Next: The Civic Friction"
       }
     ],
     "how_to_read": [
@@ -2674,6 +2876,11 @@
         "agency": "MoSPI / PLFS",
         "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
         "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "ECI",
+        "title": "Election Commission of India: Electoral Rolls & General Election Records",
+        "url": "https://www.eci.gov.in/"
       },
       {
         "agency": "World Bank",
@@ -3049,11 +3256,46 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Visual_Art_of_the_first_indentured_Indian_labourers_arriving_in_Mauritius_(1834).jpg"
       },
       {
+        "title": "Indenture Memorial, Kidderepore",
+        "author": "Rangan Datta Wiki",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indenture_Memorial,_Kidderepore.jpg"
+      },
+      {
+        "title": "Aapravasi Ghat Museum, Mauritius (41)",
+        "author": "Suyash Dwivedi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aapravasi_Ghat_Museum,_Mauritius_(41).jpg"
+      },
+      {
         "title": "Apravasi Ghat Mauritius 03",
         "author": "Suyash Dwivedi",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Apravasi_Ghat_Mauritius_03.jpg"
+      },
+      {
+        "title": "London Temple",
+        "author": "The original uploader was Nikkul at English Wikipedia.",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:London_Temple.jpg"
+      },
+      {
+        "title": "Facebook Campus, Menlo Park, CA",
+        "author": "Austin McKinley",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Facebook_Campus,_Menlo_Park,_CA.jpg"
+      },
+      {
+        "title": "Brampton ON Brampton-Gateway-Terminal 2026-06-08 (12)",
+        "author": "Milan Suvajac",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brampton_ON_Brampton-Gateway-Terminal_2026-06-08_(12).jpg"
       },
       {
         "title": "Brampton City Hall 2021",
@@ -3098,79 +3340,79 @@
         "stat": "Economic Crunch + Civic Friction + Algorithms"
       },
       {
-        "time": "0:38",
+        "time": "0:37",
         "headline": "High In-Group Trust vs Low Institutional Trust: What Actually Clashes Abroad",
         "stat": "Unwatched Restraint vs Guarded Rules"
       },
       {
-        "time": "1:22",
+        "time": "1:21",
         "headline": "Littering, Spitting & Festival Debris in Shared Parks & Streets",
         "stat": "Private Homes Spotless, Shared Space Ignored"
       },
       {
-        "time": "2:00",
+        "time": "1:59",
         "headline": "Loud Video Calls on Quiet Trains & Crowding Queues",
         "stat": "Unspoken Sound & Distance Rules"
       },
       {
-        "time": "2:39",
+        "time": "2:33",
         "headline": "Why Viral Food-Bank & Basement-Sublet Clips Triggered Fury",
         "stat": "When Jugaad Meets Trust-Based Charities"
       },
       {
-        "time": "3:18",
+        "time": "3:09",
         "headline": "How Rage Feeds Project a Tiny Minority Onto 37 Million People",
         "stat": "20 Million Views for One Bad Clip"
       },
       {
-        "time": "3:55",
+        "time": "3:46",
         "headline": "Poor Civic Habits Are Not Biology: Four Structural Traps",
         "stat": "Systems Shape Everyday Habits"
       },
       {
-        "time": "4:26",
+        "time": "4:16",
         "headline": "When 25,000 Rush 2,000 Jobs, Waiting Politely Means Losing",
         "stat": "16 Commuters per sq m Trains Survival Elbowing"
       },
       {
-        "time": "5:03",
+        "time": "4:52",
         "headline": "Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
         "stat": "Starved Cities & Historic Sanitation Divides"
       },
       {
-        "time": "5:56",
+        "time": "5:44",
         "headline": "When Rule-Breakers Never Pay a Fine, Rule-Followers Feel Foolish",
         "stat": "Arbitrary Enforcement Breeds Cynicism"
       },
       {
-        "time": "6:33",
+        "time": "6:20",
         "headline": "Memorizing Exam Formulas, Never Practicing Shared Citizenship",
         "stat": "Japanese Classroom Cleaning vs Exam Factories"
       },
       {
-        "time": "7:10",
+        "time": "6:58",
         "headline": "Same Indian Citizens, Different Civic Behaviour Under Clear Rules",
         "stat": "Aizawl Silent Lanes · Spotless Delhi Metro"
       },
       {
-        "time": "7:55",
+        "time": "7:47",
         "headline": "Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
         "stat": "Indore 8-Yr Streak → Navi Mumbai, Surat &…"
       },
       {
-        "time": "8:47",
+        "time": "8:44",
         "headline": "Clear Civic Onboarding, Zero Sham Colleges & Community Accountability",
         "stat": "Respecting the Host Society Protects Everyone"
       },
       {
-        "time": "9:24",
+        "time": "9:25",
         "headline": "Civic Sense Begins With Accessible Dustbins, Reliable Transit & Automated Fines",
         "stat": "Same Citizens, Better Rules"
       },
       {
-        "time": "9:56",
+        "time": "9:57",
         "headline": "While the World Ages, India's Own Clock Runs Out Faster Than Expected",
-        "stat": "Next: Part 7 (Finale) · Old Before Rich"
+        "stat": "Next: Old Before Rich"
       }
     ],
     "how_to_read": [
@@ -3188,11 +3430,6 @@
         "agency": "MEA",
         "title": "Ministry of External Affairs, Government of India: Overseas Indian Affairs",
         "url": "https://www.mea.gov.in/"
-      },
-      {
-        "agency": "MoSPI / PLFS",
-        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
-        "url": "https://www.mospi.gov.in/"
       },
       {
         "agency": "World Bank",
@@ -3524,6 +3761,27 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:University_Park_MMB_17_Nightingale_Hall.jpg"
       },
       {
+        "title": "Immersive Japan · Quiet Suburban Japan Walk",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=Dd2tzqJpCCM"
+      },
+      {
+        "title": "02 - Old Delhi Bazaar",
+        "author": "Misa.stefanovic.07",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:02_-_Old_Delhi_Bazaar.jpg"
+      },
+      {
+        "title": "Heart Lake Conservation2",
+        "author": "Mykola Swarnyk",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heart_Lake_Conservation2.jpg"
+      },
+      {
         "title": "Rock Against Racism 1978",
         "author": "Sarah Wyld",
         "license": "CC BY-SA 3.0",
@@ -3531,11 +3789,67 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Against_Racism_1978.jpg"
       },
       {
+        "title": "Facebook F8 Developer's Conference 2017 (33324521213)",
+        "author": "Anthony Quintano from Honolulu, HI, United States",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Facebook_F8_Developer%27s_Conference_2017_(33324521213).jpg"
+      },
+      {
+        "title": "Streets & Ambience · Old Delhi Lanes",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=6KtKh-9Sdys"
+      },
+      {
+        "title": "2019 Feb 04 - Kumbh Mela - Mauni Amavasya Crowd 19",
+        "author": "Michael T Balonek",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Feb_04_-_Kumbh_Mela_-_Mauni_Amavasya_Crowd_19.jpg"
+      },
+      {
         "title": "03 - Old Delhi Bazaar",
         "author": "Misa.stefanovic.07",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:03_-_Old_Delhi_Bazaar.jpg"
+      },
+      {
+        "title": "CC Stock · Indian Primary School Students",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=zQ1lR2xMBPA"
+      },
+      {
+        "title": "3259- Schoolgirls in Varanasi (57705220)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:3259-_Schoolgirls_in_Varanasi_(57705220).jpg"
+      },
+      {
+        "title": "DelhiMetroBlueLineBombardier",
+        "author": "WillaMissionary",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DelhiMetroBlueLineBombardier.jpg"
+      },
+      {
+        "title": "DelhiMetroVioletLine",
+        "author": "WillaMissionary",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DelhiMetroVioletLine.JPG"
+      },
+      {
+        "title": "Bisu Parbo take Blessing form elder",
+        "author": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bisu_Parbo_take_Blessing_form_elder.jpg"
       }
     ],
     "corrections": [],
@@ -3566,77 +3880,77 @@
         "stat": "2036 median age: TN 40.5 vs Bihar <30"
       },
       {
-        "time": "0:50",
+        "time": "0:51",
         "headline": "36.7 Crore (367M) Youth: Urban Joblessness Hits 14%–15% as the Window Narrows",
         "stat": "~10% national youth (annual) · 14–15% urban…"
       },
       {
-        "time": "1:38",
+        "time": "1:42",
         "headline": "PhD Holders Queuing for Peon Posts",
         "stat": "1.25 Cr (12.5M) applied for 35,000 railway jobs"
       },
       {
-        "time": "2:29",
+        "time": "2:38",
         "headline": "Old Before Rich: Southern India Enters Ageing at ~11% of Japan's Per-Capita Income",
         "stat": "Southern India ~$4.2K vs Japan $40K · 347M…"
       },
       {
-        "time": "3:25",
+        "time": "3:39",
         "headline": "75% of Seniors Have No Formal Pension",
         "stat": "72–78% no formal pension · ₹200/mo central floor"
       },
       {
-        "time": "4:13",
+        "time": "4:28",
         "headline": "Ayushman Bharat for 70+ Seniors: Hospital Cover Misses Chronic Monthly Medicines",
         "stat": "1.41 Cr (14.1M) Ayushman Vay Vandana 70+…"
       },
       {
-        "time": "4:49",
+        "time": "5:05",
         "headline": "Chennai 2019, Bengaluru 2024: The Real Urban Limits Are Water & Pipes",
         "stat": "Chennai 2019 · Bengaluru 2024 water crises"
       },
       {
-        "time": "5:31",
+        "time": "5:53",
         "headline": "Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
         "stat": "AP ₹25k / ₹30k / ₹40k · China 3,600 yuan…"
       },
       {
-        "time": "6:15",
+        "time": "6:40",
         "headline": "How Tamil Nadu Employs 43% of India's Factory Women, and Why Northern Schools Decide the 2040s",
         "stat": "Tamil Nadu employs 43% of India's factory women"
       },
       {
-        "time": "7:12",
+        "time": "7:38",
         "headline": "Turning Ageing Into a Skilled Care Economy",
         "stat": "Train 2–3M certified caregivers · Expand…"
       },
       {
-        "time": "7:54",
+        "time": "8:21",
         "headline": "Letting Young Workers and Ageing Cities Help Each Other",
         "stat": "Life expectancy at 60 now exceeds 18–19 years"
       },
       {
-        "time": "8:25",
+        "time": "8:53",
         "headline": "UNFPA 2025 Survey: India's Real Population Problem Is Blocked Family Choice",
         "stat": "36% unintended pregnancy · 30% unmet desire…"
       },
       {
-        "time": "9:15",
+        "time": "9:46",
         "headline": "What Indians Actually Want: Two Children, Not State Pressure",
         "stat": "41% of women & 33% of men say 2 children is…"
       },
       {
-        "time": "9:48",
+        "time": "10:21",
         "headline": "What Paul Ehrlich Missed From the Taxi",
         "stat": "1.48B people · 1.9 fertility · One closing…"
       },
       {
-        "time": "10:27",
+        "time": "11:02",
         "headline": "Invest in the Citizens Already Here",
         "stat": "2026–2040: Fifteen decisive years"
       },
       {
-        "time": "10:54",
+        "time": "11:31",
         "headline": "Every Census, Inquiry Report, Tax Table & Health Survey",
         "stat": "Open Public Records · 7 Episodes"
       }
@@ -4037,11 +4351,25 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Adoor_GH.jpg"
       },
       {
+        "title": "A 92 year old lady at PSBB School polling booth of Chennai Central Parliamentary Constituency for casting her vote during the 5th and final ",
+        "author": "Wikimedia Commons Contributor",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_92_year_old_lady_at_PSBB_School_polling_booth_of_Chennai_Central_Parliamentary_Constituency_for_casting_her_vote_during_the_5th_and_final_phase_of_General_Election-2009,_on_May_13,_2009.jpg"
+      },
+      {
         "title": "A class test in Shahid Matangini Hazra Government College for Women, West Bengal, India (2016)",
         "author": "Wikimedia Commons Contributor",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:A_class_test_in_Shahid_Matangini_Hazra_Government_College_for_Women,_West_Bengal,_India_(2016).jpg"
+      },
+      {
+        "title": "Computerlabxaviers",
+        "author": "Snehalkanodia",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Computerlabxaviers.jpg"
       },
       {
         "title": "Dholpur House",
@@ -4051,6 +4379,20 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dholpur_House.jpg"
       },
       {
+        "title": "Mumbai 03-2016 59 Dockyard Road station",
+        "author": "A.Savin",
+        "license": "FAL",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_59_Dockyard_Road_station.jpg"
+      },
+      {
+        "title": "Ramdei, a resident of Nadli, Kangra district, making leaf plates 03",
+        "author": "Satdeep Gill",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ramdei,_a_resident_of_Nadli,_Kangra_district,_making_leaf_plates_03.jpg"
+      },
+      {
         "title": "An elderly villager of the Bodo community",
         "author": "Wikimedia Commons",
         "license": "CC BY 4.0",
@@ -4058,11 +4400,18 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:An_elderly_villager_of_the_Bodo_community.jpg"
       },
       {
-        "title": "UNFPA India Ageing Report 2023",
-        "author": "Public Archive",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0/",
-        "source_url": "https://india.unfpa.org/"
+        "title": "FarmWorker",
+        "author": "Arne Hückelheim",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FarmWorker.JPG"
+      },
+      {
+        "title": "Abounded",
+        "author": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Abounded.jpg"
       },
       {
         "title": "Ananthapuri Hospitals and Research Institute",
@@ -4086,11 +4435,32 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Private_Water_Tanker_in_Chennai_(15_March_2017).jpg"
       },
       {
-        "title": "NITI Aayog Composite Water Management Index 2.0 (2019)",
+        "title": "Water Level of Chembarambakkam Lake (15 March 2017)",
+        "author": "InformationForHumans",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water_Level_of_Chembarambakkam_Lake_(15_March_2017).jpg"
+      },
+      {
+        "title": "Daily Travelogue · Seoul Songpa District",
         "author": "Public Archive",
-        "license": "Official Government of India Record (GODL-India)",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=tuzM_zzBf20"
+      },
+      {
+        "title": "Urban healthcare centre",
+        "author": "SeekerAlamahgem",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Urban_healthcare_centre.jpg"
+      },
+      {
+        "title": "A Rally of ASHA workers of Lahowal during the Public Information Campaign on Bharat Nirman at Lahowal High School, Guwahati on September 21,",
+        "author": "Ministry of Information and Broadcasting",
+        "license": "GODL-India",
         "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "source_url": "https://www.niti.gov.in/"
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Rally_of_ASHA_workers_of_Lahowal_during_the_Public_Information_Campaign_on_Bharat_Nirman_at_Lahowal_High_School,_Guwahati_on_September_21,_2008.jpg"
       },
       {
         "title": "A senior citizen above 80 is casting his vote from home in Bhopal -02",
@@ -4100,6 +4470,13 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:A_senior_citizen_above_80_is_casting_his_vote_from_home_in_Bhopal_-02.jpg"
       },
       {
+        "title": "Elderly Women on Mall - Manali - Himachal Pradesh - India (25991503753)",
+        "author": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elderly_Women_on_Mall_-_Manali_-_Himachal_Pradesh_-_India_(25991503753).jpg"
+      },
+      {
         "title": "A couple captured with kid in Mamallapuram shore temple",
         "author": "Wikimedia Commons Contributor",
         "license": "CC BY 2.0",
@@ -4107,11 +4484,46 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:A_couple_captured_with_kid_in_Mamallapuram_shore_temple.jpg"
       },
       {
+        "title": "Hospital",
+        "author": "Sreedhareeyam",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hospital_.jpg"
+      },
+      {
+        "title": "Max Building",
+        "author": "Binodkpn",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Max_Building.jpg"
+      },
+      {
         "title": "Maharani's College for Women, Mysore",
         "author": "Christopher J. Fynn",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Maharani%27s_College_for_Women,_Mysore.jpg"
+      },
+      {
+        "title": "Elected women representatives of Panchayati Raj Institutions and Urban Local Bodies from across the country at an interactive meeting attend",
+        "author": "Wikimedia Commons",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elected_women_representatives_of_Panchayati_Raj_Institutions_and_Urban_Local_Bodies_from_across_the_country_at_an_interactive_meeting_attended_by_the_visiting_Executive_Director_of_United_Nations_Development_Fund_for_Women.jpg"
+      },
+      {
+        "title": "Kerala Institute of Medical Sciences Thiruvananthapuram",
+        "author": "Adnan Haleem",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kerala_Institute_of_Medical_Sciences_Thiruvananthapuram.jpg"
+      },
+      {
+        "title": "IGMC SHIMLA",
+        "author": "Arvinjones at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IGMC_SHIMLA.jpg"
       }
     ],
     "corrections": [],
