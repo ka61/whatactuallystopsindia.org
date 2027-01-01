@@ -1175,6 +1175,14 @@ main.gs-main {
 .gs-title-row a { color: var(--link); }
 .gs-title-row a:visited { color: var(--link-visited); }
 
+.gs-ep-meta {
+  font-size: 11.4px;
+  color: var(--muted);
+  margin: 0 0 3px;
+  line-height: 1.32;
+  font-variant-numeric: tabular-nums;
+}
+
 .gs-green-meta {
   display: inline-block;
   font-size: 11.2px;
@@ -2307,10 +2315,15 @@ details.compact-fold > summary .cf-meta {
   text-decoration: none;
 }
 
+.mobile-only-nav {
+  display: none;
+}
+
 /* ==========================================================================
    6. Responsive Mobile & Print (Zero Horizontal Overflow, Zero Transitions)
    ========================================================================== */
 @media (max-width: 980px) {
+  .mobile-only-nav { display: block; }
   header.gs-topbar { position: static; }
   .gs-topbar-inner,
   .gs-topbar-inner.is-portal {

@@ -1016,8 +1016,10 @@ def render_series_index(
         ep_code = str(ep.get("ep_code") or ep.get("label") or f"EP {ep['number']}")
         hay = f"ep{ep['number']} ep {ep['number']} part {ep['number']} {ep_code} {ep['label']} {ep['season_id']} {ep['title']} {ep['summary']} {' '.join(agencies)} {outline_txt}".lower()
 
-        ag_disp = ", ".join(agencies[:5]) + (f" +{len(agencies)-5}" if len(agencies) > 5 else "")
-        green_line = f"{ep['season_short']} · {ep['scene_count']} sections" + (f" · {ag_disp}" if ag_disp else "")
+        meta_parts = [ep["season_short"], f"{ep['scene_count']} sections"]
+        if agencies:
+            meta_parts.append(f"{len(agencies)} archives")
+        meta_line = " · ".join(meta_parts)
 
         thumb_rel = str(ep.get("thumb") or "").strip()
         thumb_html = (
@@ -1034,26 +1036,22 @@ def render_series_index(
         publish_at = str(ep.get("publish_at") or "").strip()
         is_sched = is_scheduled_future(publish_at)
         ist_lbl = format_ist_label(publish_at)
-        status_badge = str(ep.get("status_badge") or "").strip()
 
         if yt_id and not is_sched:
-            yt_action = f'\n              <a class="action-watch" href="https://www.youtube.com/watch?v={esc(yt_id)}" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube ↗</a>'
-            foot_pill_html = f'<span class="gs-season-pill">{esc(ep["label"] + " · Published " + pub_date if pub_date else ep["label"] + " · " + ep["group"])}</span>'
+            yt_action = f'\n              <a class="action-watch" href="https://www.youtube.com/watch?v={esc(yt_id)}" target="_blank" rel="noopener noreferrer">▶ Watch ↗</a>'
+            foot_pill_html = f'<span class="gs-season-pill">{esc("Published " + pub_date if pub_date else ep["label"])}</span>'
         elif is_sched and yt_id:
             yt_action = f'\n              <span class="action-scheduled" data-yt-scheduled data-yt-id="{esc(yt_id)}" data-publish-at="{esc(publish_at)}">Premieres {esc(ist_lbl)}</span>'
-            foot_pill_html = f'<span class="gs-season-pill" data-yt-foot-pill data-label="{esc(ep["label"])}" data-pub-date="{esc(pub_date)}" data-publish-at="{esc(publish_at)}">{esc(ep["label"])} · Scheduled {esc(pub_date)}</span>'
+            foot_pill_html = f'<span class="gs-season-pill" data-yt-foot-pill data-label="{esc(ep["label"])}" data-pub-date="{esc(pub_date)}" data-publish-at="{esc(publish_at)}">Scheduled {esc(pub_date)}</span>'
         elif is_sched:
-            yt_action = f'\n              <span class="action-scheduled">Upcoming · {esc(ist_lbl)}</span>'
-            foot_pill_html = f'<span class="gs-season-pill">{esc(ep["label"])} · Upcoming {esc(ist_lbl)}</span>'
-        elif status_badge:
-            yt_action = f'\n              <span class="action-scheduled">{esc(status_badge)}</span>'
-            foot_pill_html = f'<span class="gs-season-pill">{esc(ep["label"])} · {esc(ep["group"])}</span>'
+            yt_action = f'\n              <span class="action-scheduled">Premieres {esc(ist_lbl)}</span>'
+            foot_pill_html = f'<span class="gs-season-pill">Upcoming {esc(ist_lbl)}</span>'
         else:
             yt_action = ""
-            foot_pill_html = f'<span class="gs-season-pill">{esc(ep["label"])} · {esc(ep["group"])}</span>'
+            foot_pill_html = f'<span class="gs-season-pill">{esc(ep["label"])}</span>'
 
         credits_link = (
-            f'\n              <a href="{esc(ep_href)}#ep-credits">Media credits ({len(ep.get("credits") or [])})</a>'
+            f'\n              <a href="{esc(ep_href)}#ep-credits">Credits ({len(ep.get("credits") or [])})</a>'
             if ep.get("credits")
             else ""
         )
@@ -1066,16 +1064,14 @@ def render_series_index(
               <h3 class="gs-title-row">
                 <span class="gs-ep-tag">{esc(ep_code)}</span><a href="{esc(ep_href)}">{esc(ep['title'])}</a>
               </h3>
-              <div class="gs-green-meta">{esc(green_line)}</div>
+              <div class="gs-ep-meta">{esc(meta_line)}</div>
               <p class="gs-snippet">{esc(ep['summary'])}</p>
             </div>
           </div>
           <div class="gs-entry-foot">
-            <div class="gs-actions">
-              <a href="{esc(ep_href)}">Full dossier</a>{yt_action}
-              <a href="{esc(ep_href)}#ep-sources">Sources &amp; citations ({len(ep.get('sources') or []) + len(ep.get('references') or [])})</a>{credits_link}
+            <div class="gs-actions">{yt_action}
+              <a href="{esc(ep_href)}#ep-sources">Sources ({len(ep.get('sources') or []) + len(ep.get('references') or [])})</a>{credits_link}
               <a href="{esc(ep_href)}#ep-outline">Outline ({len(ep.get('outline') or [])})</a>
-              <a class="action-alert" href="{esc(ep_href)}#ep-complaints">Report error</a>
             </div>
             {foot_pill_html}
           </div>
@@ -1109,10 +1105,13 @@ def render_series_index(
         else ""
     )
 
+    has_any_yt = any(str(e.get("youtube_id") or "").strip() for e in episodes)
+    series_status_tail = "" if has_any_yt else " · Videos in production"
+
     main_html = f"""      <div class="card-wrap is-series-{esc(series_cfg['key'])}">
         <div class="dossier-nav-bar">
           <div class="gs-breadcrumb"><a class="ico-inline" href="{esc(rel_root)}index.html">{HOME_SVG} Home</a> <span>/</span> <strong>{esc(series_cfg['name'])}</strong></div>
-          <div>{render_series_nav_pills(rel_root, active_series=series_cfg['key'], counts=series_counts)}</div>
+          <div class="mobile-only-nav">{render_series_nav_pills(rel_root, active_series=series_cfg['key'], counts=series_counts)}</div>
         </div>
         <div class="dossier-head-grid no-thumb">
           <div>
@@ -1120,13 +1119,11 @@ def render_series_index(
               <h1>{esc(series_cfg['name'])}</h1>
               {series_pl_btn}
             </div>
-            <div class="gs-green-meta">{len(episodes)} episodes · {tot_src} linked portals · {tot_refs} archived citations{f" · {tot_cr} media attributions" if tot_cr else ""}</div>
+            <div class="gs-ep-meta">{len(episodes)} episodes · {tot_src} linked portals · {tot_refs} archived citations{f" · {tot_cr} media attributions" if tot_cr else ""}{series_status_tail}</div>
             <p class="dossier-summary">{esc(series_cfg['subtitle'])}</p>
           </div>
         </div>
       </div>
-
-{render_complaints_strip(site, rel_root, subject=f"{series_cfg['name']} Inquiry")}
 
       <section id="tab-episodes" class="gs-panel is-active" role="tabpanel" data-tab-panel>
 {quick_filter_bar}        <div class="active-filter-bar" data-active-filter>
@@ -1422,8 +1419,6 @@ def render_episode(
 {hero_inner_html}
       </div>
 
-{render_complaints_strip(site, rel_root, subject=f"{series_cfg['short_name']} {ep_code}: {ep['title']}")}
-
       <section id="ep-sources" class="gs-panel is-active" role="tabpanel" data-tab-panel>
         <div class="card-wrap">
           <div class="card-head"><h2>Primary Sources &amp; Official Records</h2><span>{len(ep_sources)} cited portals</span></div>
@@ -1497,12 +1492,11 @@ def render_episode(
 
 
 def render_sources_page(site: Dict[str, Any], series1_eps: List[Dict[str, Any]], sources: List[Dict[str, Any]], series1_cfg: Dict[str, Any], series_counts: Dict[str, int]) -> str:
-    main_html = f"""{render_complaints_strip(site, "./", subject="Source Inquiry: What Actually Stops India")}
-      <div class="card-wrap">
+    main_html = f"""      <div class="card-wrap">
         <div class="dossier-head-grid no-thumb">
           <div>
             <h1>Official Data Portals</h1>
-            <div class="gs-green-meta">{len(sources)} verified public repositories · Shared across all three documentary series</div>
+            <div class="gs-ep-meta">{len(sources)} verified public repositories · Shared across all three documentary series</div>
             <p class="dossier-summary">Every episode across What Actually Stops India, India: The 1.5 Billion Story, and India Beyond Borders cites published official datasets, statutory filings, and public performance audits.</p>
           </div>
         </div>
