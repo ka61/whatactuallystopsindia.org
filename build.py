@@ -82,6 +82,7 @@ SCHOLAR_JS = """<script>
       if (!btn) return;
       e.preventDefault();
       activateTab(btn.getAttribute('data-tab-target'), true);
+      if (window.scrollY > 260) window.scrollTo(0, 0);
     });
     document.addEventListener('click', function (e) {
       var link = e.target.closest('[data-open-tab]');
@@ -91,6 +92,8 @@ SCHOLAR_JS = """<script>
         e.preventDefault();
         activateTab(tid, true);
         setRail(false);
+        var targetEl = document.getElementById(tid);
+        if (targetEl && tid !== 'tab-all') targetEl.scrollIntoView({ behavior: 'auto', block: 'start' });
       }
     });
     function syncHash() {
@@ -269,10 +272,48 @@ SCHOLAR_JS = """<script>
   });
 
   if (entries.length) {
-    var qp = searchInput ? new URLSearchParams(window.location.search).get('q') : null;
+    var usp = new URLSearchParams(window.location.search);
+    var qp = usp.get('q');
+    var sp = usp.get('season');
+    var ap = usp.get('agency');
     if (qp && searchInput) searchInput.value = qp;
+    if (sp) {
+      curSeason = sp;
+      var stree = document.querySelector('[data-season-tree="' + sp.replace(/"/g, '') + '"]');
+      if (stree) stree.open = true;
+    }
+    if (ap) curAgency = ap;
     applyScholarFilters(true);
   }
+
+  // Instant keyboard navigation: / focuses search, Esc clears/closes, [ and ] jump prev/next episode
+  document.addEventListener('keydown', function (e) {
+    var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+    var inField = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+    if (e.key === 'Escape') {
+      setRail(false);
+      if (searchInput && document.activeElement === searchInput) {
+        if (searchInput.value) {
+          searchInput.value = '';
+          applyScholarFilters(true);
+        }
+        searchInput.blur();
+      }
+      return;
+    }
+    if (inField || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === '/' && searchInput) {
+      e.preventDefault();
+      searchInput.focus();
+      searchInput.select();
+    } else if (e.key === '[') {
+      var prevLink = document.querySelector('[data-prev-ep]');
+      if (prevLink && prevLink.href) window.location.href = prevLink.href;
+    } else if (e.key === ']') {
+      var nextLink = document.querySelector('[data-next-ep]');
+      if (nextLink && nextLink.href) window.location.href = nextLink.href;
+    }
+  });
 
   // Auto-activate scheduled YouTube episodes the exact minute publish_at arrives
   (function () {
@@ -314,7 +355,8 @@ SCHOLAR_JS = """<script>
         if (h2) h2.textContent = 'Watch Episode' + (pd ? ' · Published ' + pd : '');
         if (ext) {
           ext.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(vid);
-          ext.textContent = 'Open on YouTube ↗';
+          ext.textContent = '▶ Watch on YouTube ↗';
+          ext.classList.add('is-watch');
         }
         if (wrap) {
           wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '" title="' + title.replace(/"/g, '&quot;') + '" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
@@ -439,7 +481,7 @@ def render_left_rail(
             else ""
         )
         season_trees.append(
-            f"""          <details class="rail-tree" {is_open}>
+            f"""          <details class="rail-tree" data-season-tree="{esc(sid)}" {is_open}>
             <summary><span><span class="tree-chev">▸</span> {esc(gname)}</span><span class="facet-cnt">{len(eps)}</span></summary>
             <ul class="tree-children">
               {f'<li>{filter_btn}</li>' if filter_btn else ''}
@@ -554,6 +596,7 @@ def render_shell(
     tabs_html: str,
     main_html: str,
     with_rail: bool = True,
+    sub_extra_html: str = "",
 ) -> str:
     full_title = title if site["name"] in title else f"{title} | {site['name']}"
     canonical_url = site["base_url"].rstrip("/") + canonical_path
@@ -579,16 +622,19 @@ def render_shell(
         else render_series_nav_pills(rel_root, active_series="portal" if active_key == "portal" else series_cfg["key"], counts=series_counts)
     )
 
+    controls_inner = f"{tabs_html}\n        {sub_extra_html}".strip()
+    controls_html = f'<div class="gs-sub-controls">{controls_inner}</div>' if controls_inner else ""
+
     subbar_html = (
         f"""  <div class="gs-subbar">
     <div class="gs-subbar-inner">
       <div class="gs-sub-left">
-        <button type="button" class="gs-menu-btn" data-rail-open>☰ Filters</button>
+        <button type="button" class="gs-menu-btn" data-rail-open>☰ Index</button>
         <p class="gs-section-title">{esc(section_label)}</p>
       </div>
       <div class="gs-sub-right">
         <span class="gs-result-stats" data-result-stats>{esc(stats_text)}</span>
-        {tabs_html}
+        {controls_html}
       </div>
     </div>
   </div>"""
@@ -628,11 +674,11 @@ def render_shell(
 <body>
   <div class="rail-backdrop" data-rail-backdrop></div>
 
-  <header class="gs-topbar">
+  <header class="gs-topbar" id="top">
     <div class="gs-topbar-inner{' is-portal' if not with_rail else ''}">
       <a class="gs-brand" href="{esc(portal_href)}">
         <span class="gs-brand-name">What Actually Stops <span>India</span></span>
-        <span class="gs-brand-sub">{esc(site['domain'])}{'' if not with_rail else ' · Documentary Reference Portal'}</span>
+        <span class="gs-brand-sub">{esc(site['domain'])}</span>
       </a>
 
 {search_block}
@@ -641,7 +687,7 @@ def render_shell(
         <a class="gs-util-link" href="{esc(sources_href)}">Portals</a>
         <a class="gs-util-link" href="{esc(standards_href)}">Standards</a>
         {yt_link}
-        <a class="gs-complaint-pill" href="{esc(standards_href)}#complaints">{'Corrections' if not with_rail else 'Complaints &amp; Corrections'}</a>
+        <a class="gs-complaint-pill" href="{esc(standards_href)}#complaints">Corrections</a>
       </nav>
     </div>
   </header>
@@ -671,14 +717,14 @@ def render_shell(
 def render_complaints_strip(site: Dict[str, Any], rel_root: str, subject: str = "") -> str:
     email = site["contact_email"]
     mailto = f"mailto:{email}" + (f"?subject={esc(subject).replace(' ', '%20')}" if subject else "")
-    return f"""      <div class="complaints-strip" role="note" aria-label="Complaints, Corrections and Right of Reply">
+    return f"""      <div class="complaints-strip" role="note" aria-label="Corrections and Right of Reply">
         <span class="complaints-strip-text">
-          <strong>Complaints, Corrections &amp; Right of Reply:</strong> Report errors, missing credits, or official institutional responses directly via email.
+          <strong>Corrections &amp; Right of Reply:</strong> Report factual errors, missing credits, or official institutional replies:
         </span>
         <span class="complaints-strip-actions">
           <a class="email-chip" href="{mailto}">{esc(email)}</a>
           <button type="button" class="copy-chip" data-copy-email="{esc(email)}">Copy</button>
-          <a href="{esc(rel_root)}standards.html#complaints" style="font-size:12px;color:var(--alert-ink);font-weight:600;">Policy &amp; Log →</a>
+          <a href="{esc(rel_root)}standards.html#complaints" style="font-size:11.2px;color:var(--alert-ink);font-weight:600;">Policy →</a>
         </span>
       </div>"""
 
@@ -1072,7 +1118,7 @@ def render_series_index(
           <button type="button" class="gs-tab is-active" role="tab" aria-selected="true" data-tab-target="tab-episodes">Episodes <span class="gs-tab-cnt">({len(episodes)})</span></button>
           <button type="button" class="gs-tab" role="tab" aria-selected="false" data-tab-target="tab-sources">Data Portals <span class="gs-tab-cnt">({len(sources)})</span></button>
           <button type="button" class="gs-tab" role="tab" aria-selected="false" data-tab-target="tab-standards">Standards</button>
-          <button type="button" class="gs-tab is-alert" role="tab" aria-selected="false" data-tab-target="tab-complaints">Complaints &amp; Corrections</button>
+          <button type="button" class="gs-tab is-alert" role="tab" aria-selected="false" data-tab-target="tab-complaints">Complaints</button>
         </div>"""
 
     entries_html: List[str] = []
@@ -1150,14 +1196,44 @@ def render_series_index(
         </article>"""
         )
 
-    main_html = f"""      <div class="card-wrap">
+    # Build 1-click topic/era quick filter chips when series has multiple groups
+    qf_counts: Counter = Counter(str(e.get("season_id") or "") for e in episodes)
+    qf_names: Dict[str, str] = {}
+    for e in episodes:
+        sid = str(e.get("season_id") or "")
+        qf_names.setdefault(sid, str(e.get("season_short") or e.get("group") or sid))
+    ordered_sids = [sid for sid in series_cfg["season_order"] if sid in qf_counts] + [
+        sid for sid in qf_counts if sid not in series_cfg["season_order"]
+    ]
+    quick_filter_bar = ""
+    if len(ordered_sids) > 1 and len(episodes) > len(ordered_sids):
+        qf_btns = [f'<button type="button" class="qf-chip is-active" data-filter-season="ALL">All <b>({len(episodes)})</b></button>']
+        for sid in ordered_sids:
+            qf_btns.append(
+                f'<button type="button" class="qf-chip" data-filter-season="{esc(sid)}" data-topic-name="{esc(qf_names[sid])}">{esc(qf_names[sid])} <b>({qf_counts[sid]})</b></button>'
+            )
+        quick_filter_bar = (
+            f'        <div class="series-quick-filters" aria-label="Quick topic filters">\n'
+            f'          <span class="qf-label">Jump:</span>\n          ' + "\n          ".join(qf_btns) + "\n        </div>\n"
+        )
+
+    series_pl_btn = (
+        '<a class="portal-yt-btn" href="https://www.youtube.com/playlist?list=PLYdaXmy69OxA" target="_blank" rel="noopener noreferrer">▶ Full YouTube Playlist ↗</a>'
+        if series_cfg["key"] == "main"
+        else ""
+    )
+
+    main_html = f"""      <div class="card-wrap is-series-{esc(series_cfg['key'])}">
         <div class="dossier-nav-bar">
           <div class="gs-breadcrumb"><a href="{esc(rel_root)}index.html">Home (All 3 Series)</a> <span>/</span> <strong>{esc(series_cfg['name'])}</strong></div>
           <div>{render_series_nav_pills(rel_root, active_series=series_cfg['key'], counts=series_counts)}</div>
         </div>
         <div class="dossier-head-grid no-thumb">
           <div>
-            <h1>{esc(series_cfg['name'])}</h1>
+            <div class="dossier-title-row">
+              <h1>{esc(series_cfg['name'])}</h1>
+              {series_pl_btn}
+            </div>
             <div class="gs-green-meta">{len(episodes)} episodes · {tot_src} linked portals · {tot_refs} archived citations{f" · {tot_cr} media attributions" if tot_cr else ""}</div>
             <p class="dossier-summary">{esc(series_cfg['subtitle'])}</p>
           </div>
@@ -1167,7 +1243,7 @@ def render_series_index(
 {render_complaints_strip(site, rel_root, subject=f"{series_cfg['name']} Inquiry")}
 
       <section id="tab-episodes" class="gs-panel is-active" role="tabpanel" data-tab-panel>
-        <div class="active-filter-bar" data-active-filter>
+{quick_filter_bar}        <div class="active-filter-bar" data-active-filter>
           <span data-active-filter-text></span>
           <button type="button" class="clear-filter-btn" data-reset-filters>Reset filters</button>
         </div>
@@ -1255,41 +1331,35 @@ def render_episode(
     is_sched = is_scheduled_future(publish_at)
     ist_lbl = format_ist_label(publish_at)
     chan_url = str(site.get("youtube_channel_url") or "https://www.youtube.com").strip()
-    video_html = ""
+    has_video_stage = bool((yt_id and not is_sched) or is_sched)
+    video_stage_html = ""
+    video_card_attrs = ""
+    watch_chip_html = ""
+
     if yt_id and not is_sched:
-        pub_tag = f" · Published {esc(pub_date)}" if pub_date else ""
-        video_html = f"""      <div class="card-wrap video-card">
-        <div class="card-head">
-          <h2>Watch Episode{pub_tag}</h2>
-          <span><a class="watch-ext-link" href="https://www.youtube.com/watch?v={esc(yt_id)}" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a></span>
-        </div>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube-nocookie.com/embed/{esc(yt_id)}" title="{esc(ep['title'])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-      </div>"""
+        yt_watch_url = f"https://www.youtube.com/watch?v={esc(yt_id)}"
+        video_stage_html = f"""          <div class="video-wrap">
+            <iframe src="https://www.youtube-nocookie.com/embed/{esc(yt_id)}" title="{esc(ep['title'])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>"""
+        watch_chip_html = f'<a class="dq-chip is-watch" href="{yt_watch_url}" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube ↗</a>'
     elif is_sched:
         bg_img = f'<img src="{esc(rel_root)}{esc(thumb_rel)}" alt="" loading="lazy" />' if thumb_rel else ""
-        attrs = (
-            f' data-yt-video-card data-yt-id="{esc(yt_id)}" data-yt-title="{esc(ep["title"])}" data-publish-at="{esc(publish_at)}" data-pub-date="{esc(pub_date)}"'
-            if yt_id
-            else ""
-        )
-        video_html = f"""      <div class="card-wrap video-card"{attrs}>
-        <div class="card-head">
-          <h2>Scheduled Premiere · {esc(ist_lbl)}</h2>
-          <span><a class="watch-ext-link" href="{esc(chan_url)}" target="_blank" rel="noopener noreferrer">YouTube Channel ↗</a></span>
-        </div>
-        <div class="video-wrap">
-          <div class="video-scheduled-stage">
-            {bg_img}
-            <div class="video-scheduled-inner">
-              <div class="video-scheduled-kicker">Scheduled Release on YouTube</div>
-              <div class="video-scheduled-time">Premieres {esc(ist_lbl)}</div>
-              <a class="video-scheduled-btn" href="{esc(chan_url)}" target="_blank" rel="noopener noreferrer">Subscribe on YouTube ↗</a>
+        if yt_id:
+            video_card_attrs = (
+                f' data-yt-video-card data-yt-id="{esc(yt_id)}" data-yt-title="{esc(ep["title"])}" '
+                f'data-publish-at="{esc(publish_at)}" data-pub-date="{esc(pub_date)}"'
+            )
+        video_stage_html = f"""          <div class="video-wrap">
+            <div class="video-scheduled-stage">
+              {bg_img}
+              <div class="video-scheduled-inner">
+                <div class="video-scheduled-kicker">Scheduled Release on YouTube</div>
+                <div class="video-scheduled-time">Premieres {esc(ist_lbl)}</div>
+                <a class="video-scheduled-btn" href="{esc(chan_url)}" target="_blank" rel="noopener noreferrer">Subscribe on YouTube ↗</a>
+              </div>
             </div>
-          </div>
-        </div>
-      </div>"""
+          </div>"""
+        watch_chip_html = f'<a class="dq-chip watch-ext-link" href="{esc(chan_url)}" target="_blank" rel="noopener noreferrer">Scheduled: {esc(ist_lbl)}</a>'
 
     src_rows = "\n".join(
         f"""            <tr>
@@ -1370,20 +1440,62 @@ def render_episode(
 
     ep_code = str(ep.get("ep_code") or ep.get("label") or f"EP {ep['number']}")
     ep_idx = next((i for i, e in enumerate(episodes) if e["id"] == ep["id"]), 0)
-    prev_code = str(episodes[ep_idx-1].get("ep_code") or episodes[ep_idx-1].get("label") or f"EP {episodes[ep_idx-1]['number']}") if ep_idx > 0 else ""
-    next_code = str(episodes[ep_idx+1].get("ep_code") or episodes[ep_idx+1].get("label") or f"EP {episodes[ep_idx+1]['number']}") if ep_idx + 1 < len(episodes) else ""
-    prev_a = f'<a href="./{episodes[ep_idx-1]["id"]}.html">← {esc(prev_code)}</a>' if ep_idx > 0 else ""
-    next_a = f'<a href="./{episodes[ep_idx+1]["id"]}.html">{esc(next_code)} →</a>' if ep_idx + 1 < len(episodes) else ""
+    prev_ep = episodes[ep_idx - 1] if ep_idx > 0 else None
+    next_ep = episodes[ep_idx + 1] if ep_idx + 1 < len(episodes) else None
+    prev_code = str(prev_ep.get("ep_code") or prev_ep.get("label") or f"EP {prev_ep['number']}") if prev_ep else ""
+    next_code = str(next_ep.get("ep_code") or next_ep.get("label") or f"EP {next_ep['number']}") if next_ep else ""
+    prev_a = f'<a href="./{prev_ep["id"]}.html" data-prev-ep title="Previous episode ([)">← {esc(prev_code)}</a>' if prev_ep else ""
+    next_a = f'<a href="./{next_ep["id"]}.html" data-next-ep title="Next episode (])">{esc(next_code)} →</a>' if next_ep else ""
     series_home_href = f"{rel_root}{series_cfg['index_rel']}"
 
-    thumb_box = (
-        f"""          <div class="gs-thumb-link" style="cursor:default;">
+    ep_jump_btns = []
+    if prev_ep:
+        ep_jump_btns.append(f'<a class="ep-jump-btn" href="./{prev_ep["id"]}.html" title="{esc(prev_code)}: {esc(prev_ep["title"])} ([)">← {esc(prev_code)}</a>')
+    if next_ep:
+        ep_jump_btns.append(f'<a class="ep-jump-btn" href="./{next_ep["id"]}.html" title="{esc(next_code)}: {esc(next_ep["title"])} (])">{esc(next_code)} →</a>')
+    ep_jump_html = f'<div class="ep-jump-nav" aria-label="Adjacent episodes">{"".join(ep_jump_btns)}</div>' if ep_jump_btns else ""
+
+    quick_bar_html = f"""            <div class="dossier-quick-bar">
+              {watch_chip_html}
+              <a class="dq-chip" href="#ep-sources" data-open-tab="ep-sources">Sources ({len(ep_sources) + len(ep_refs)})</a>
+              <a class="dq-chip" href="#ep-outline" data-open-tab="ep-outline">Outline ({len(outline)})</a>
+              <a class="dq-chip" href="#ep-credits" data-open-tab="ep-credits">Credits ({len(ep_credits)})</a>
+              <a class="dq-chip is-alert" href="#ep-complaints" data-open-tab="ep-complaints">Report Error</a>
+            </div>"""
+
+    pub_meta_tail = f" · Published {pub_date}" if (pub_date and not is_sched) else (f" · Premieres {ist_lbl}" if is_sched else "")
+    green_meta_line = f"{ep['group']} · {ep['runtime']} · {ep['scene_count']} sections · {len(ep_sources)} portals · {len(ep_refs)} citations · {len(ep_credits)} credits{pub_meta_tail}"
+
+    if has_video_stage:
+        hero_inner_html = f"""        <div class="dossier-hero-split"{video_card_attrs}>
+          <div class="dossier-hero-media">
+{video_stage_html}
+          </div>
+          <div class="dossier-hero-info">
+            <h1><span class="gs-ep-tag">{esc(ep_code)}</span>{esc(ep['title'])}</h1>
+            <div class="gs-green-meta">{esc(green_meta_line)}</div>
+            <p class="dossier-summary">{esc(ep['summary'])}</p>
+{quick_bar_html}
+          </div>
+        </div>"""
+    else:
+        thumb_box = (
+            f"""          <div class="gs-thumb-link" style="cursor:default;">
             <img src="{esc(rel_root)}{esc(thumb_rel)}" alt="{esc(ep['title'])}" />
             <span class="gs-thumb-dur">{esc(ep['runtime'])}</span>
           </div>"""
-        if thumb_rel
-        else ""
-    )
+            if thumb_rel
+            else ""
+        )
+        hero_inner_html = f"""        <div class="dossier-head-grid {'' if thumb_rel else 'no-thumb'}">
+{thumb_box}
+          <div>
+            <h1><span class="gs-ep-tag">{esc(ep_code)}</span>{esc(ep['title'])}</h1>
+            <div class="gs-green-meta">{esc(green_meta_line)}</div>
+            <p class="dossier-summary">{esc(ep['summary'])}</p>
+{quick_bar_html}
+          </div>
+        </div>"""
 
     credits_body = (
         f"""          <table class="gs-table">
@@ -1396,7 +1508,23 @@ def render_episode(
         else f'          <div class="card-body"><p style="margin:0;color:var(--ink-2);">Full per-frame Wikimedia Commons and archival attribution ledger will publish alongside the final YouTube master release.</p></div>'
     )
 
-    main_html = f"""      <div class="card-wrap">
+    how_fold_html = (
+        f"""          <details class="compact-fold">
+            <summary><span class="cf-left">How to Read the Numbers &amp; Methodology</span><span class="cf-meta">{len(how_list)} notes</span></summary>
+            <div class="compact-fold-body">
+              <ul class="gs-list">
+{how_lis}
+              </ul>
+            </div>
+          </details>"""
+        if how_list
+        else ""
+    )
+
+    prev_bottom = f'<a href="./{prev_ep["id"]}.html">← {esc(prev_code)}: {esc(prev_ep["title"][:42])}</a>' if prev_ep else f'<a href="{esc(series_home_href)}">← {esc(series_cfg["short_name"])}</a>'
+    next_bottom = f'<a href="./{next_ep["id"]}.html">{esc(next_code)}: {esc(next_ep["title"][:42])} →</a>' if next_ep else f'<a href="{esc(series_home_href)}">{esc(series_cfg["short_name"])} Index →</a>'
+
+    main_html = f"""      <div class="card-wrap is-series-{esc(series_cfg['key'])}">
         <div class="dossier-nav-bar">
           <div class="gs-breadcrumb">
             <a href="{esc(rel_root)}index.html">Home</a> <span>/</span>
@@ -1405,18 +1533,10 @@ def render_episode(
           </div>
           <div>{next_a}</div>
         </div>
-        <div class="dossier-head-grid {'' if thumb_rel else 'no-thumb'}">
-{thumb_box}
-          <div>
-            <h1><span class="gs-ep-tag">{esc(ep_code)}</span>{esc(ep['title'])}</h1>
-            <div class="gs-green-meta">{esc(ep['group'])} · {esc(ep['runtime'])} · {ep['scene_count']} sections · {len(ep_sources)} portals · {len(ep_refs)} citations · {len(ep_credits)} credits</div>
-            <p class="dossier-summary">{esc(ep['summary'])}</p>
-          </div>
-        </div>
+{hero_inner_html}
       </div>
 
 {render_complaints_strip(site, rel_root, subject=f"{series_cfg['short_name']} {ep_code}: {ep['title']}")}
-{video_html}
 
       <section id="ep-sources" class="gs-panel is-active" role="tabpanel" data-tab-panel>
         <div class="card-wrap">
@@ -1427,16 +1547,9 @@ def render_episode(
 {src_rows}
             </tbody>
           </table>
+{how_fold_html}
         </div>
 {refs_card_html}
-        <div class="card-wrap">
-          <div class="card-head"><h2>How to Read the Numbers</h2><span>Methodology</span></div>
-          <div class="card-body">
-            <ul class="gs-list">
-{how_lis}
-            </ul>
-          </div>
-        </div>
       </section>
 
       <section id="ep-outline" class="gs-panel is-active" role="tabpanel" data-tab-panel>
@@ -1456,7 +1569,7 @@ def render_episode(
           <div class="card-head"><h2>Third-Party Media &amp; Cartography Attributions</h2><span>{len(ep_credits)} verified works</span></div>
 {credits_body}
           <div class="card-body" style="background:var(--card-tint);border-top:1px solid var(--border-soft);">
-            <p style="font-size:12px;color:var(--muted);margin:0;">{esc(ep.get('original_media_note') or '')}</p>
+            <p style="font-size:11.4px;color:var(--muted);margin:0;">{esc(ep.get('original_media_note') or '')}</p>
           </div>
         </div>
       </section>
@@ -1469,7 +1582,13 @@ def render_episode(
             {corr_html}
           </div>
         </div>
-      </section>"""
+      </section>
+
+      <nav class="dossier-bottom-nav" aria-label="Episode pagination">
+        <span>{prev_bottom}</span>
+        <span><a href="#top">↑ Top</a> · <a href="{esc(series_home_href)}">All Episodes</a></span>
+        <span>{next_bottom}</span>
+      </nav>"""
 
     return render_shell(
         site,
@@ -1487,6 +1606,7 @@ def render_episode(
         stats_text=f"{ep['season_short']} · {ep['runtime']} · {len(ep_sources)} portals · {len(ep_refs)} citations",
         tabs_html=tabs_html,
         main_html=main_html,
+        sub_extra_html=ep_jump_html,
     )
 
 
@@ -1659,7 +1779,7 @@ def build_site() -> None:
         "ep_dir_rel": "episodes",
         "rail_heading": "Topics & Episodes",
         "season_order": SERIES1_SEASON_ORDER,
-        "search_placeholder": f"Search all {len(series1_eps)} episodes (EP 01–EP 51), agencies (MoRTH, NJDG, ISRO…), topics…",
+        "search_placeholder": f"Search {len(series1_eps)} episodes, agencies (MoRTH, NJDG, ISRO…), topics (/)",
     }
     pop_cfg = {
         "key": "population",
@@ -1670,7 +1790,7 @@ def build_site() -> None:
         "ep_dir_rel": "population/episodes",
         "rail_heading": "Population Parts (1–7)",
         "season_order": POP_SEASON_ORDER,
-        "search_placeholder": f"Search {len(pop_eps)} Population episodes (Census, NFHS, 1976, Delimitation, Ageing…)",
+        "search_placeholder": f"Search {len(pop_eps)} Population episodes (Census, NFHS, 1976, Ageing…) (/)",
     }
     emig_cfg = {
         "key": "emigration",
@@ -1681,7 +1801,7 @@ def build_site() -> None:
         "ep_dir_rel": "emigration/episodes",
         "rail_heading": "Emigration Eras & Parts (1–20)",
         "season_order": EMIG_SEASON_ORDER,
-        "search_placeholder": f"Search all {len(emig_eps)} Emigration episodes (Girmitiya, Gulf, H-1B, Brexit, Air India 182, 2050…)",
+        "search_placeholder": f"Search {len(emig_eps)} Emigration episodes (Girmitiya, Gulf, H-1B, 2050…) (/)",
     }
 
     if DIST_DIR.exists():
