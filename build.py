@@ -656,6 +656,10 @@ def render_shell(
   </main>"""
     )
 
+    theme_cls = "theme-portal" if not with_rail else f"theme-{series_cfg['key']}"
+    if active_key in ("sources", "standards"):
+        theme_cls = "theme-portal"
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -671,7 +675,7 @@ def render_shell(
   <meta property="og:url" content="{esc(canonical_url)}" />
   <link rel="stylesheet" href="{esc(rel_root)}assets/style.css" />
 </head>
-<body>
+<body class="{esc(theme_cls)}">
   <div class="rail-backdrop" data-rail-backdrop></div>
 
   <header class="gs-topbar" id="top">
