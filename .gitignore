@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+.local_leak_patterns.txt
+sync_episodes_from_storyboards.py
+sync_all_series_from_storyboards.py
+publish_to_github.sh

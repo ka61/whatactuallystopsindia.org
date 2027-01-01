@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "Ministry of Road Transport & Highways (MoRTH)",
+    "scope": "Annual road crashes, fatalities, highway black spots & road safety reports",
+    "url": "https://morth.nic.in/road-accident-in-india"
+  },
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "Ministry of Railways (Indian Railways)",
+    "scope": "Railway safety performance, track audits & operational yearbooks",
+    "url": "https://indianrailways.gov.in/"
+  },
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "Directorate General of Civil Aviation (DGCA)",
+    "scope": "Aviation market share, pilot duty-time rules & safety oversight records",
+    "url": "https://www.dgca.gov.in/"
+  },
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "National Judicial Data Grid (NJDG)",
+    "scope": "Live court pendency, disposal timelines, district & high court dockets",
+    "url": "https://njdg.ecourts.gov.in/njdg_v3/"
+  },
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "National Crime Records Bureau (NCRB)",
+    "scope": "Accidental deaths, fire fatalities, prison & undertrial statistics",
+    "url": "https://www.ncrb.mha.gov.in/"
+  },
+  {
+    "category": "Transport, Safety & Justice",
+    "agency": "Election Commission of India (ECI)",
+    "scope": "Electoral rolls, turnout records, candidate disclosures & election administration",
+    "url": "https://www.eci.gov.in/"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "Comptroller and Auditor General of India (CAG)",
+    "scope": "Independent performance audits of Union & State public spending",
+    "url": "https://cag.gov.in/en"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "National Payments Corporation of India (NPCI)",
+    "scope": "UPI, FASTag, and real-time digital public payment rail volumes",
+    "url": "https://www.npci.org.in/what-we-do/upi/product-statistics"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "Reserve Bank of India (RBI)",
+    "scope": "Macroeconomic time series, banking supervision & financial stability reports",
+    "url": "https://www.rbi.org.in/"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "Securities and Exchange Board of India (SEBI)",
+    "scope": "Capital market supervision, enforcement orders & disclosure filings",
+    "url": "https://www.sebi.gov.in/"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "Insurance Regulatory and Development Authority of India (IRDAI)",
+    "scope": "Annual health insurance claim settlement, deduction & grievance reports",
+    "url": "https://irdai.gov.in/"
+  },
+  {
+    "category": "Public Finance & Digital Rails",
+    "agency": "Finance Commission of India",
+    "scope": "Centre–state tax devolution and urban/rural local body grant awards",
+    "url": "https://fincomindia.nic.in/"
+  },
+  {
+    "category": "Science, Cities & Environment",
+    "agency": "Indian Space Research Organisation (ISRO)",
+    "scope": "Launch manifests, mission milestones, and technical updates",
+    "url": "https://www.isro.gov.in/"
+  },
+  {
+    "category": "Science, Cities & Environment",
+    "agency": "Central Pollution Control Board (CPCB)",
+    "scope": "Air quality monitoring, sewage treatment gaps, and river water audits",
+    "url": "https://cpcb.gov.in/"
+  },
+  {
+    "category": "Science, Cities & Environment",
+    "agency": "Central Ground Water Board (CGWB)",
+    "scope": "National aquifer mapping, groundwater extraction & recharge assessments",
+    "url": "https://cgwb.gov.in/"
+  },
+  {
+    "category": "Science, Cities & Environment",
+    "agency": "Ministry of Housing & Urban Affairs (MoHUA)",
+    "scope": "Swachh Survekshan, municipal waste processing, and urban mobility",
+    "url": "https://sbmurban.org/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "Food Safety and Standards Authority of India (FSSAI)",
+    "scope": "Food sample testing, licensing registries & safety compliance audits",
+    "url": "https://www.fssai.gov.in/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "Central Drugs Standard Control Organisation (CDSCO)",
+    "scope": "Pharmaceutical quality alerts (NSQ), Schedule M standards & drug safety",
+    "url": "https://cdsco.gov.in/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "Pratham ASER & NCERT PARAKH",
+    "scope": "Annual citizen-led & national foundational reading and numeracy audits",
+    "url": "https://asercentre.org/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "Ministry of Statistics & Programme Implementation (MoSPI / PLFS)",
+    "scope": "Periodic Labour Force Survey, employment, wages & national accounts",
+    "url": "https://www.mospi.gov.in/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "International Institute for Population Sciences (NFHS)",
+    "scope": "National Family Health Survey: nutrition, maternal health & households",
+    "url": "https://www.iipsindia.ac.in/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "Survey of India",
+    "scope": "Official external boundaries and administrative cartography of India",
+    "url": "https://surveyofindia.gov.in/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "World Bank Open Data & IMF WEO",
+    "scope": "Cross-country GDP per capita, fiscal, and institutional benchmarks",
+    "url": "https://data.worldbank.org/"
+  },
+  {
+    "category": "Health, Food, Education & Global Benchmarks",
+    "agency": "National Police Agency of Japan (NPA Japan)",
+    "scope": "Historical road-fatality reduction records and traffic enforcement benchmarks",
+    "url": "https://www.npa.go.jp/english/"
+  }
+]

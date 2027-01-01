@@ -1,0 +1,4120 @@
+[
+  {
+    "id": "ep01",
+    "number": "01",
+    "ep_code": "PART 01",
+    "season_id": "P1",
+    "season_short": "Fertility & Momentum",
+    "group": "Fertility & Momentum",
+    "label": "Part 1 of 7",
+    "title": "India's Fertility Rate Already Fell Below 2. Why Is India Still Getting Crowded?",
+    "thumb": "assets/thumbs/population/ep01.jpg",
+    "runtime": "~12:00",
+    "scene_count": 19,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "India's fertility is already below replacement: why its population will still keep rising for decades",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "25,000 Applicants for 2,000 Jobs: Inside a Country Averaging 1.9 Children Per Woman",
+        "stat": "1.9 births/woman (SRS 2024)"
+      },
+      {
+        "time": "0:55",
+        "headline": "1966: How One Old Delhi Taxi Ride Sparked 'The Population Bomb'",
+        "stat": "1966 · 5.9 births per woman"
+      },
+      {
+        "time": "1:42",
+        "headline": "How Greater India's Tectonic Drift Built Earth's Largest Alluvial Plain",
+        "stat": "Gondwana Sprint -> Deccan Black Soil ->…"
+      },
+      {
+        "time": "2:36",
+        "headline": "India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "stat": "11% of Earth's Arable Land (154M ha) · 51.8%…"
+      },
+      {
+        "time": "3:41",
+        "headline": "The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
+        "stat": "Subcontinent: ~32% (1 CE) · ~27% (1700) ·…"
+      },
+      {
+        "time": "4:39",
+        "headline": "Why Colonial Famines Kept India's Population Nearly Flat (1876–1900)",
+        "stat": "~10.5M lost in 1876–78 & 1896–97"
+      },
+      {
+        "time": "5:29",
+        "headline": "The Only Census Decade India Shrank",
+        "stat": "252.1M (1911) → 251.3M (1921)"
+      },
+      {
+        "time": "6:15",
+        "headline": "1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
+        "stat": "2.1M to 3.0M excess deaths (1943)"
+      },
+      {
+        "time": "7:09",
+        "headline": "How Vaccines and Green Revolution Wheat Proved Ehrlich Wrong",
+        "stat": "Zero post-1947 mass famines"
+      },
+      {
+        "time": "7:45",
+        "headline": "Why India's Population Grew: Death Rates Fell First, Birth Rates Followed Later",
+        "stat": "1980: 37.1 births vs 13.8 deaths per 1,000"
+      },
+      {
+        "time": "8:34",
+        "headline": "Why India Still Peaks Near 1.7 Billion People Even at 1.9 Children Per Woman",
+        "stat": "1.477B in 2026 · Peak ~1.70B (2060s)"
+      },
+      {
+        "time": "9:17",
+        "headline": "2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "stat": "UN: 1.50B vs Lancet: 1.09B by 2100"
+      },
+      {
+        "time": "10:04",
+        "headline": "Mumbai Suburban Trains: 16 Commuters Per Square Metre & 2,287 Deaths in 2025",
+        "stat": "7.5M daily riders · 2,287 deaths (2025)"
+      },
+      {
+        "time": "10:49",
+        "headline": "Why Indian Cities Feel Packed Even When Delhi Averages 1.2 Children Per Woman",
+        "stat": "~36% urban · Delhi: 1.2 children/woman"
+      },
+      {
+        "time": "11:37",
+        "headline": "Passing China Without a National Birth Ban",
+        "stat": "China 2025: 1.405B (−3.39M in one year)"
+      },
+      {
+        "time": "12:18",
+        "headline": "India (1.9) vs China (1.0 Children/Woman): Why China's Birth Ban Backfired While India Slowed Smoothly",
+        "stat": "India: 1.9 vs China: 1.0 children/woman"
+      },
+      {
+        "time": "13:09",
+        "headline": "India Tried Coercion Once: And Voters Destroyed the Government",
+        "stat": "81.32 lakh (8.13M) sterilisations in 1976–77"
+      },
+      {
+        "time": "13:46",
+        "headline": "Not a Birth Crisis: A Capacity and Jobs Test",
+        "stat": "12.7M added/year · 0.86% annual population…"
+      },
+      {
+        "time": "14:16",
+        "headline": "The Forgotten 1976 Sterilisation Drive: Opening the Shah Commission Files",
+        "stat": "Next: Part 2 · Eight Million Sterilisations"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "Census of India",
+        "title": "Office of the Registrar General & Census Commissioner, India",
+        "url": "https://censusindia.gov.in/"
+      },
+      {
+        "agency": "IIPS / NFHS",
+        "title": "International Institute for Population Sciences: National Family Health Survey & LASI",
+        "url": "https://www.iipsindia.ac.in/"
+      },
+      {
+        "agency": "MoHFW",
+        "title": "Ministry of Health & Family Welfare, Government of India",
+        "url": "https://mohfw.gov.in/"
+      },
+      {
+        "agency": "UN WPP / UNFPA",
+        "title": "United Nations Population Division (WPP) & UNFPA State of World Population",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "PRS Legislative Research",
+        "title": "PRS Legislative Research: Parliamentary Bills & Constitutional Briefs",
+        "url": "https://prsindia.org/"
+      },
+      {
+        "agency": "Supreme Court of India",
+        "title": "Supreme Court of India: Constitutional & Public Interest Judgments",
+        "url": "https://www.sci.gov.in/"
+      },
+      {
+        "agency": "World Bank",
+        "title": "World Bank Open Data & Global Bilateral Migration / Remittance Series",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "agency": "USCIS / U.S. Census",
+        "title": "U.S. Citizenship and Immigration Services & U.S. Census Bureau",
+        "url": "https://www.uscis.gov/"
+      },
+      {
+        "agency": "UK ONS & National Archives",
+        "title": "UK Office for National Statistics & The National Archives (Kew)",
+        "url": "https://www.ons.gov.uk/"
+      },
+      {
+        "agency": "British Library & Archaeological Archives",
+        "title": "British Library Archival Collections & Archaeological Survey Records",
+        "url": "https://www.bl.uk/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Scholarship & Reports",
+        "title": "Air India Kalina walk-in (16 July 2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 25,000 Applicants for 2,000 Jobs: Inside a Country Averaging 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bharuch/Ankleshwar hotel drive (July 2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 25,000 Applicants for 2,000 Jobs: Inside a Country Averaging 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS Statistical Report 2024 (TFR 1.9)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 25,000 Applicants for 2,000 Jobs: Inside a Country Averaging 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-5/6 (TFR 2.0).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 25,000 Applicants for 2,000 Jobs: Inside a Country Averaging 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Paul R. Ehrlich, The Population Bomb (1968), opening passage",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1966: How One Old Delhi Taxi Ride Sparked 'The Population Bomb'",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank India TFR 1966 (5.88, rounded to 5.9).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1966: How One Old Delhi Taxi Ride Sparked 'The Population Bomb'",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "EarthByte Group / GPlates (Müller et al., 2019, Tectonics, CC BY 4.0)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: How Greater India's Tectonic Drift Built Earth's Largest Alluvial Plain",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UC Santa Barbara EMVC (Tanya Atwater & Peter Molnar, India-Asia Collision)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: How Greater India's Tectonic Drift Built Earth's Largest Alluvial Plain",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Geological Survey of India (Reunion Plume Deccan Traps ~66 Ma & 1–4+ km Indo-Gangetic Alluvium).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: How Greater India's Tectonic Drift Built Earth's Largest Alluvial Plain",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank / UN FAOSTAT / OWID (2023–24): Global arable ~11–14.5% (~1.4B ha)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "India ~154M ha (~11% global arable",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "51.8% of India on 2.4% of Earth",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "3.8% of broader 36.93% agricultural land). ICAR cropping intensity",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "FAO cereal yield & CGWB Punjab–Haryana groundwater assessments.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: India Has Just 2.4% of Earth's Land Area, Yet 11% of Earth's Plowed Cropland",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Angus Maddison, Contours of the World Economy (1–2030 AD, undivided subcontinent baseline)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Tim Dyson, A Population History of India (Oxford, 2018)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "UN WPP 2024 (South Asia ~23.5% vs Republic of India 17.8%)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Sunil Amrith, Unruly Waters (2018).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: The Subcontinent's Share of World Population Is Lower Today (23.5%; India Alone 17.8%) Than in 1700 (27%)",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 1881–1901",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Why Colonial Famines Kept India's Population Nearly Flat (1876–1900)",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Report of the Indian Famine Commission (Government of India, 1898)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Why Colonial Famines Kept India's Population Nearly Flat (1876–1900)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Illustrated London News (H. Harral 1877 engravings).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Why Colonial Famines Kept India's Population Nearly Flat (1876–1900)",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 1921 Vol. I Part I (J.T. Marten)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: The Only Census Decade India Shrank",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Sanitary Commissioner Preliminary Report (F. Norman White, 1919)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: The Only Census Decade India Shrank",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Siddharth Chandra et al. (2012) & Tim Dyson (2018) excess mortality reconstructions (12–18M across British India, ~5–6%).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: The Only Census Decade India Shrank",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "The Statesman, 22 August 1943",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: 1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "UK War Cabinet W.P. (43) 407 (Sept 1943)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: 1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Amartya Sen (1981), Tim Dyson & Arup Maharatna (1991) & Cormac O Grada (~2.1–3.0M Bengal famine consensus)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: 1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bharadwaj, Khwaja & Mian (2008) Partition Migration (~14–15M displaced).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: 1943 Bengal Famine & 1947 Partition: The Twin Shocks That Shaped Independent India",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank mortality series",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Vaccines and Green Revolution Wheat Proved Ehrlich Wrong",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "M.S. Swaminathan & Norman Borlaug archival records",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Vaccines and Green Revolution Wheat Proved Ehrlich Wrong",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Pulse Polio campaign.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Vaccines and Green Revolution Wheat Proved Ehrlich Wrong",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank Open Data API (SP.DYN.CBRT.IN and SP.DYN.CDRT.IN, 1960–2023).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: Why India's Population Grew: Death Rates Fell First, Birth Rates Followed Later",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 1901–2011",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why India Still Peaks Near 1.7 Billion People Even at 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UN World Population Prospects 2024 (medium variant)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why India Still Peaks Near 1.7 Billion People Even at 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "IHME / The Lancet (Vollset et al. 2020, Vol. 396, pp. 1285–1306).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why India Still Peaks Near 1.7 Billion People Even at 1.9 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "UN WPP 2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: 2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "The Lancet (Vollset et al. 2020 peak/2100",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: 2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "GBD 2021 Fertility Forecasts, March 2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: 2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: 2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-6 (May 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: 2048 or 2062? Every Forecast Places India's Peak in Our Lifetime",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Mumbai suburban railway fatality records 2025",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Mumbai Suburban Trains: 16 Commuters Per Square Metre & 2,287 Deaths in 2025",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "June 9, 2025 Mumbra accident (5 deaths) & Bombay High Court order",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Mumbai Suburban Trains: 16 Commuters Per Square Metre & 2,287 Deaths in 2025",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Railway Board ICF automatic-door mandate.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Mumbai Suburban Trains: 16 Commuters Per Square Metre & 2,287 Deaths in 2025",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Maha Kumbh Judicial Inquiry Commission Report (Justice Harsh Kumar panel, tabled UP Assembly: 37 official Sangam deaths)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Why Indian Cities Feel Packed Even When Delhi Averages 1.2 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "New Delhi Railway Station stampede (15 Feb 2025: 18 deaths)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Why Indian Cities Feel Packed Even When Delhi Averages 1.2 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2024 (Delhi TFR 1.2).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Why Indian Cities Feel Packed Even When Delhi Averages 1.2 Children Per Woman",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "UN DESA April 2023",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Passing China Without a National Birth Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "China National Bureau of Statistics (end-2025)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Passing China Without a National Birth Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Business Standard Jan 2026 China childcare subsidy. Geographic context: China fed a comparable population on 11.6% arable land (~109M ha) via intensive river-basin farming.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Passing China Without a National Birth Ban",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank TFR series (India & China 1960–2023)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: India (1.9) vs China (1.0 Children/Woman): Why China's Birth Ban Backfired While India Slowed Smoothly",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "China 2026 childcare subsidy.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: India (1.9) vs China (1.0 Children/Woman): Why China's Birth Ban Backfired While India Slowed Smoothly",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Shah Commission of Inquiry Third & Final Report (1978, Government of India, p. 207)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 17: India Tried Coercion Once: And Voters Destroyed the Government",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "1975–77 archival photography.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 17: India Tried Coercion Once: And Voters Destroyed the Government",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "UN WPP 2024 (0.86% growth, 12.7M/yr)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 18: Not a Birth Crisis: A Capacity and Jobs Test",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Periodic Labour Force Survey (PLFS, June 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 18: Not a Birth Crisis: A Capacity and Jobs Test",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ministry of Housing & Urban Affairs.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 18: Not a Birth Crisis: A Capacity and Jobs Test",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "preview to Part 2.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 19: The Forgotten 1976 Sterilisation Drive: Opening the Shah Commission Files",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Citizen Footage · Kalina Air India Walk-In",
+        "author": "Public Archive",
+        "license": "Fair Dealing (News Reporting & Commentary)",
+        "license_url": "",
+        "source_url": "https://x.com/vani_mehrotra/status/1813211284357148729"
+      },
+      {
+        "title": "Free Stock Videos · Mumbai Skyline Timelapse",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=v98vXp71AKM"
+      },
+      {
+        "title": "Jai Jawan Jai Kisan · Indian Wheat Harvest",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=BcgpQzW7A4I"
+      },
+      {
+        "title": "Bellary Zilla,Great Famine of 1876–78.",
+        "author": "Horace Harral",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bellary_Zilla,Great_Famine_of_1876%E2%80%9378..jpg"
+      },
+      {
+        "title": "Dead or dying children on a Calcutta street (the Statesman 22 August 1943)",
+        "author": "The Statesman, Calcutta, India",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dead_or_dying_children_on_a_Calcutta_street_(the_Statesman_22_August_1943).jpg"
+      },
+      {
+        "title": "Norman Borlaug, 2004 (cropped)",
+        "author": "Ben Zinner, USAID",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Norman_Borlaug,_2004_(cropped).jpg"
+      },
+      {
+        "title": "M. S. Swaminathan Commemorative Stamp (2025)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "GODL-India (Department of Posts, Govt of India)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/"
+      },
+      {
+        "title": "Indian Constituent Assembly",
+        "author": "Unknown author Unknown author",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indian_Constituent_Assembly.JPG"
+      },
+      {
+        "title": "First Footage · Indian Railway Platform Rush",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=yv5YFyZEAj0"
+      },
+      {
+        "title": "Community health worker gives a vaccination in Odisha state, India (8380317750)",
+        "author": "DFID - UK Department for International Development",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Community_health_worker_gives_a_vaccination_in_Odisha_state,_India_(8380317750).jpg"
+      },
+      {
+        "title": "First Footage · Mumbai Local Train",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=zXbO9IvQvlA"
+      },
+      {
+        "title": "Mumbai 03-2016 78 Dadar station",
+        "author": "A.Savin",
+        "license": "FAL",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_78_Dadar_station.jpg"
+      },
+      {
+        "title": "Mumbai Train",
+        "author": "The original uploader was Nikkul at English Wikipedia.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_Train.JPG"
+      },
+      {
+        "title": "First Footage · Delhi Junction Crowd",
+        "author": "Public Archive",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "source_url": "https://www.youtube.com/watch?v=ansQr0bwMTw"
+      },
+      {
+        "title": "20045-Shanghai-Pano (cropped)",
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20045-Shanghai-Pano_(cropped).jpg"
+      },
+      {
+        "title": "PRC family planning don't abandon girls",
+        "author": "David Cowhig",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PRC_family_planning_don%27t_abandon_girls.jpg"
+      },
+      {
+        "title": "Arch 1978 Shah Commission Title Page",
+        "author": "Archival Scan",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://archive.org"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep02",
+    "number": "02",
+    "ep_code": "PART 02",
+    "season_id": "P2",
+    "season_short": "Emergency & Family Planning",
+    "group": "Emergency & Family Planning",
+    "label": "Part 2 of 7",
+    "title": "8 Million Sterilisations in One Year: The Forgotten 1976 File India Never Talks About",
+    "thumb": "assets/thumbs/population/ep02.jpg",
+    "runtime": "~14:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "How India's family planning drive drifted into Emergency coercion, why camp targets lingered until 2014, and what actually lowered fertility",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "81 Lakh (8.1M) Sterilisations in 1976: From R. D. Karve (1921) to the 1935 Gandhi–Sanger Debate",
+        "stat": "1935 · Two visions of birth control"
+      },
+      {
+        "time": "0:50",
+        "headline": "1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
+        "stat": "1952 · First national programme on Earth"
+      },
+      {
+        "time": "1:44",
+        "headline": "Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
+        "stat": "1965–67 · Drought & grain leverage"
+      },
+      {
+        "time": "2:33",
+        "headline": "1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
+        "stat": "1.3M vasectomies (1970–71) → 3M (1973)"
+      },
+      {
+        "time": "3:26",
+        "headline": "1975–1977 Emergency: When Forced Sterilisation Quotas Replaced Consent",
+        "stat": "Salaries & ration cards tied to targets"
+      },
+      {
+        "time": "4:19",
+        "headline": "81.32 Lakh (8.13M) Sterilisations in a Single Year",
+        "stat": "1,774 death complaints · 548 unmarried cases"
+      },
+      {
+        "time": "4:53",
+        "headline": "Turkman Gate to Uttawar: When Police Raids Sparked Resistance",
+        "stat": "700 armed police at Uttawar (6 Nov 1976)"
+      },
+      {
+        "time": "5:41",
+        "headline": "March 1977 Election: Voters Wiped Out the Ruling Party Across Northern India",
+        "stat": "Congress wiped out in UP, Bihar, Haryana &…"
+      },
+      {
+        "time": "6:29",
+        "headline": "Politicians Stopped Forcing Men: And Targets Pivoted to Women",
+        "stat": "38% of married women sterilised vs <0.3% of men"
+      },
+      {
+        "time": "7:13",
+        "headline": "2014 Bilaspur Tragedy & The 2016 Supreme Court Ban on Mass Sterilisation Camps",
+        "stat": "83 surgeries in hours · Camps ordered shut…"
+      },
+      {
+        "time": "7:54",
+        "headline": "Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "stat": "918 girls per 1,000 boys at birth (SRS 2024)"
+      },
+      {
+        "time": "8:45",
+        "headline": "Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coercion",
+        "stat": "Births/woman: Illiterate 3.3 vs Literate 1.8…"
+      },
+      {
+        "time": "9:43",
+        "headline": "23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "stat": "Child marriage: 47.4% (2005–06) → 20.1% (2026)"
+      },
+      {
+        "time": "10:39",
+        "headline": "One Bihar Family, Three Generations: From Five and Six Children to Two by Choice",
+        "stat": "5 sons → 6 children under pressure → 2 by choice"
+      },
+      {
+        "time": "11:23",
+        "headline": "The 1974 Principle India Ignored: Development Is the Best Contraceptive",
+        "stat": "Education & agency outlasted every target"
+      },
+      {
+        "time": "11:45",
+        "headline": "When Doing Everything Right Threatens Your Voice in Parliament",
+        "stat": "Next: Seats, Taxes, and Myths"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "Census of India",
+        "title": "Office of the Registrar General & Census Commissioner, India",
+        "url": "https://censusindia.gov.in/"
+      },
+      {
+        "agency": "IIPS / NFHS",
+        "title": "International Institute for Population Sciences: National Family Health Survey & LASI",
+        "url": "https://www.iipsindia.ac.in/"
+      },
+      {
+        "agency": "MoHFW",
+        "title": "Ministry of Health & Family Welfare, Government of India",
+        "url": "https://mohfw.gov.in/"
+      },
+      {
+        "agency": "UN WPP / UNFPA",
+        "title": "United Nations Population Division (WPP) & UNFPA State of World Population",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "agency": "PRS Legislative Research",
+        "title": "PRS Legislative Research: Parliamentary Bills & Constitutional Briefs",
+        "url": "https://prsindia.org/"
+      },
+      {
+        "agency": "Supreme Court of India",
+        "title": "Supreme Court of India: Constitutional & Public Interest Judgments",
+        "url": "https://www.sci.gov.in/"
+      },
+      {
+        "agency": "ECI",
+        "title": "Election Commission of India: Electoral Rolls & General Election Records",
+        "url": "https://www.eci.gov.in/"
+      },
+      {
+        "agency": "World Bank",
+        "title": "World Bank Open Data & Global Bilateral Migration / Remittance Series",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "agency": "USCIS / U.S. Census",
+        "title": "U.S. Citizenship and Immigration Services & U.S. Census Bureau",
+        "url": "https://www.uscis.gov/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Scholarship & Reports",
+        "title": "R. D. Karve, First Birth Control Clinic Bombay (1921) & Samaaj Swasthya",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 81 Lakh (8.1M) Sterilisations in 1976: From R. D. Karve (1921) to the 1935 Gandhi–Sanger Debate",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Margaret Sanger Papers (NYU / LoC), Wardha Debate Dec 3–4, 1935",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 81 Lakh (8.1M) Sterilisations in 1976: From R. D. Karve (1921) to the 1935 Gandhi–Sanger Debate",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Mahatma Gandhi, Harijan (March 1936).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 81 Lakh (8.1M) Sterilisations in 1976: From R. D. Karve (1921) to the 1935 Gandhi–Sanger Debate",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bhore Committee Report (1946)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "R. A. Gopalaswami, Census of India 1951 Vol. I ('Improvident Maternity')",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "FPAI Founders (Dhanvanthi Rama Rau & Avabai Wadia, 1949)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "First Five-Year Plan (1952).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 1946–1952: Indian Women Reformers, R. A. Gopalaswami & the World's First National Programme",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Wyon & Gordon, The Khanna Study (1971)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Mahmood Mamdani (1972)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "US State Dept FRUS Vol. XXV (Bowles cable, 8 Nov 1966)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Matthew Connelly, Fatal Misconception (2008: World Bank / McNamara, Ford Foundation & USAID demographic target push).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Poor Farmers Ignored Clinics, and How Washington Used Wheat as Leverage",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Dr. Sripati Chandrasekhar (Union Health Minister, 1967–70, transistor-radio incentive drive)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "India Post Family Planning stamps (1967–71)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ernakulam Camp Evaluation (1970)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Karan Singh Bucharest Address (1974).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 1966–1974: Red Triangles, Chandrasekhar's Transistor Radios & Ernakulam Vasectomy Camps",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Shah Commission of Inquiry Third & Final Report (1978, Para 21.47–21.48 & p. 207)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: 1975–1977 Emergency: When Forced Sterilisation Quotas Replaced Consent",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Gyan Prakash, Emergency Chronicles (2019).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: 1975–1977 Emergency: When Forced Sterilisation Quotas Replaced Consent",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Shah Commission Third & Final Report (1978): Para 13.144 (Turkman Gate), Para 17.95–17.98 p. 29 (Uttawar & SDO Jagbir Singh), Para 21.238–21.239 p. 196 (Muzaffarnagar & UP Home Sec",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Turkman Gate to Uttawar: When Police Raids Sparked Resistance",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "1977 General Election records (Election Commission of India)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: March 1977 Election: Voters Wiped Out the Ruling Party Across Northern India",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Janata Government Family Welfare Policy (June 1977)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: March 1977 Election: Voters Wiped Out the Ruling Party Across Northern India",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Lok Sabha debates.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: March 1977 Election: Voters Wiped Out the Ruling Party Across Northern India",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-5 Contraceptive Mix (~37.9% female sterilisation vs <0.3% male vasectomy)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Politicians Stopped Forcing Men: And Targets Pivoted to Women",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Cairo ICPD (1994)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Politicians Stopped Forcing Men: And Targets Pivoted to Women",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "National Population Policy (2000)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Politicians Stopped Forcing Men: And Targets Pivoted to Women",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Devika Biswas v. UOI (2016).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Politicians Stopped Forcing Men: And Targets Pivoted to Women",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Devika Biswas v. Union of India, (2016) 10 SCC 726 (14 Sept 2016), p. 1, para 16, para 60, para 82.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: 2014 Bilaspur Tragedy & The 2016 Supreme Court Ban on Mass Sterilisation Camps",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "PCPNDT Act (1994, Ministry of Health & Family Welfare)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS Statistical Report 2024 (SRB 918)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Amartya Sen (1990)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Assam 2019 & UP 2021 rules",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Andhra Pradesh two-child repeal.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Ultrasound, Son Preference & Two-Child Laws: Why Only 918 Girls Are Born Per 1,000 Boys Despite a 1994 Ban",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Travancore Royal Rescript on Education (1817, Rani Gouri Parvati Bayi)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coerc",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Sree Narayana Guru",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coerc",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Periyar Self-Respect Movement",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coerc",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "K. Kamaraj Mid-Day Meal Scheme (1956) & MGR Nutritious Meal Expansion (1982)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coerc",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2023 TFR by Education (3.3 vs 1.8).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Travancore (1817) to Kamaraj's Mid-Day Meal (1956): How the South Reached 2.1 Thirty Years Early Without Coerc",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bhore Committee (1946)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "National Health Mission (~10.4 lakh / 1.04M ASHA workers) & ICDS (~13.9 lakh / 1.39M Anganwadi centres)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2024 (IMR 24",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Kerala 8)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-6 (May 2026: child marriage 20.1%, CPR 69.1%).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 23+ Lakh (2.3M+) ASHA & Anganwadi Frontline Workers: How Survival, Schooling & Access Cut Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA India Insights: State of World Population Report 2025 (pp. 4–5, three-generation Bihar household account).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: One Bihar Family, Three Generations: From Five and Six Children to Two by Choice",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Synthesis of SRS 1971–2024, NFHS-6, and Shah Commission 1978.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: The 1974 Principle India Ignored: Development Is the Best Contraceptive",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Preview to Part 3",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: When Doing Everything Right Threatens Your Voice in Parliament",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "New Parliament House (Sansad Bhavan) aerial.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: When Doing Everything Right Threatens Your Voice in Parliament",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Mahatma-Gandhi, studio, 1931",
+        "author": "Elliott & Fry",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+      },
+      {
+        "title": "MargaretSanger-Underwood.LOC",
+        "author": "Underwood & Underwood",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MargaretSanger-Underwood.LOC.jpg"
+      },
+      {
+        "title": "Internet Archive · 1931 Newsreel",
+        "author": "Public Archive",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://archive.org/details/HindSwaraj-Newsreel-8"
+      },
+      {
+        "title": "Indira Gandhi and LBJ meeting in the Oval Office (1)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indira_Gandhi_and_LBJ_meeting_in_the_Oval_Office_(1).tif"
+      },
+      {
+        "title": "Family planning project in India",
+        "author": "Unknown author Unknown author",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Family_planning_project_in_India.jpg"
+      },
+      {
+        "title": "Indira Gandhi 1966",
+        "author": "Unknown, dedicated to Bettmann Archive",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indira_Gandhi_1966.png"
+      },
+      {
+        "title": "Rajiv, Indira and Sanjay Gandhi",
+        "author": "Unknown author Unknown author",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rajiv,_Indira_and_Sanjay_Gandhi.jpg"
+      },
+      {
+        "title": "Sanjay Gandhi",
+        "author": "indiatoday",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sanjay_Gandhi.webp"
+      },
+      {
+        "title": "Arch 1978 Shah Commission P167 1774 Deaths 548 Unmarried",
+        "author": "Archival Scan",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://archive.org"
+      },
+      {
+        "title": "Morarji Desai During his visit to the United States of America (cropped)",
+        "author": "US EMBASSY NEW DELHI",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Morarji_Desai_During_his_visit_to_the_United_States_of_America_(cropped).jpg"
+      },
+      {
+        "title": "National Population Policy 2000 (MoHFW)",
+        "author": "Public Archive",
+        "license": "Official Government of India Record (GODL-India)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://main.mohfw.gov.in/"
+      },
+      {
+        "title": "Supreme Court of India - 200705 (cropped)",
+        "author": "Legaleagle86 at English Wikipedia.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg"
+      },
+      {
+        "title": "Supreme Court of India: Devika Biswas v. UOI (2016) p. 29",
+        "author": "Public Archive",
+        "license": "Official Judicial Record (Indian Copyright Act s.52(1)(q)(iv))",
+        "license_url": "",
+        "source_url": "https://main.sci.gov.in/"
+      },
+      {
+        "title": "GovernmentHospitalChennai",
+        "author": "No machine-readable author provided. SwiftRakesh assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GovernmentHospitalChennai.JPG"
+      },
+      {
+        "title": "No Fetal Sex Determination Done Here - Sign in Shimla - Himachal Pradesh - India (26434150902)",
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:No_Fetal_Sex_Determination_Done_Here_-_Sign_in_Shimla_-_Himachal_Pradesh_-_India_(26434150902).jpg"
+      },
+      {
+        "title": "Pondichery Panneau4",
+        "author": "Harrieta171",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pondichery_Panneau4.jpg"
+      },
+      {
+        "title": "12324 Pptsalps Building",
+        "author": "NKraseena",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:12324_pptsalps_building.jpg"
+      },
+      {
+        "title": "Community health worker gives a vaccination in Odisha state, India (8380317750)",
+        "author": "DFID - UK Department for International Development",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Community_health_worker_gives_a_vaccination_in_Odisha_state,_India_(8380317750).jpg"
+      },
+      {
+        "title": "A delegation of ASHA Workers affiliated with ASHA Workers Union Punjab meeting the Minister of State (Independent Charge) for Information & ",
+        "author": "Ministry of Information and Broadcasting",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_delegation_of_ASHA_Workers_affiliated_with_ASHA_Workers_Union_Punjab_meeting_the_Minister_of_State_(Independent_Charge)_for_Information_%26_Broadcasting,_Shri_Manish_Tewari,_in_Ludhiana_on_July_28,_2013.jpg"
+      },
+      {
+        "title": "Glimpses of the new Parliament Building, in New Delhi (2)",
+        "author": "Ministry of Parliamentary Affairs",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep03",
+    "number": "03",
+    "ep_code": "PART 03",
+    "season_id": "P3",
+    "season_short": "Delimitation, Taxes & Census",
+    "group": "Delimitation, Taxes & Census",
+    "label": "Part 3 of 7",
+    "title": "850-Seat Lok Sabha, New Tax Rules & Census 2027: How Two Population Clocks Split India's Power",
+    "thumb": "assets/thumbs/population/ep03.jpg",
+    "runtime": "~14:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "Delimitation and the 107th Amendment Act, the 16th Finance Commission, Census 2027, and testing religious fertility claims against official data",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "Why Southern Leaders Suddenly Asked for More Children",
+        "stat": "South: 21% of people · 31%+ of GDP"
+      },
+      {
+        "time": "0:51",
+        "headline": "From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
+        "stat": "Births/woman: Bihar 2.9 vs Kerala & TN 1.3 ·…"
+      },
+      {
+        "time": "2:03",
+        "headline": "Why India Locked Its Seat Map to the 1971 Census",
+        "stat": "42nd Amendment (1976) · 84th Amendment (2001)"
+      },
+      {
+        "time": "2:49",
+        "headline": "2026 Parliament Delimitation: From April's Defeated Bill to the 850-Seat 2051 Freeze",
+        "stat": "Ceiling: 550 → 850 · Elected seats: 543 →…"
+      },
+      {
+        "time": "3:48",
+        "headline": "Expanding Lok Sabha to 850 Seats: How a Bigger Lower House Dilutes the Rajya Sabha",
+        "stat": "Lok Sabha-to-Rajya Sabha ratio: 2.2:1 → 3.3:1"
+      },
+      {
+        "time": "4:37",
+        "headline": "How Central Taxes Are Split Among States: Inside the 2026 Finance Commission Formula",
+        "stat": "41% divisible pool · New 10% GDP weight"
+      },
+      {
+        "time": "5:29",
+        "headline": "Running the Largest Headcounts on Earth",
+        "stat": "642M voters (2024) · 134 Cr (1.34B) live Aadhaar"
+      },
+      {
+        "time": "5:58",
+        "headline": "The Skipped Census & the First Caste Count Since 1931",
+        "stat": "Houselisting nearly done · Self-enumeration…"
+      },
+      {
+        "time": "6:44",
+        "headline": "Why Headcounts Trigger Fierce Politics",
+        "stat": "2025 Bihar draft: 65L (6.5M) dropped from…"
+      },
+      {
+        "time": "7:30",
+        "headline": "When Demography Turns Into an Identity Narrative",
+        "stat": "May 2024 EAC-PM paper · May 2026 Navlekar…"
+      },
+      {
+        "time": "8:23",
+        "headline": "The Viral 4.4 Fertility Graphic Is From 1992: What Surveys Actually Show",
+        "stat": "Muslim births/woman: 4.41 → 2.36 (−46.5%)"
+      },
+      {
+        "time": "9:14",
+        "headline": "Why Kerala's Muslims Have Fewer Children Than Bihar's Hindus",
+        "stat": "Kerala Muslims < Bihar Hindus (births/woman)"
+      },
+      {
+        "time": "10:05",
+        "headline": "Why Neither North Nor South Can Go It Alone",
+        "stat": "~6 Cr (60M+) interstate migrants connect…"
+      },
+      {
+        "time": "10:40",
+        "headline": "Parliamentary Seat Reapportionment: Delayed Until 2051, Not Resolved",
+        "stat": "25 years to close the North–South gap"
+      },
+      {
+        "time": "11:08",
+        "headline": "Better Data Lowers the Temperature",
+        "stat": "Census 2027 ends a 16-year blind spot"
+      },
+      {
+        "time": "11:30",
+        "headline": "Seats Can Freeze Until 2051. Human Movement Cannot.",
+        "stat": "Next: Part 4 · Inside India's Great Move"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "Census of India",
+        "title": "Office of the Registrar General & Census Commissioner, India",
+        "url": "https://censusindia.gov.in/"
+      },
+      {
+        "agency": "IIPS / NFHS",
+        "title": "International Institute for Population Sciences: National Family Health Survey & LASI",
+        "url": "https://www.iipsindia.ac.in/"
+      },
+      {
+        "agency": "MoHFW",
+        "title": "Ministry of Health & Family Welfare, Government of India",
+        "url": "https://mohfw.gov.in/"
+      },
+      {
+        "agency": "RBI",
+        "title": "Reserve Bank of India: Remittances & Balance of Payments Statistics",
+        "url": "https://www.rbi.org.in/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "Finance Commission",
+        "title": "Finance Commission of India: Devolution & Fiscal Federalism Reports",
+        "url": "https://fincomindia.nic.in/"
+      },
+      {
+        "agency": "PRS Legislative Research",
+        "title": "PRS Legislative Research: Parliamentary Bills & Constitutional Briefs",
+        "url": "https://prsindia.org/"
+      },
+      {
+        "agency": "Supreme Court of India",
+        "title": "Supreme Court of India: Constitutional & Public Interest Judgments",
+        "url": "https://www.sci.gov.in/"
+      },
+      {
+        "agency": "ECI",
+        "title": "Election Commission of India: Electoral Rolls & General Election Records",
+        "url": "https://www.eci.gov.in/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Scholarship & Reports",
+        "title": "Naidu & Stalin remarks (Oct 2024 & Mar 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Why Southern Leaders Suddenly Asked for More Children",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Carnegie Endowment, Delimitation After Defeat (May 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Why Southern Leaders Suddenly Asked for More Children",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ashish Bose (1985, 'BIMARU' briefing to PM Rajiv Gandhi)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS Statistical Report 2024 (all 22 larger states)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-6 (May 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Carnegie Endowment (May 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: From the 1985 Four-State Warning to 2026 Convergence: India's Two Clocks",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Article 82, Constitution of India",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why India Locked Its Seat Map to the 1971 Census",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "PRS Legislative Research, Issues for Consideration: Delimitation Bills of 2026 (April 16, 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why India Locked Its Seat Map to the 1971 Census",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "PRS Delimitation Bills of 2026 (Table 1)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 2026 Parliament Delimitation: From April's Defeated Bill to the 850-Seat 2051 Freeze",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Constitution (107th Amendment) Act, presidential assent 12 Dec 2026",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 2026 Parliament Delimitation: From April's Defeated Bill to the 850-Seat 2051 Freeze",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Delimitation Commission notified 30 Dec 2026 under Justice Satish Chandra Sharma (ahead of 2029 elections).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: 2026 Parliament Delimitation: From April's Defeated Bill to the 850-Seat 2051 Freeze",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "16th Finance Commission Report (Chair: Dr. Arvind Panagariya, tabled 1 Feb 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: How Central Taxes Are Split Among States: Inside the 2026 Finance Commission Formula",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "PRS Legislative Research Summary (2026–31 award period).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: How Central Taxes Are Split Among States: Inside the 2026 Finance Commission Formula",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Election Commission of India 2024 Election Atlas",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Running the Largest Headcounts on Earth",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UIDAI Dashboard",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Running the Largest Headcounts on Earth",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Office of the Registrar General & Census Commissioner of India.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Running the Largest Headcounts on Earth",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "PIB & MHA Census 2027 updates (Apr–Dec 2026: ₹11,718.24 Cr / ~$1.4B budget, ~30L+ (3M+) enumerators, Phase I Houselisting launched Apr 2026 ex-Manipur, Phase II population & caste ",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: The Skipped Census & the First Caste Count Since 1931",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Drèze & Khera PDS estimate.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: The Skipped Census & the First Caste Count Since 1931",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "ECI Special Intensive Revision (SIR) Bihar 2025–2026 (7.89 Cr (78.9M) -> ~65L (6.5M) draft deletions -> 7.42 Cr (74.2M) final roll)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why Headcounts Trigger Fierce Politics",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Supreme Court of India verdict upholding ECI SIR powers (May 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why Headcounts Trigger Fierce Politics",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "CAA–NPR protests (2019–2020).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why Headcounts Trigger Fierce Politics",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "EAC-PM Working Paper (May 2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Demography Turns Into an Identity Narrative",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Population Foundation of India response",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Demography Turns Into an Identity Narrative",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "PM Independence Day address (15 Aug 2025)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Demography Turns Into an Identity Narrative",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MHA High-Level Committee chaired by Justice Prakash Prabhakar Navlekar (26 May 2026",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Demography Turns Into an Identity Narrative",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "public portal demography.mha.gov.in launched Oct 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Demography Turns Into an Identity Narrative",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "National Family Health Surveys 1–5 (IIPS / MoHFW)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: The Viral 4.4 Fertility Graphic Is From 1992: What Surveys Actually Show",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "S.Y. Quraishi, The Population Myth (2021)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: The Viral 4.4 Fertility Graphic Is From 1992: What Surveys Actually Show",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "The Quint fact-check.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: The Viral 4.4 Fertility Graphic Is From 1992: What Surveys Actually Show",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Christophe Guilmoto & Alaka Basu",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Why Kerala's Muslims Have Fewer Children Than Bihar's Hindus",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Jejeebhoy & Sathar (2001, PDR)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Why Kerala's Muslims Have Fewer Children Than Bihar's Hindus",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS-1 to NFHS-5 state-religion cross-tabulations.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Why Kerala's Muslims Have Fewer Children Than Bihar's Hindus",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 2011 Migration Tables (45.36 Cr / 454M internal movers)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Why Neither North Nor South Can Go It Alone",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Economic Survey 2016–17 mobility cohorts",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Why Neither North Nor South Can Go It Alone",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "RBI State Finances.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Why Neither North Nor South Can Go It Alone",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Louise Tillin, Milan Vaishnav & Andy Robaina, Delimitation After Defeat (Carnegie, May 2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Parliamentary Seat Reapportionment: Delayed Until 2051, Not Resolved",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "PIB Census 2027 Backgrounder (April 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Better Data Lowers the Temperature",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Nikhil Menon, Planning Democracy (2022).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Better Data Lowers the Temperature",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Preview to Part 4",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Seats Can Freeze Until 2051. Human Movement Cannot.",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 2011 Migration Tables (456M lifetime movers, incl. marriage migration)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Seats Can Freeze Until 2051. Human Movement Cannot.",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Economic Survey 2016–17 (~9M/yr interstate labour flow)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Seats Can Freeze Until 2051. Human Movement Cannot.",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Chinmay Tumbe, India Moving (2018).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Seats Can Freeze Until 2051. Human Movement Cannot.",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Indian Constituent Assembly",
+        "author": "Unknown author Unknown author",
+        "license": "Public Domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Indian_Constituent_Assembly.JPG"
+      },
+      {
+        "title": "Architecture photography",
+        "author": "Obusaranya sekar",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Architecture_photography.jpg"
+      },
+      {
+        "title": "View of Lok Sabha chamber in the New Parliament building, New Delhi",
+        "author": "Ministry of Parliamentary Affairs",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Lok_Sabha_chamber_in_the_New_Parliament_building,_New_Delhi.jpg"
+      },
+      {
+        "title": "Aerial view, Patna (314731093)",
+        "author": "Chandan Singh from India",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view,_Patna_(314731093).jpg"
+      },
+      {
+        "title": "A long queue of women voters waiting their turns to caste the vote at Kanapukur, Bhagwangola polling booth in district Murshidabad, West Ben",
+        "author": "Election Commission of India",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_long_queue_of_women_voters_waiting_their_turns_to_caste_the_vote_at_Kanapukur,_Bhagwangola_polling_booth_in_district_Murshidabad,_West_Bengal_during_the_4th_Phase_of_General_Election-2009_on_May_07,_2009.jpg"
+      },
+      {
+        "title": "AADHAAR SEVA KENDRA",
+        "author": "Suyash.dwivedi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg"
+      },
+      {
+        "title": "Registrar General & Census Commissioner (PIB)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "GODL-India (Press Information Bureau)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/"
+      },
+      {
+        "title": "PIB Census 2027 Backgrounder (April 2026)",
+        "author": "Public Archive",
+        "license": "Official Government of India Record (GODL-India)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://pib.gov.in/"
+      },
+      {
+        "title": "Shaheen Bagh Protesters (15 Jan 2020)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shaheen_Bagh_women_protesters_15_Jan_2020.jpg"
+      },
+      {
+        "title": "PMO India · 79th Independence Day Address, Red Fort",
+        "author": "Public Archive",
+        "license": "Official Government of India Record (GODL-India)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://www.youtube.com/watch?v=rC5d4mS7hdI"
+      },
+      {
+        "title": "Administrative Block, Cusat",
+        "author": "Vivekobey",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Administrative_Block_,_Cusat.jpg"
+      },
+      {
+        "title": "3259- Schoolgirls in Varanasi (57705220)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:3259-_Schoolgirls_in_Varanasi_(57705220).jpg"
+      },
+      {
+        "title": "A large number of voters in a queue to cast their vote at a polling booth Davesamaj College for Women, during the 5th and final Phase of Gen",
+        "author": "Election Commission of India",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_large_number_of_voters_in_a_queue_to_cast_their_vote_at_a_polling_booth_Davesamaj_College_for_Women,_during_the_5th_and_final_Phase_of_General_Election-2009,_in_Chandigarh_on_May_13,_2009_(1).jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep04",
+    "number": "04",
+    "ep_code": "PART 04",
+    "season_id": "P4",
+    "season_short": "Internal Migration",
+    "group": "Internal Migration",
+    "label": "Part 4 of 7",
+    "title": "Inside India's Great Move: 60M+ Interstate Migrants & The Cities That Host Them",
+    "thumb": "assets/thumbs/population/ep04.jpg",
+    "runtime": "~11:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "From the 2020 highway exodus to Kerala's guest workers and Bengaluru's municipal crunch: both sides of India's 30-year internal migration story.",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "Four Hours' Notice: When 1.14 Crore (11.4M) Workers Headed Home",
+        "stat": "1.14 Cr (11.4M) Returned Home (2020)"
+      },
+      {
+        "time": "0:42",
+        "headline": "456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
+        "stat": "456M lifetime movers (mostly local/marriage)…"
+      },
+      {
+        "time": "1:37",
+        "headline": "Why Interstate Migration Surged After 1991",
+        "stat": "Diverging Economic & Birth Clocks"
+      },
+      {
+        "time": "2:18",
+        "headline": "Why Kerala Cannot Function Without 25–35 Lakh (2.5M–3.5M) Interstate Workers",
+        "stat": "2.5M–3.5M Interstate Guest Workers in Kerala"
+      },
+      {
+        "time": "2:59",
+        "headline": "Surat, Tiruppur & Bengaluru: Three Boom Cities Powered by Interstate Migrants",
+        "stat": "Textiles, Diamonds, Tech & Construction"
+      },
+      {
+        "time": "3:34",
+        "headline": "Crossing a State Border Used to Erase Rations, and Still Blocks Voting",
+        "stat": "Rations, Clinics & Voting Locked to Home"
+      },
+      {
+        "time": "4:20",
+        "headline": "Shared Tin Sheds, Middlemen & Zero Rental Security",
+        "stat": "Informal Work Without Contracts"
+      },
+      {
+        "time": "4:58",
+        "headline": "When Economic Anxiety Turns Into Violence or Viral Hoaxes",
+        "stat": "2008 Mumbai Clashes · 2023 TN Hoax"
+      },
+      {
+        "time": "5:36",
+        "headline": "Why Residents in Bengaluru, Mumbai & Chennai Feel Squeezed",
+        "stat": "City Budgets: ~1% of GDP (India) vs 6% South…"
+      },
+      {
+        "time": "6:16",
+        "headline": "When Rising Rents & Language Friction Reshape Host Neighbourhoods",
+        "stat": "Language & Housing Friction"
+      },
+      {
+        "time": "6:52",
+        "headline": "Why States Tried to Reserve 75% of Private Jobs for Locals",
+        "stat": "Andhra, Haryana, Jharkhand & Karnataka"
+      },
+      {
+        "time": "7:29",
+        "headline": "November 2023: High Court Strikes Down 'Artificial Walls' Inside India",
+        "stat": "Article 19(1)(g): One Economic Union"
+      },
+      {
+        "time": "8:09",
+        "headline": "One Nation, One Ration Card: Proof Portable Welfare Works Across State Borders",
+        "stat": "233+ Cr (2.33B) Portable Ration Transactions…"
+      },
+      {
+        "time": "8:52",
+        "headline": "Fund the Cities Doing the Heavy Lifting",
+        "stat": "Municipal Tax Shares & Worker Hostels"
+      },
+      {
+        "time": "9:31",
+        "headline": "Dignity for Migrants, Respect for Local Culture",
+        "stat": "Building Shared Belonging Inside India"
+      },
+      {
+        "time": "10:02",
+        "headline": "37.3 Million Strong: When India's Diaspora Went Global",
+        "stat": "Next: Part 5 · India Goes Global"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "Census of India",
+        "title": "Office of the Registrar General & Census Commissioner, India",
+        "url": "https://censusindia.gov.in/"
+      },
+      {
+        "agency": "MEA",
+        "title": "Ministry of External Affairs, Government of India: Overseas Indian Affairs",
+        "url": "https://www.mea.gov.in/"
+      },
+      {
+        "agency": "RBI",
+        "title": "Reserve Bank of India: Remittances & Balance of Payments Statistics",
+        "url": "https://www.rbi.org.in/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "Finance Commission",
+        "title": "Finance Commission of India: Devolution & Fiscal Federalism Reports",
+        "url": "https://fincomindia.nic.in/"
+      },
+      {
+        "agency": "PRS Legislative Research",
+        "title": "PRS Legislative Research: Parliamentary Bills & Constitutional Briefs",
+        "url": "https://prsindia.org/"
+      },
+      {
+        "agency": "Supreme Court of India",
+        "title": "Supreme Court of India: Constitutional & Public Interest Judgments",
+        "url": "https://www.sci.gov.in/"
+      },
+      {
+        "agency": "ECI",
+        "title": "Election Commission of India: Electoral Rolls & General Election Records",
+        "url": "https://www.eci.gov.in/"
+      },
+      {
+        "agency": "NITI Aayog",
+        "title": "NITI Aayog: Urban Water, Demographics & State Performance Indices",
+        "url": "https://www.niti.gov.in/"
+      },
+      {
+        "agency": "USCIS / U.S. Census",
+        "title": "U.S. Citizenship and Immigration Services & U.S. Census Bureau",
+        "url": "https://www.uscis.gov/"
+      },
+      {
+        "agency": "ILO / Gulf Labour Records",
+        "title": "International Labour Organization: Migrant Workers & Remittance Corridors",
+        "url": "https://www.ilo.org/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Statutory / Court Record",
+        "title": "Ministry of Labour & Employment Parliament Reply (Sept 2020): ~1.04–1.14 crore (10.4–11.4M) migrant workers returned home during 2020 lockdown.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Four Hours' Notice: When 1.14 Crore (11.4M) Workers Headed Home",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India 2011 Migration Tables (45.58 Cr / 456M total lifetime movers, ~65–70% intra-district marriage",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "~54M+ interstate stock)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Economic Survey 2016–17 (~9M/yr interstate labour flow)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Chinmay Tumbe, India Moving (2018) & S. Irudaya Rajan.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 456M Lifetime Movers vs ~60M+ Interstate Migrants (~9M/Yr for Work)",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "RBI Handbook of Statistics on Indian States",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Interstate Migration Surged After 1991",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Interstate Migration Surged After 1991",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Periodic Labour Force Survey (PLFS).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Why Interstate Migration Surged After 1991",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Gulati Institute of Finance & Taxation (GIFT) & Kerala State Planning Board Guest Worker Estimates (2.5M–3.5M+).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Why Kerala Cannot Function Without 25–35 Lakh (2.5M–3.5M) Interstate Workers",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census Migration Corridors",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Surat, Tiruppur & Bengaluru: Three Boom Cities Powered by Interstate Migrants",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Tiruppur Exporters Association",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Surat, Tiruppur & Bengaluru: Three Boom Cities Powered by Interstate Migrants",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Surat Textile & Diamond Sector Studies.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Surat, Tiruppur & Bengaluru: Three Boom Cities Powered by Interstate Migrants",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Working Group on Migration Report (MoHUA, 2017)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Crossing a State Border Used to Erase Rations, and Still Blocks Voting",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Election Commission of India Migrant Voter Participation Studies.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Crossing a State Border Used to Erase Rations, and Still Blocks Voting",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "ILO India Employment Report 2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Shared Tin Sheds, Middlemen & Zero Rental Security",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MoHUA Working Group on Migration",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Shared Tin Sheds, Middlemen & Zero Rental Security",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Right to Education Migrant Studies.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Shared Tin Sheds, Middlemen & Zero Rental Security",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "2008 Maharashtra Regional Agitation Official Records",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: When Economic Anxiety Turns Into Violence or Viral Hoaxes",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "March 2023 Tamil Nadu & Bihar Police Joint Fact-Check Investigation.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: When Economic Anxiety Turns Into Violence or Viral Hoaxes",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Reserve Bank of India (RBI) Report on Municipal Finances (Indian ULB revenue stagnating at ~1% of GDP vs ~6% in South Africa and ~7.4% in Brazil)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why Residents in Bengaluru, Mumbai & Chennai Feel Squeezed",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bengaluru & Mumbai Urban Growth Studies.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why Residents in Bengaluru, Mumbai & Chennai Feel Squeezed",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census Language Data",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Rising Rents & Language Friction Reshape Host Neighbourhoods",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Urban Rental Inflation Reports (Bengaluru & Mumbai 2022–2025)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Rising Rents & Language Friction Reshape Host Neighbourhoods",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Civic Debate Records.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Rising Rents & Language Friction Reshape Host Neighbourhoods",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Haryana State Employment of Local Candidates Act (2020)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why States Tried to Reserve 75% of Private Jobs for Locals",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Andhra Pradesh & Jharkhand Local Quota Acts",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why States Tried to Reserve 75% of Private Jobs for Locals",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Karnataka 2024 Draft Bill.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why States Tried to Reserve 75% of Private Jobs for Locals",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Punjab & Haryana High Court Judgment, Faridabad Industries Association v. State of Haryana (17 Nov 2023)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: November 2023: High Court Strikes Down 'Artificial Walls' Inside India",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Supreme Court appeal notices issued Feb 2024 (pending)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: November 2023: High Court Strikes Down 'Artificial Walls' Inside India",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Constitution of India Article 19(1)(g).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: November 2023: High Court Strikes Down 'Artificial Walls' Inside India",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Department of Food & Public Distribution (ONORC Dashboard 2026: 233+ Cr / 2.33B cumulative portable transactions, ~3.27 Cr (32.7M)/month, 614 LMT grain, 36 States/UTs, 99.8% Biomet",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: One Nation, One Ration Card: Proof Portable Welfare Works Across State Borders",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "16th Finance Commission Urban Local Body Grants (2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Fund the Cities Doing the Heavy Lifting",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Affordable Rental Housing Complexes (ARHC)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Fund the Cities Doing the Heavy Lifting",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Tamil Nadu SIPCOT Dormitories.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Fund the Cities Doing the Heavy Lifting",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NITI Aayog Draft National Migrant Labour Policy",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Dignity for Migrants, Respect for Local Culture",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Kerala State Guest Worker Welfare Programmes.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Dignity for Migrants, Respect for Local Culture",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ministry of External Affairs (MEA) Population of Overseas Indians (2025–2026: 37.28M / 3.73 Cr total: 17.76M NRIs + 19.52M PIOs).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: 37.3 Million Strong: When India's Diaspora Went Global",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Surat Diamond Bourse Aerial View",
+        "author": "VaishP",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Surat_Diamond_Bourse_Aerial_View.jpg"
+      },
+      {
+        "title": "Marine Drive Kochi Ernakulam Kerala",
+        "author": "Dhruvaraj S from India",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Marine_Drive_Kochi_Ernakulam_Kerala.jpg"
+      },
+      {
+        "title": "Hazira Industrial Area,ONGC",
+        "author": "Rahul R Bhadane",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hazira_Industrial_Area,ONGC.jpg"
+      },
+      {
+        "title": "View of Lok Sabha chamber in the New Parliament building, New Delhi",
+        "author": "Ministry of Parliamentary Affairs",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Lok_Sabha_chamber_in_the_New_Parliament_building,_New_Delhi.jpg"
+      },
+      {
+        "title": "Aerial view of a TV Tower in Bangalore (2)",
+        "author": "Vinu Thomas from Bangalore, India",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_TV_Tower_in_Bangalore_(2).jpg"
+      },
+      {
+        "title": "Building of The Supreme Court of India",
+        "author": "Pinakpani",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
+      },
+      {
+        "title": "ALCOB Ashok Leyland Corporate Building in Guindy, Chennai",
+        "author": "Ask27",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ALCOB_Ashok_Leyland_Corporate_Building_in_Guindy,_Chennai.jpg"
+      },
+      {
+        "title": "Bengaluru-airport",
+        "author": "sarang",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bengaluru-airport.jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep05",
+    "number": "05",
+    "ep_code": "PART 05",
+    "season_id": "P5",
+    "season_short": "Global Diaspora Snapshot",
+    "group": "Global Diaspora Snapshot",
+    "label": "Part 5 of 7",
+    "title": "India Goes Global: 37 Million Overseas, $151 Billion Remittances & The Western Visa Crunch",
+    "thumb": "assets/thumbs/population/ep05.jpg",
+    "runtime": "~11:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "From 1834 indentured ships and the 1973 Gulf boom to Silicon Valley green-card backlogs and Canada & UK visa crackdowns: nearly two centuries of Indian migration and both sides of its latest 30-year global wave.",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "37.3M Global Diaspora (17.8M Citizens + 19.5M People of Indian Heritage) & $151 Billion Remittances Every Year",
+        "stat": "37.3M (3.73 Cr) Diaspora · $151B Annual…"
+      },
+      {
+        "time": "1:06",
+        "headline": "After British Abolition, 1.2M–1.5M Indians Signed Five-Year Contracts",
+        "stat": "1.2M–1.5M Indentured Workers Across 3 Oceans"
+      },
+      {
+        "time": "1:44",
+        "headline": "Rebuilding Britain's Hospitals & Entering America's Universities",
+        "stat": "1948 UK NHS · 1965 U.S. Immigration Act"
+      },
+      {
+        "time": "2:26",
+        "headline": "How Gulf Oil Salaries Transformed Kerala and Rural India",
+        "stat": "Millions Built the Modern Gulf Skylines"
+      },
+      {
+        "time": "3:08",
+        "headline": "Two Parallel Streams: Gulf Workers & Western Tech, Students & Care",
+        "stat": "~50% of Citizens Abroad in Gulf · Rising…"
+      },
+      {
+        "time": "3:46",
+        "headline": "Persian Gulf Jobs: High Tax-Free Wages Under Employer-Tied (Kafala) Visas",
+        "stat": "Employer-Tied Visas & Citizen-Hiring Quotas"
+      },
+      {
+        "time": "4:23",
+        "headline": "U.S. Green Card Backlog: Nearly 1 Million Indians Stuck Under a 7% Birthplace Cap",
+        "stat": "7% Country Cap · Wage-Weighted H-1B (2026) ·…"
+      },
+      {
+        "time": "5:17",
+        "headline": "How Weakly Regulated Strip-Mall Colleges Sold a Debt-Fuelled Migration Dream",
+        "stat": "High Tuition, Basement Rentals & Scarce Shifts"
+      },
+      {
+        "time": "5:52",
+        "headline": "Britain Recruited Indian Care Workers, Then Closed the Overseas Route",
+        "stat": "UK 2024 Dependant Ban → 2025–26 Overseas…"
+      },
+      {
+        "time": "6:31",
+        "headline": "From Sydney Campuses to German Hospitals & Israeli Work Sites",
+        "stat": "Ageing Nations Competing for Young Workers"
+      },
+      {
+        "time": "7:13",
+        "headline": "Why Qualified Doctors & Engineers End Up in Survival Jobs",
+        "stat": "Foreign Credentials & Visa Anxiety"
+      },
+      {
+        "time": "7:52",
+        "headline": "Why Voters in Canada, UK & Australia Slammed the Brakes",
+        "stat": "Inflows Outpaced Homebuilding & Clinics"
+      },
+      {
+        "time": "8:32",
+        "headline": "2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "stat": "Canada 408K (155K New) · Australia 295K · UK…"
+      },
+      {
+        "time": "9:09",
+        "headline": "Rich Countries Need Young Workers, Yet Voters Want Fewer Arrivals",
+        "stat": "Shrinking Workforces vs Strained Infrastructure"
+      },
+      {
+        "time": "9:43",
+        "headline": "Regulate Recruiters, Match Housing & Fix Outdated Country Caps",
+        "stat": "Quality Over Volume for Both Sides"
+      },
+      {
+        "time": "10:16",
+        "headline": "Housing & Visas Are Only Half the Story: What Else Triggered Backlash?",
+        "stat": "Next: Part 6 · The Civic Friction"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "IIPS / NFHS",
+        "title": "International Institute for Population Sciences: National Family Health Survey & LASI",
+        "url": "https://www.iipsindia.ac.in/"
+      },
+      {
+        "agency": "UN WPP / UNFPA",
+        "title": "United Nations Population Division (WPP) & UNFPA State of World Population",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "agency": "MEA",
+        "title": "Ministry of External Affairs, Government of India: Overseas Indian Affairs",
+        "url": "https://www.mea.gov.in/"
+      },
+      {
+        "agency": "RBI",
+        "title": "Reserve Bank of India: Remittances & Balance of Payments Statistics",
+        "url": "https://www.rbi.org.in/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "World Bank",
+        "title": "World Bank Open Data & Global Bilateral Migration / Remittance Series",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "agency": "USCIS / U.S. Census",
+        "title": "U.S. Citizenship and Immigration Services & U.S. Census Bureau",
+        "url": "https://www.uscis.gov/"
+      },
+      {
+        "agency": "UK ONS & National Archives",
+        "title": "UK Office for National Statistics & The National Archives (Kew)",
+        "url": "https://www.ons.gov.uk/"
+      },
+      {
+        "agency": "IRCC / Statistics Canada",
+        "title": "Immigration, Refugees and Citizenship Canada & Statistics Canada",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+      },
+      {
+        "agency": "British Library & Archaeological Archives",
+        "title": "British Library Archival Collections & Archaeological Survey Records",
+        "url": "https://www.bl.uk/"
+      },
+      {
+        "agency": "ILO / Gulf Labour Records",
+        "title": "International Labour Organization: Migrant Workers & Remittance Corridors",
+        "url": "https://www.ilo.org/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Official Dataset",
+        "title": "World Bank / IFAD CY 2025 ($150.7B)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 37.3M Global Diaspora (17.8M Citizens + 19.5M People of Indian Heritage) & $151 Billion Remittances Every Year",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "RBI BoP FY 2025–26 ($151.8B gross / ~3.4% GDP)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 37.3M Global Diaspora (17.8M Citizens + 19.5M People of Indian Heritage) & $151 Billion Remittances Every Year",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MEA Overseas Indians (37.28M total: 17.76M NRIs + 19.52M PIOs)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 37.3M Global Diaspora (17.8M Citizens + 19.5M People of Indian Heritage) & $151 Billion Remittances Every Year",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Devesh Kapur, Diaspora, Development, and Democracy.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: 37.3M Global Diaspora (17.8M Citizens + 19.5M People of Indian Heritage) & $151 Billion Remittances Every Year",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "UNESCO World Heritage Archives (Aapravasi Ghat, Mauritius)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: After British Abolition, 1.2M–1.5M Indians Signed Five-Year Contracts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Hugh Tinker, A New System of Slavery (1974)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: After British Abolition, 1.2M–1.5M Indians Signed Five-Year Contracts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Indian Indenture Records.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: After British Abolition, 1.2M–1.5M Indians Signed Five-Year Contracts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UK NHS Archival Recruitment Records (1948–1975)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Rebuilding Britain's Hospitals & Entering America's Universities",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "U.S. Immigration and Nationality Act of 1965 (Hart-Celler Act).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Rebuilding Britain's Hospitals & Entering America's Universities",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Centre for Development Studies (CDS) Kerala Migration Surveys (1998–2023)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: How Gulf Oil Salaries Transformed Kerala and Rural India",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "GCC Labour Corridor Archives.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: How Gulf Oil Salaries Transformed Kerala and Rural India",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MEA Overseas Indians Database (2024–2025)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Two Parallel Streams: Gulf Workers & Western Tech, Students & Care",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank Bilateral Remittance Matrix (UAE ~18%, USA leading OECD inflows).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Two Parallel Streams: Gulf Workers & Western Tech, Students & Care",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "ILO Gulf Labour Mobility Reports",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Persian Gulf Jobs: High Tax-Free Wages Under Employer-Tied (Kafala) Visas",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank Remittance Data (UAE ~18% share)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Persian Gulf Jobs: High Tax-Free Wages Under Employer-Tied (Kafala) Visas",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MEA eMigrate Portal Records.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Persian Gulf Jobs: High Tax-Free Wages Under Employer-Tied (Kafala) Visas",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "USCIS / DHS 2026 Wage-Weighted H-1B Selection & Federal Court Orders Vacating $100K Offshore Fee",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: U.S. Green Card Backlog: Nearly 1 Million Indians Stuck Under a 7% Birthplace Cap",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "US Visa Bulletin (2026: India EB-2/EB-3 priority dates 2013–2014)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: U.S. Green Card Backlog: Nearly 1 Million Indians Stuck Under a 7% Birthplace Cap",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Cato Institute / GAO H-1B Backlog.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: U.S. Green Card Backlog: Nearly 1 Million Indians Stuck Under a 7% Birthplace Cap",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Immigration, Refugees and Citizenship Canada (IRCC) International Student Review (2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: How Weakly Regulated Strip-Mall Colleges Sold a Debt-Fuelled Migration Dream",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ontario Auditor General College Audit.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: How Weakly Regulated Strip-Mall Colleges Sold a Debt-Fuelled Migration Dream",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UK Home Office Immigration Statistics (2021–2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Britain Recruited Indian Care Workers, Then Closed the Overseas Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UK 'Restoring Control' Immigration White Paper & 2025–2026 Care Worker Overseas Route Closure, B2 English & Earned Settlement Reforms.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Britain Recruited Indian Care Workers, Then Closed the Overseas Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Australian Dept of Education (2026 National Planning Level cap: 295,000 commencements linked to student housing & Genuine Student test)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: From Sydney Campuses to German Hospitals & Israeli Work Sites",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "India–Germany Migration & Mobility Partnership",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: From Sydney Campuses to German Hospitals & Israeli Work Sites",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "India–Israel NSDC Corridors.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: From Sydney Campuses to German Hospitals & Israeli Work Sites",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "OECD International Migration Outlook (Overqualification of Foreign-Trained Graduates)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why Qualified Doctors & Engineers End Up in Survival Jobs",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "USCIS 60-Day Grace Period Rules.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Why Qualified Doctors & Engineers End Up in Survival Jobs",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Canada Mortgage and Housing Corporation (CMHC) Housing Supply Reports",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Why Voters in Canada, UK & Australia Slammed the Brakes",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "IRCC 2024–2026 Temporary Resident Reduction Plan",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Why Voters in Canada, UK & Australia Slammed the Brakes",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "IRCC 2026 Study Permit Target (408,000 total: 155,000 new + 253,000 extensions",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "CAD $23,000+ funds",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "PAL/TAL)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Australia 2026 NPL (295,000)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UK Home Office 2025–2026 Reforms.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: 2024–2026 Visa Clampdown: Canada (408K), Australia (295K) & Britain Close the Care Route",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UN World Population Prospects 2024 (OECD Old-Age Dependency Ratios)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Rich Countries Need Young Workers, Yet Voters Want Fewer Arrivals",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "OECD Migration Policy Reviews.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Rich Countries Need Young Workers, Yet Voters Want Fewer Arrivals",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "ILO Fair Recruitment Initiative",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Regulate Recruiters, Match Housing & Fix Outdated Country Caps",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "MEA Pravasi Bharatiya Bima Yojana & eMigrate Protections.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Regulate Recruiters, Match Housing & Fix Outdated Country Caps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Public Discourse & Cross-Cultural Civic Norm Studies (2021–2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Housing & Visas Are Only Half the Story: What Else Triggered Backlash?",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Bengaluru-airport",
+        "author": "sarang",
+        "license": "CC0 1.0 Public Domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bengaluru-airport.jpg"
+      },
+      {
+        "title": "Visual Art of the first indentured Indian labourers arriving in Mauritius (1834)",
+        "author": "Oderuth",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Visual_Art_of_the_first_indentured_Indian_labourers_arriving_in_Mauritius_(1834).jpg"
+      },
+      {
+        "title": "Apravasi Ghat Mauritius 03",
+        "author": "Suyash Dwivedi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Apravasi_Ghat_Mauritius_03.jpg"
+      },
+      {
+        "title": "Brampton City Hall 2021",
+        "author": "Canmenwalker",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brampton_City_Hall_2021.jpg"
+      },
+      {
+        "title": "Facebook F8 Developer's Conference 2017 (33324521213)",
+        "author": "Anthony Quintano from Honolulu, HI, United States",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Facebook_F8_Developer%27s_Conference_2017_(33324521213).jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep06",
+    "number": "06",
+    "ep_code": "PART 06",
+    "season_id": "P6",
+    "season_short": "Civic Systems & Trust",
+    "group": "Civic Systems & Trust",
+    "label": "Part 6 of 7",
+    "title": "The Civic Friction: Why Hostility Spiked Abroad, Learnt Civic Habits & The Systems Behind Them",
+    "thumb": "assets/thumbs/population/ep06.jpg",
+    "runtime": "~11:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "An honest, non-stereotyping look at high-trust vs low-trust clashes, viral civic incidents, why scarcity & weak municipalities breed uncivil habits in India, and proof that better systems change everyday civic behaviour rapidly.",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "Why Hostility Toward Indian Newcomers Spiked Across the West",
+        "stat": "Economic Crunch + Civic Friction + Algorithms"
+      },
+      {
+        "time": "0:38",
+        "headline": "High In-Group Trust vs Low Institutional Trust: What Actually Clashes Abroad",
+        "stat": "Unwatched Restraint vs Guarded Rules"
+      },
+      {
+        "time": "1:22",
+        "headline": "Littering, Spitting & Festival Debris in Shared Parks & Streets",
+        "stat": "Private Homes Spotless, Shared Space Ignored"
+      },
+      {
+        "time": "2:00",
+        "headline": "Loud Video Calls on Quiet Trains & Crowding Queues",
+        "stat": "Unspoken Sound & Distance Rules"
+      },
+      {
+        "time": "2:39",
+        "headline": "Why Viral Food-Bank & Basement-Sublet Clips Triggered Fury",
+        "stat": "When Jugaad Meets Trust-Based Charities"
+      },
+      {
+        "time": "3:18",
+        "headline": "How Rage Feeds Project a Tiny Minority Onto 37 Million People",
+        "stat": "20 Million Views for One Bad Clip"
+      },
+      {
+        "time": "3:55",
+        "headline": "Poor Civic Habits Are Not Biology: Four Structural Traps",
+        "stat": "Systems Shape Everyday Habits"
+      },
+      {
+        "time": "4:26",
+        "headline": "When 25,000 Rush 2,000 Jobs, Waiting Politely Means Losing",
+        "stat": "16 Commuters per sq m Trains Survival Elbowing"
+      },
+      {
+        "time": "5:03",
+        "headline": "Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
+        "stat": "Starved Cities & Historic Sanitation Divides"
+      },
+      {
+        "time": "5:56",
+        "headline": "When Rule-Breakers Never Pay a Fine, Rule-Followers Feel Foolish",
+        "stat": "Arbitrary Enforcement Breeds Cynicism"
+      },
+      {
+        "time": "6:33",
+        "headline": "Memorizing Exam Formulas, Never Practicing Shared Citizenship",
+        "stat": "Japanese Classroom Cleaning vs Exam Factories"
+      },
+      {
+        "time": "7:10",
+        "headline": "Same Indian Citizens, Different Civic Behaviour Under Clear Rules",
+        "stat": "Aizawl Silent Lanes · Spotless Delhi Metro"
+      },
+      {
+        "time": "7:55",
+        "headline": "Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "stat": "Indore 8-Yr Streak → Navi Mumbai, Surat &…"
+      },
+      {
+        "time": "8:47",
+        "headline": "Clear Civic Onboarding, Zero Sham Colleges & Community Accountability",
+        "stat": "Respecting the Host Society Protects Everyone"
+      },
+      {
+        "time": "9:24",
+        "headline": "Civic Sense Begins With Accessible Dustbins, Reliable Transit & Automated Fines",
+        "stat": "Same Citizens, Better Rules"
+      },
+      {
+        "time": "9:56",
+        "headline": "While the World Ages, India's Own Clock Runs Out Faster Than Expected",
+        "stat": "Next: Part 7 (Finale) · Old Before Rich"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "UN WPP / UNFPA",
+        "title": "United Nations Population Division (WPP) & UNFPA State of World Population",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "agency": "MEA",
+        "title": "Ministry of External Affairs, Government of India: Overseas Indian Affairs",
+        "url": "https://www.mea.gov.in/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "World Bank",
+        "title": "World Bank Open Data & Global Bilateral Migration / Remittance Series",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "agency": "USCIS / U.S. Census",
+        "title": "U.S. Citizenship and Immigration Services & U.S. Census Bureau",
+        "url": "https://www.uscis.gov/"
+      },
+      {
+        "agency": "UK ONS & National Archives",
+        "title": "UK Office for National Statistics & The National Archives (Kew)",
+        "url": "https://www.ons.gov.uk/"
+      },
+      {
+        "agency": "IRCC / Statistics Canada",
+        "title": "Immigration, Refugees and Citizenship Canada & Statistics Canada",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+      },
+      {
+        "agency": "ILO / Gulf Labour Records",
+        "title": "International Labour Organization: Migrant Workers & Remittance Corridors",
+        "url": "https://www.ilo.org/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Scholarship & Reports",
+        "title": "Public Attitude Surveys on Immigration (Environics Canada 2023–2025, UK Migration Observatory, Pew Research).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Why Hostility Toward Indian Newcomers Spiked Across the West",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Robert Putnam (Bonding vs Bridging Social Capital)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: High In-Group Trust vs Low Institutional Trust: What Actually Clashes Abroad",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Francis Fukuyama, Trust",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: High In-Group Trust vs Low Institutional Trust: What Actually Clashes Abroad",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "World Values Survey (In-Group vs Generalized Interpersonal Trust).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: High In-Group Trust vs Low Institutional Trust: What Actually Clashes Abroad",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Documented Municipal & Civic Cleanliness Debates (Brampton Fireworks Bylaws 2022–2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Littering, Spitting & Festival Debris in Shared Parks & Streets",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Indian Railways Cleanliness Audits).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: Littering, Spitting & Festival Debris in Shared Parks & Streets",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Urban Transit Etiquette Studies",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Loud Video Calls on Quiet Trains & Crowding Queues",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Viral Public-Space Friction Incidents (2022–2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Loud Video Calls on Quiet Trains & Crowding Queues",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Canadian Food Bank Eligibility Reviews (2024–2025)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Why Viral Food-Bank & Basement-Sublet Clips Triggered Fury",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "City of Brampton Residential Rental Licensing & Illegal Basement Bylaw Crackdowns (2024–2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Why Viral Food-Bank & Basement-Sublet Clips Triggered Fury",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "IRCC Compliance Rules.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: Why Viral Food-Bank & Basement-Sublet Clips Triggered Fury",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Institute for Strategic Dialogue (ISD) & Online Hate Tracking Reports (2023–2025 Spike in Anti-South-Asian Slurs).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: How Rage Feeds Project a Tiny Minority Onto 37 Million People",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "What Actually Stops India Structural Analysis",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Poor Civic Habits Are Not Biology: Four Structural Traps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Institutional Economics of Public Goods.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Poor Civic Habits Are Not Biology: Four Structural Traps",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Indian Railways Suburban Crush-Load Studies (14–16 passengers/sqm)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: When 25,000 Rush 2,000 Jobs, Waiting Politely Means Losing",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Behavioural Economics of Scarcity.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: When 25,000 Rush 2,000 Jobs, Waiting Politely Means Losing",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Sudipta Kaviraj (1997, 'Filth and the Public Sphere')",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "B. R. Ambedkar",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Gopal Guru",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "Robin Jeffrey & Assa Doron, Waste of a Nation (Harvard Univ. Press, 2018).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: Why 'Inside Is Sacred, Outside Is Nobody's' Took Hold",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MoRTH Road Safety Reports",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Rule-Breakers Never Pay a Fine, Rule-Followers Feel Foolish",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Bureau of Police Research & Development (BPR&D) Staffing Ratios.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: When Rule-Breakers Never Pay a Fine, Rule-Followers Feel Foolish",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Comparative School Civic Curriculum Studies (Japan Tokkatsu vs Indian Board Exam Focus).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Memorizing Exam Formulas, Never Practicing Shared Citizenship",
+        "url": ""
+      },
+      {
+        "category": "Archival / Press Record",
+        "title": "DD News Mizoram Traffic Archive",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Same Indian Citizens, Different Civic Behaviour Under Clear Rules",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Delhi Metro Rail Corporation (DMRC) Station Rules & Compliance Records.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: Same Indian Citizens, Different Civic Behaviour Under Clear Rules",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "1994 Surat Plague Municipal Turnaround (IAS Commissioner S. R. Rao, Padma Shri)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "MoHUA Swachh Survekshan 10th Edition (Nov 2026: Navi Mumbai #1, Surat #2, Vijayawada #3",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Indore mentor)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Mawlynnong Village Community Sanitation (Meghalaya)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Singapore NEA.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: Surat 1994, Indore, Navi Mumbai & Mawlynnong: Proof Clean Rules Change Habits Fast",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "IRCC Student Support Reforms",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Clear Civic Onboarding, Zero Sham Colleges & Community Accountability",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Community Civic Orientation Initiatives across Canada, UK & Australia.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: Clear Civic Onboarding, Zero Sham Colleges & Community Accountability",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "What Actually Stops India Civic Infrastructure Framework",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Civic Sense Begins With Accessible Dustbins, Reliable Transit & Automated Fines",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "DMRC & Indore Municipal Best Practices.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Civic Sense Begins With Accessible Dustbins, Reliable Transit & Automated Fines",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA India Ageing Report 2023",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: While the World Ages, India's Own Clock Runs Out Faster Than Expected",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UN World Population Prospects 2024.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: While the World Ages, India's Own Clock Runs Out Faster Than Expected",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Indian wedding Nottingham",
+        "author": "mattbuck ( category )",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:University_Park_MMB_17_Nightingale_Hall.jpg"
+      },
+      {
+        "title": "Rock Against Racism 1978",
+        "author": "Sarah Wyld",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Against_Racism_1978.jpg"
+      },
+      {
+        "title": "03 - Old Delhi Bazaar",
+        "author": "Misa.stefanovic.07",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:03_-_Old_Delhi_Bazaar.jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  },
+  {
+    "id": "ep07",
+    "number": "07",
+    "ep_code": "PART 07",
+    "season_id": "P7",
+    "season_short": "Ageing & Demographic Clock",
+    "group": "Ageing & Demographic Clock",
+    "label": "Part 7 of 7",
+    "title": "Old Before Rich: India's 15-Year Demographic Clock Nobody Is Ready For",
+    "thumb": "assets/thumbs/population/ep07.jpg",
+    "runtime": "~12:00",
+    "scene_count": 16,
+    "published": true,
+    "published_date": "",
+    "publish_at": "",
+    "youtube_id": "",
+    "status_badge": "Research Dossier · Upcoming",
+    "summary": "Why India risks missing its closing post-2030 demographic window, Southern states ageing at ~11% of Japan's per-capita income cushion, and why baby bonuses miss the real crisis",
+    "outline": [
+      {
+        "time": "0:00",
+        "headline": "Empty Verandas in the South, Job Queues in the North",
+        "stat": "2036 median age: TN 40.5 vs Bihar <30"
+      },
+      {
+        "time": "0:50",
+        "headline": "36.7 Crore (367M) Youth: Urban Joblessness Hits 14%–15% as the Window Narrows",
+        "stat": "~10% national youth (annual) · 14–15% urban…"
+      },
+      {
+        "time": "1:38",
+        "headline": "PhD Holders Queuing for Peon Posts",
+        "stat": "1.25 Cr (12.5M) applied for 35,000 railway jobs"
+      },
+      {
+        "time": "2:29",
+        "headline": "Old Before Rich: Southern India Enters Ageing at ~11% of Japan's Per-Capita Income",
+        "stat": "Southern India ~$4.2K vs Japan $40K · 347M…"
+      },
+      {
+        "time": "3:25",
+        "headline": "75% of Seniors Have No Formal Pension",
+        "stat": "72–78% no formal pension · ₹200/mo central floor"
+      },
+      {
+        "time": "4:13",
+        "headline": "Ayushman Bharat for 70+ Seniors: Hospital Cover Misses Chronic Monthly Medicines",
+        "stat": "1.41 Cr (14.1M) Ayushman Vay Vandana 70+…"
+      },
+      {
+        "time": "4:49",
+        "headline": "Chennai 2019, Bengaluru 2024: The Real Urban Limits Are Water & Pipes",
+        "stat": "Chennai 2019 · Bengaluru 2024 water crises"
+      },
+      {
+        "time": "5:31",
+        "headline": "Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
+        "stat": "AP ₹25k / ₹30k / ₹40k · China 3,600 yuan…"
+      },
+      {
+        "time": "6:15",
+        "headline": "How Tamil Nadu Employs 43% of India's Factory Women, and Why Northern Schools Decide the 2040s",
+        "stat": "Tamil Nadu employs 43% of India's factory women"
+      },
+      {
+        "time": "7:12",
+        "headline": "Turning Ageing Into a Skilled Care Economy",
+        "stat": "Train 2–3M certified caregivers · Expand…"
+      },
+      {
+        "time": "7:54",
+        "headline": "Letting Young Workers and Ageing Cities Help Each Other",
+        "stat": "Life expectancy at 60 now exceeds 18–19 years"
+      },
+      {
+        "time": "8:25",
+        "headline": "UNFPA 2025 Survey: India's Real Population Problem Is Blocked Family Choice",
+        "stat": "36% unintended pregnancy · 30% unmet desire…"
+      },
+      {
+        "time": "9:15",
+        "headline": "What Indians Actually Want: Two Children, Not State Pressure",
+        "stat": "41% of women & 33% of men say 2 children is…"
+      },
+      {
+        "time": "9:48",
+        "headline": "What Paul Ehrlich Missed From the Taxi",
+        "stat": "1.48B people · 1.9 fertility · One closing…"
+      },
+      {
+        "time": "10:27",
+        "headline": "Invest in the Citizens Already Here",
+        "stat": "2026–2040: Fifteen decisive years"
+      },
+      {
+        "time": "10:54",
+        "headline": "Every Census, Inquiry Report, Tax Table & Health Survey",
+        "stat": "Open Public Records · 7 Episodes"
+      }
+    ],
+    "how_to_read": [
+      "Fertility figures follow official SRS (Sample Registration System) and NFHS-5 definitions of Total Fertility Rate (replacement level = 2.1 children per woman).",
+      "Indian scale figures (1 lakh = 100,000; 1 crore = 10 million) are paired with international million/billion equivalents throughout.",
+      "Historical Emergency-era figures derive strictly from the 1978 Shah Commission of Inquiry and Ministry of Health archives."
+    ],
+    "sources": [
+      {
+        "agency": "Census of India",
+        "title": "Office of the Registrar General & Census Commissioner, India",
+        "url": "https://censusindia.gov.in/"
+      },
+      {
+        "agency": "IIPS / NFHS",
+        "title": "International Institute for Population Sciences: National Family Health Survey & LASI",
+        "url": "https://www.iipsindia.ac.in/"
+      },
+      {
+        "agency": "MoHFW",
+        "title": "Ministry of Health & Family Welfare, Government of India",
+        "url": "https://mohfw.gov.in/"
+      },
+      {
+        "agency": "UN WPP / UNFPA",
+        "title": "United Nations Population Division (WPP) & UNFPA State of World Population",
+        "url": "https://population.un.org/wpp/"
+      },
+      {
+        "agency": "MoSPI / PLFS",
+        "title": "Ministry of Statistics & Programme Implementation: PLFS & Migration Data",
+        "url": "https://www.mospi.gov.in/"
+      },
+      {
+        "agency": "Finance Commission",
+        "title": "Finance Commission of India: Devolution & Fiscal Federalism Reports",
+        "url": "https://fincomindia.nic.in/"
+      },
+      {
+        "agency": "PRS Legislative Research",
+        "title": "PRS Legislative Research: Parliamentary Bills & Constitutional Briefs",
+        "url": "https://prsindia.org/"
+      },
+      {
+        "agency": "NITI Aayog",
+        "title": "NITI Aayog: Urban Water, Demographics & State Performance Indices",
+        "url": "https://www.niti.gov.in/"
+      },
+      {
+        "agency": "World Bank",
+        "title": "World Bank Open Data & Global Bilateral Migration / Remittance Series",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "agency": "Survey of India",
+        "title": "Survey of India: Official External Boundaries & Cartography",
+        "url": "https://surveyofindia.gov.in/"
+      }
+    ],
+    "references": [
+      {
+        "category": "Official Dataset",
+        "title": "MoHFW / RGI Technical Group Population Projections (2011–2036)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Empty Verandas in the South, Job Queues in the North",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA India Ageing Report 2023",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Empty Verandas in the South, Job Queues in the North",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 01: Empty Verandas in the South, Job Queues in the North",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "PLFS Annual Usual Status (~9.9% national youth, 13.6–14.3% urban) & Quarterly Urban CWS (~15% urban youth, ~26% urban young women)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 36.7 Crore (367M) Youth: Urban Joblessness Hits 14%–15% as the Window Narrows",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Azim Premji University State of Working India 2026 (2 in 3 unemployed youth hold degrees",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 36.7 Crore (367M) Youth: Urban Joblessness Hits 14%–15% as the Window Narrows",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "~40% of 15–25 & 20% of 25–29 graduates jobless).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 02: 36.7 Crore (367M) Youth: Urban Joblessness Hits 14%–15% as the Window Narrows",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UP secretariat peon drive (Sept 2015)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: PhD Holders Queuing for Peon Posts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "RRB NTPC protests (Jan 2022)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: PhD Holders Queuing for Peon Posts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Rohtak & Lucknow Israel recruitment queues (Jan 2024).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 03: PhD Holders Queuing for Peon Posts",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA & IIPS, India Ageing Report 2023",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Old Before Rich: Southern India Enters Ageing at ~11% of Japan's Per-Capita Income",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank WDI Nominal GDP per capita at UN 14% Aged (65+) Milestone: Japan 1994 ($39,950), South Korea 2018 (~$33,000), China 2021 ($12,551) vs Kerala & Tamil Nadu GSDP per capita",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Old Before Rich: Southern India Enters Ageing at ~11% of Japan's Per-Capita Income",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "<30% PPP).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 04: Old Before Rich: Southern India Enters Ageing at ~11% of Japan's Per-Capita Income",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "LASI & LASI-DAD (IIPS / Harvard / USC)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: 75% of Seniors Have No Formal Pension",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NSAP / IGNOAPS (₹200/mo central floor ages 60–79, ₹500/mo 80+, state top-ups avg ~₹1,000+/mo).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 05: 75% of Seniors Have No Formal Pension",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "PIB Ayushman Vay Vandana 70+ rollout (1.41+ Cr (14.1M+) cards issued, 2026)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Ayushman Bharat for 70+ Seniors: Hospital Cover Misses Chronic Monthly Medicines",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NITI Aayog Senior Care Reforms in India (2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 06: Ayushman Bharat for 70+ Seniors: Hospital Cover Misses Chronic Monthly Medicines",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NITI Aayog Composite Water Management Index (2018, 2019)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Chennai 2019, Bengaluru 2024: The Real Urban Limits Are Water & Pipes",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Chennai (2019) & Bengaluru (2024) groundwater crises.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 07: Chennai 2019, Bengaluru 2024: The Real Urban Limits Are Water & Pipes",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA SOWP 2025",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Andhra Pradesh 2026 Population Policy (₹25k/₹30k/₹40k)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Sikkim Vatsalya & increment policy",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "China NHC 3,600 yuan subsidy (2026).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 08: Baby-Bonus Cash Handouts: Why Japan, China & Andhra Pradesh Struggle to Lift Births",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "PLFS Female LFPR Decomposition (Ashwini Deshpande, Rosa Abraham & Amit Basole: unpaid rural self-employment vs ~22–25% urban salaried work)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Tamil Nadu Employs 43% of India's Factory Women, and Why Northern Schools Decide the 2040s",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Annual Survey of Industries (MoSPI: Tamil Nadu ~43% of India's factory women)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Tamil Nadu Employs 43% of India's Factory Women, and Why Northern Schools Decide the 2040s",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "World Bank FLFPR analysis.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 09: How Tamil Nadu Employs 43% of India's Factory Women, and Why Northern Schools Decide the 2040s",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NITI Aayog Senior Care Reforms in India Position Paper (2024)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: Turning Ageing Into a Skilled Care Economy",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Ministry of Social Justice & Empowerment.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 10: Turning Ageing Into a Skilled Care Economy",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA India Ageing Report 2023 (life expectancy at 60)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Letting Young Workers and Ageing Cities Help Each Other",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Sample Registration System (SRS) Abridged Life Tables",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Letting Young Workers and Ageing Cities Help Each Other",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Ministry of Consumer Affairs ONORC Data.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 11: Letting Young Workers and Ageing Cities Help Each Other",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA India Insights: State of World Population Report 2025 (UNFPA–YouGov 14-country survey, p. 2).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 12: UNFPA 2025 Survey: India's Real Population Problem Is Blocked Family Choice",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA–YouGov 2025 (41% women & 33% men prefer 2 children)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: What Indians Actually Want: Two Children, Not State Pressure",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Dean Spears & Michael Geruso, After the Spike (2025).",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 13: What Indians Actually Want: Two Children, Not State Pressure",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "Series arc callback uniting Parts 1–7.",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 14: What Paul Ehrlich Missed From the Taxi",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "UNFPA State of World Population 2025 closing principle",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Invest in the Citizens Already Here",
+        "url": ""
+      },
+      {
+        "category": "Scholarship & Reports",
+        "title": "NITI Aayog",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 15: Invest in the Citizens Already Here",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "Census of India (1881–2027)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Every Census, Inquiry Report, Tax Table & Health Survey",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "Shah Commission (1978)",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Every Census, Inquiry Report, Tax Table & Health Survey",
+        "url": ""
+      },
+      {
+        "category": "Statutory / Court Record",
+        "title": "16th Finance Commission",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Every Census, Inquiry Report, Tax Table & Health Survey",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "SRS 2024",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Every Census, Inquiry Report, Tax Table & Health Survey",
+        "url": ""
+      },
+      {
+        "category": "Official Dataset",
+        "title": "NFHS 1–6",
+        "author": "",
+        "year": "",
+        "note": "Cited in Section 16: Every Census, Inquiry Report, Tax Table & Health Survey",
+        "url": ""
+      }
+    ],
+    "credits": [
+      {
+        "title": "Adoor GH",
+        "author": "Ambilydheeraj",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adoor_GH.jpg"
+      },
+      {
+        "title": "A class test in Shahid Matangini Hazra Government College for Women, West Bengal, India (2016)",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_class_test_in_Shahid_Matangini_Hazra_Government_College_for_Women,_West_Bengal,_India_(2016).jpg"
+      },
+      {
+        "title": "Dholpur House",
+        "author": "Ramesh lalwani",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dholpur_House.jpg"
+      },
+      {
+        "title": "An elderly villager of the Bodo community",
+        "author": "Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:An_elderly_villager_of_the_Bodo_community.jpg"
+      },
+      {
+        "title": "UNFPA India Ageing Report 2023",
+        "author": "Public Archive",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://india.unfpa.org/"
+      },
+      {
+        "title": "Ananthapuri Hospitals and Research Institute",
+        "author": "Athulvis",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ananthapuri_Hospitals_and_Research_Institute.jpg"
+      },
+      {
+        "title": "Aravind eye hospital madurai1",
+        "author": "Kannan shanmugam, Shanmugam studio, Kollam",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aravind_eye_hospital_madurai1.JPG"
+      },
+      {
+        "title": "Private Water Tanker in Chennai (15 March 2017)",
+        "author": "InformationForHumans",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Private_Water_Tanker_in_Chennai_(15_March_2017).jpg"
+      },
+      {
+        "title": "NITI Aayog Composite Water Management Index 2.0 (2019)",
+        "author": "Public Archive",
+        "license": "Official Government of India Record (GODL-India)",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "source_url": "https://www.niti.gov.in/"
+      },
+      {
+        "title": "A senior citizen above 80 is casting his vote from home in Bhopal -02",
+        "author": "Suyash Dwivedi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_senior_citizen_above_80_is_casting_his_vote_from_home_in_Bhopal_-02.jpg"
+      },
+      {
+        "title": "A couple captured with kid in Mamallapuram shore temple",
+        "author": "Wikimedia Commons Contributor",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_couple_captured_with_kid_in_Mamallapuram_shore_temple.jpg"
+      },
+      {
+        "title": "Maharani's College for Women, Mysore",
+        "author": "Christopher J. Fynn",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maharani%27s_College_for_Women,_Mysore.jpg"
+      }
+    ],
+    "corrections": [],
+    "original_media_note": "Original editorial illustrations, demographic charts, and maps follow official Survey of India external boundaries. Third-party archival records, photography, and brief news excerpts are listed above with full license links."
+  }
+]
