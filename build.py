@@ -5,7 +5,7 @@ Static Site Generator for whatactuallystopsindia.com
 Multi-series hierarchical documentary reference portal:
   - /                       : Compact Series Portal Home
   - /series/index.html      : Series 1: What Actually Stops India (52 episodes, dossiers at /episodes/epXX.html)
-  - /population/index.html  : Series 2: India: The 1.5 Billion Story (7 parts, dossiers at /population/episodes/epXX.html)
+  - /population/index.html  : Series 2: India's Population: Myths, Numbers & The Future (7 parts, dossiers at /population/episodes/epXX.html)
   - /emigration/index.html  : Series 3: India Beyond Borders (Prologue + 20 parts, dossiers at /emigration/episodes/epXX.html)
 
 Runs automated internal link, image, and optional local hygiene checks on every build.
@@ -919,11 +919,11 @@ def render_portal_home(
             <span class="series-block-count-inline">{len(pop_eps)} Parts</span>
           </div>
           <a class="series-block-thumb" href="./population/index.html">
-            <img src="{esc(pop_thumb)}" alt="India: The 1.5 Billion Story" />
+            <img src="{esc(pop_thumb)}" alt="India's Population: Myths, Numbers & The Future" />
             <span class="series-block-span">1921–2062 · {len(pop_eps)} Parts</span>
           </a>
           <div class="series-block-body">
-            <h2 class="series-block-title"><a href="./population/index.html">India: The 1.5 Billion Story</a></h2>
+            <h2 class="series-block-title"><a href="./population/index.html">India's Population: Myths, Numbers & The Future</a></h2>
             <p class="series-block-oneliner">Sub-replacement fertility, 1976, delimitation &amp; ageing.</p>
             <div class="series-block-cta-row">
               <span class="series-block-cta-links">
@@ -982,7 +982,7 @@ def render_portal_home(
         series1_cfg,
         series_counts,
         title=site["name"],
-        description="Primary records, episode citations, and attribution archives for What Actually Stops India, India: The 1.5 Billion Story, and India Beyond Borders.",
+        description="Primary records, episode citations, and attribution archives for What Actually Stops India, India's Population: Myths, Numbers & The Future, and India Beyond Borders.",
         canonical_path="/",
         rel_root="./",
         active_key="portal",
@@ -1509,7 +1509,7 @@ def render_sources_page(site: Dict[str, Any], series1_eps: List[Dict[str, Any]],
           <div>
             <h1>Official Data Portals</h1>
             <div class="gs-ep-meta">{len(sources)} verified public repositories · Shared across all three documentary series</div>
-            <p class="dossier-summary">Every episode across What Actually Stops India, India: The 1.5 Billion Story, and India Beyond Borders cites published official datasets, statutory filings, and public performance audits.</p>
+            <p class="dossier-summary">Every episode across What Actually Stops India, India's Population: Myths, Numbers & The Future, and India Beyond Borders cites published official datasets, statutory filings, and public performance audits.</p>
           </div>
         </div>
       </div>
@@ -1675,7 +1675,7 @@ def build_site() -> None:
     }
     pop_cfg = {
         "key": "population",
-        "name": "India: The 1.5 Billion Story",
+        "name": "India's Population: Myths, Numbers & The Future",
         "short_name": "Population Documentary",
         "subtitle": "A 7-part demographic investigation into India's falling birth rate, the 1976 Emergency sterilisations, Census 2027, 456M internal migrants, and ageing before getting rich.",
         "index_rel": "population/index.html",
