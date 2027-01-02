@@ -845,20 +845,25 @@ def render_portal_home(
     pop_thumb = "./assets/thumbs/series_population_cover.jpg" if (ASSETS_DIR / "thumbs/series_population_cover.jpg").exists() else series1_thumb
     emig_thumb = "./assets/thumbs/series_emigration_cover.jpg" if (ASSETS_DIR / "thumbs/series_emigration_cover.jpg").exists() else series1_thumb
     series_playlist_url = "https://www.youtube.com/playlist?list=PLYdaXmy69OxA"
+    pop_playlist_url = "https://www.youtube.com/playlist?list=PLLHm59cv9feY"
 
     total_eps = len(series1_eps) + len(pop_eps) + len(emig_eps)
     tot_citations = sum(len(e.get("sources") or []) + len(e.get("references") or []) for e in series1_eps + pop_eps + emig_eps)
 
-    live_eps = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and not is_scheduled_future(str(e.get("publish_at") or ""))]
-    sched_eps = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and is_scheduled_future(str(e.get("publish_at") or ""))]
+    all_eps = series1_eps + pop_eps + emig_eps
+    live_all = [e for e in all_eps if str(e.get("youtube_id") or "").strip() and not is_scheduled_future(str(e.get("publish_at") or ""))]
+    sched_all = [e for e in all_eps if str(e.get("youtube_id") or "").strip() and is_scheduled_future(str(e.get("publish_at") or ""))]
+    live_s1 = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and not is_scheduled_future(str(e.get("publish_at") or ""))]
+    sched_s1 = [e for e in series1_eps if str(e.get("youtube_id") or "").strip() and is_scheduled_future(str(e.get("publish_at") or ""))]
+    live_pop = [e for e in pop_eps if str(e.get("youtube_id") or "").strip() and not is_scheduled_future(str(e.get("publish_at") or ""))]
 
     main_html = f"""      <section class="portal-mast">
         <div class="portal-mast-row">
           <div class="portal-mast-left">
             <h1>Documentary Reference Archive</h1>
             <div class="portal-kpi-strip" aria-label="Archive summary">
-              <span class="portal-kpi is-live">{len(live_eps)} Live</span>
-              <span class="portal-kpi">{len(sched_eps)} Scheduled</span>
+              <span class="portal-kpi is-live">{len(live_all)} Live</span>
+              <span class="portal-kpi">{len(sched_all)} Scheduled</span>
               <span class="portal-kpi">3 Series</span>
               <span class="portal-kpi">{total_eps} Dossiers</span>
               <span class="portal-kpi">{tot_citations:,} Citations</span>
@@ -893,7 +898,7 @@ def render_portal_home(
                 <a class="series-open-link" href="./series/index.html">Index ({len(series1_eps)}) →</a>
                 <a class="series-pl-chip" href="{esc(series_playlist_url)}" target="_blank" rel="noopener noreferrer">▶ Playlist ↗</a>
               </span>
-              <span class="series-block-status">{len(live_eps)} live · {len(sched_eps)} queued</span>
+              <span class="series-block-status">{len(live_s1)} live · {len(sched_s1)} queued</span>
             </div>
           </div>
           <details class="compact-fold">
@@ -921,8 +926,11 @@ def render_portal_home(
             <h2 class="series-block-title"><a href="./population/index.html">India: The 1.5 Billion Story</a></h2>
             <p class="series-block-oneliner">Sub-replacement fertility, 1976, delimitation &amp; ageing.</p>
             <div class="series-block-cta-row">
-              <a class="series-open-link" href="./population/index.html">Index ({len(pop_eps)}) →</a>
-              <span class="series-block-status">Parts 1–{len(pop_eps)}</span>
+              <span class="series-block-cta-links">
+                <a class="series-open-link" href="./population/index.html">Index ({len(pop_eps)}) →</a>
+                <a class="series-pl-chip" href="{esc(pop_playlist_url)}" target="_blank" rel="noopener noreferrer">▶ Playlist ↗</a>
+              </span>
+              <span class="series-block-status">{len(live_pop)} live · Parts 1–{len(pop_eps)}</span>
             </div>
           </div>
           <details class="compact-fold">
@@ -1102,7 +1110,11 @@ def render_series_index(
     series_pl_btn = (
         '<a class="portal-yt-btn" href="https://www.youtube.com/playlist?list=PLYdaXmy69OxA" target="_blank" rel="noopener noreferrer">▶ Full YouTube Playlist ↗</a>'
         if series_cfg["key"] == "main"
-        else ""
+        else (
+            '<a class="portal-yt-btn" href="https://www.youtube.com/playlist?list=PLLHm59cv9feY" target="_blank" rel="noopener noreferrer">▶ Full YouTube Playlist ↗</a>'
+            if series_cfg["key"] == "population"
+            else ""
+        )
     )
 
     has_any_yt = any(str(e.get("youtube_id") or "").strip() for e in episodes)
