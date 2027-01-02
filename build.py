@@ -832,6 +832,25 @@ def render_standards_blocks(site: Dict[str, Any]) -> str:
       </div>"""
 
 
+
+_THUMB_HASH_CACHE: Dict[str, str] = {}
+
+
+def thumb_ver_url(rel_root: str, thumb_rel: str) -> str:
+    """Return relative thumbnail URL with short content hash (?v=...) to bust CDN/browser cache."""
+    clean = thumb_rel.lstrip("./")
+    if clean not in _THUMB_HASH_CACHE:
+        fp = ROOT / clean
+        if fp.is_file():
+            import hashlib as _hl
+            _THUMB_HASH_CACHE[clean] = _hl.sha256(fp.read_bytes()).hexdigest()[:8]
+        else:
+            _THUMB_HASH_CACHE[clean] = ""
+    h = _THUMB_HASH_CACHE[clean]
+    base = f"{rel_root}{clean}"
+    return f"{base}?v={h}" if h else base
+
+
 def render_portal_home(
     site: Dict[str, Any],
     series1_eps: List[Dict[str, Any]],
@@ -841,9 +860,9 @@ def render_portal_home(
     series1_cfg: Dict[str, Any],
     series_counts: Dict[str, int],
 ) -> str:
-    series1_thumb = "./assets/thumbs/ep00_v2.jpg"
-    pop_thumb = "./assets/thumbs/series_population_cover.jpg" if (ASSETS_DIR / "thumbs/series_population_cover.jpg").exists() else series1_thumb
-    emig_thumb = "./assets/thumbs/series_emigration_cover.jpg" if (ASSETS_DIR / "thumbs/series_emigration_cover.jpg").exists() else series1_thumb
+    series1_thumb = thumb_ver_url("./", "assets/thumbs/ep00_v2.jpg")
+    pop_thumb = thumb_ver_url("./", "assets/thumbs/series_population_cover.jpg") if (ASSETS_DIR / "thumbs/series_population_cover.jpg").exists() else series1_thumb
+    emig_thumb = thumb_ver_url("./", "assets/thumbs/series_emigration_cover.jpg") if (ASSETS_DIR / "thumbs/series_emigration_cover.jpg").exists() else series1_thumb
     series_playlist_url = "https://www.youtube.com/playlist?list=PLYdaXmy69OxA"
     pop_playlist_url = "https://www.youtube.com/playlist?list=PLLHm59cv9feY"
 
@@ -1032,7 +1051,7 @@ def render_series_index(
         thumb_rel = str(ep.get("thumb") or "").strip()
         thumb_html = (
             f"""            <a class="gs-thumb-link" href="{esc(ep_href)}">
-              <img src="{esc(rel_root)}{esc(thumb_rel)}" alt="{esc(ep['title'])}" loading="lazy" />
+              <img src="{esc(thumb_ver_url(rel_root, thumb_rel))}" alt="{esc(ep['title'])}" loading="lazy" />
               <span class="gs-thumb-dur">{esc(ep['runtime'])}</span>
             </a>"""
             if thumb_rel
@@ -1238,7 +1257,7 @@ def render_episode(
           </div>"""
         watch_chip_html = f'<a class="dq-chip is-watch" href="{yt_watch_url}" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube ↗</a>'
     elif is_sched:
-        bg_img = f'<img src="{esc(rel_root)}{esc(thumb_rel)}" alt="" loading="lazy" />' if thumb_rel else ""
+        bg_img = f'<img src="{esc(thumb_ver_url(rel_root, thumb_rel))}" alt="" loading="lazy" />' if thumb_rel else ""
         if yt_id:
             video_card_attrs = (
                 f' data-yt-video-card data-yt-id="{esc(yt_id)}" data-yt-title="{esc(ep["title"])}" '
@@ -1376,7 +1395,7 @@ def render_episode(
     else:
         thumb_box = (
             f"""          <div class="gs-thumb-link" style="cursor:default;">
-            <img src="{esc(rel_root)}{esc(thumb_rel)}" alt="{esc(ep['title'])}" />
+            <img src="{esc(thumb_ver_url(rel_root, thumb_rel))}" alt="{esc(ep['title'])}" />
             <span class="gs-thumb-dur">{esc(ep['runtime'])}</span>
           </div>"""
             if thumb_rel
